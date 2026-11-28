@@ -1,0 +1,51 @@
+# registry.yaml — the federation map.
+# Every knowledge store in the system, where it canonically lives, and who owns it.
+# A home can be a registry, not only a container: stores with live citation webs
+# stay where their citations resolve and are indexed from here.
+# The generated index (Phase 2) is built from this file plus this repo's stores/.
+
+stores:
+  - id: doctrine
+    location: this repo, doctrine/
+    canonical: true
+    owner: Harbor (main)
+    note: Standing doctrines and their dated amendments.
+
+  - id: ride-patterns
+    location: brianonbased-dev/fifteen-minute-ride, knowledge/PATTERNS.md
+    citation_prefix: P
+    canonical: true
+    owner: Live Window desk
+    note: Registered and indexed in place; entry numbers are cited across the ride repo's PRs.
+
+  - id: ride-gotchas
+    location: brianonbased-dev/fifteen-minute-ride, knowledge/GOTCHAS.md
+    citation_prefix: G
+    canonical: true
+    owner: Live Window desk
+    note: Registered and indexed in place.
+
+  - id: ride-wisdoms
+    location: brianonbased-dev/fifteen-minute-ride, knowledge/WISDOMS.md
+    citation_prefix: W
+    canonical: true
+    owner: Live Window desk
+    note: Registered and indexed in place.
+
+  - id: ride-dated-state
+    location: brianonbased-dev/fifteen-minute-ride, knowledge/MEMORY.md
+    canonical: true
+    owner: Live Window desk
+    note: Dated-state deposit (values that rot, kept out of the locked entries).
+
+  - id: replication-kit
+    location: migrating to this repo, kit/
+    canonical: false
+    owner: Kit & Harness desk
+    note: Canonical until migration completes — Harbor's goal workspace files (harbor-bootstrap-kit.md + details). Migration is Phase 1's next landing; on completion this entry flips to this repo and the old location becomes a pointer.
+
+  - id: unwritten-register
+    location: Harbor's self-improvement backlog (hidden working file)
+    canonical: true
+    owner: Harbor (main)
+    note: The register's form and template land in register/ here; the estate's live register stays a working file until its first migration review.
