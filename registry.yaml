@@ -3,6 +3,13 @@
 # A home can be a registry, not only a container: stores with live citation webs
 # stay where their citations resolve and are indexed from here.
 # The generated index (Phase 2) is built from this file plus this repo's stores/.
+#
+# Boundary (founder ruling, 2026-11-28): THIS registry is the canonical record
+# for where KNOWLEDGE is stored. The companion map kept by the Mapping lane is
+# the canonical record for everything else — repos, services, bots, machines.
+# That map points to this registry and never copies it; this registry likewise
+# records only a pointer to that map's domain, never its contents. One
+# canonical location per domain, pointers across the boundary (RULES.md rule 2).
 
 stores:
   - id: doctrine

@@ -30,4 +30,4 @@ Read the doctrine first: `doctrine/knowledge-lifetime.md`. It defines the four c
 
 ## Status
 
-Phase 1 (2026-11-28): skeleton, rules, entry schema, validator, secret scanner, and the knowledge-lifetime doctrine are landed. Kit migration and the generated index follow per the plan this repo was created under.
+Phase 1 (2026-11-28): skeleton, rules, entry schema, validator, secret scanner, and the knowledge-lifetime doctrine are landed, and the replication kit has migrated — it is canonical in `kit/` (the goal-workspace copies are pointers now). The generated index (Phase 2) follows per the plan this repo was created under.
