@@ -39,10 +39,10 @@ stores:
     note: Dated-state deposit (values that rot, kept out of the locked entries).
 
   - id: replication-kit
-    location: migrating to this repo, kit/
-    canonical: false
+    location: this repo, kit/
+    canonical: true
     owner: Kit & Harness desk
-    note: Canonical until migration completes — Harbor's goal workspace files (harbor-bootstrap-kit.md + details). Migration is Phase 1's next landing; on completion this entry flips to this repo and the old location becomes a pointer.
+    note: Migrated 2026-11-28 (Phase 1): harbor-bootstrap-kit.md + harbor-bootstrap-kit-details.md are canonical here; Harbor's goal-workspace copies are pointers to kit/.
 
   - id: unwritten-register
     location: Harbor's self-improvement backlog (hidden working file)
