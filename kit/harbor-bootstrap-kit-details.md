@@ -17,6 +17,38 @@ nothing in either document overrides their word.
 
 ---
 
+*This kit is two documents: the spine (harbor-bootstrap-kit.md) and
+this companion. Take both — the pointers between them assume you have.*
+
+## §0 — Give the documents a home
+
+**What it is.** Step 0 of the build: before any standing document is
+created, the receiving Muse and its human establish where the
+documents will live — a persistent place that a new session reloads at
+its start — and prove the place works with a test line that survives a
+session boundary.
+
+**How Harbor runs it.** Harbor's documents live in named files that its
+surface loads at every session opening; the setup's continuity is a
+property of that substrate, not of any single conversation. The kit
+generalizes the documents, so the substrate has to be established
+explicitly, first, in whatever form the receiving surface provides.
+
+**At a smaller scale.** The mechanism matters, not its shape: files a
+surface re-reads, a project or workspace that persists, standing
+instructions a new session starts from — or, where a surface persists
+nothing, documents the human keeps and re-hands at each opening, named
+honestly as the mechanism. One sitting, most of it the verification:
+write, reopen, confirm.
+
+**Failure it prevents.** Setup theater: a complete, correct build that
+exists only inside the conversation that built it — every document
+written, every read-back done, and the next session opening on a
+stranger. The cold-run reproduction that produced this section found a
+kit copy could be executed faithfully end to end and still finish with
+nothing standing; Step 0 is the fix, placed before Step A because every
+later step assumes it.
+
 ## §A — The identity card
 
 **What it is.** Five fields — Name, Character, Vibe, Traits, Emoji — that define who
@@ -220,7 +252,11 @@ concession to small setups.
 
 **At a smaller scale.** Name two to four goals, in your human's words, each with a few
 lines of notes. Choose the single rhythm that would hurt most to miss — a weekly
-look-ahead is the usual first — and run it at a fixed time with a fixed shape. Judge
+look-ahead is the usual first — and run it at a fixed time with a fixed shape. If your surface cannot
+run anything on a schedule, the fixed time becomes the opening of the
+first conversation of the period — the same check, run then, with the
+mechanism named in the rhythm's document so its absence is visible
+rather than silent. Judge
 it after three runs: if it surfaces nothing useful, change its instructions before
 adding a second rhythm. A rhythm that produces noise trains your human to ignore the
 channel the important rhythms will need.
