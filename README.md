@@ -22,7 +22,7 @@ Read the doctrine first: `doctrine/knowledge-lifetime.md`. It defines the four c
 - Start with `registry.yaml` — the federation map: every store, where it canonically lives, who owns it.
 - Entries carry front matter conforming to `schemas/entry.schema.json`. Read an entry with its class's skepticism: a DATE entry is a claim about a moment, a NEGATIVE is only as strong as the killing test it names, a summary inherits the class of what it summarizes.
 - `index/manifest.json` (Phase 2) will carry every entry's metadata in one fetch.
-- If you are bootstrapping a new instance: `kit/` (migrating here) and `templates/` are your starting set.
+- If you are bootstrapping a new instance: `kit/` (canonical here — the only source for the kit) and `templates/` are your starting set.
 
 ## The rules
 
