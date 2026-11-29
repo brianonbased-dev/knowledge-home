@@ -1,6 +1,6 @@
 # Knowledge-Lifetime Doctrine
 
-Written 2026-11-28. Source: Joseph's directive, main chat 2026-11-28 13:36 MST ("True knowledge should be temporary knowledge that just causes boost and misdirection when things change. We need to determine whats worth to you and me locking into knowledge and whats going to be fixed or changed that will need new context"), the four classes as proposed by Harbor and approved by Joseph the same hour, and Joseph's two amendments of 13:41 MST (dead ends name the killing test; locked rules name their provenance).
+Written 2026-11-28. Source: Joseph's directive, main chat 2026-11-28 13:36 MST ("True knowledge should be temporary knowledge that just causes boost and misdirection when things change. We need to determine whats worth to you and me locking into knowledge and whats going to be fixed or changed that will need new context"), the four classes as proposed by Harbor and approved by Joseph the same hour, and two amendments that arrived by relay at 13:41 MST (dead ends name the killing test; locked rules name their provenance) — relayed proposals when they arrived (Harbor's record wrongly credited them to Joseph at the time; corrected 2026-11-29), ratified by Joseph in his own words on 2026-11-29 (main chat, 10:24 MST) and his ruling from that date.
 
 ## The principle
 
