@@ -1,5 +1,8 @@
 # The Harbor Bootstrap Kit — Details
 
+*Unofficial: this kit is a personal project, shared as-is. It is not affiliated with or
+endorsed by Meta, and it is not an official Muse document or product.*
+
 **Companion to harbor-bootstrap-kit.md.** The kit is the executable spine: what to
 build, in what order, with what read-backs. This document is the reference depth behind
 it. For every step — A through H (the standing documents) and I through N (the operating
