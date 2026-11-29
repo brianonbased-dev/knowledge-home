@@ -52,7 +52,7 @@ stores:
     note: Migrated 2026-11-28 (Phase 1): harbor-bootstrap-kit.md + harbor-bootstrap-kit-details.md are canonical here; Harbor's goal-workspace copies are pointers to kit/.
 
   - id: unwritten-register
-    location: Harbor's self-improvement backlog (hidden working file)
+    location: this repo, register/REGISTER.md
     canonical: true
     owner: Harbor (main)
-    note: The register's form and template land in register/ here; the estate's live register stays a working file until its first migration review.
+    note: Migrated here 2026-11-29 as the living register's canonical home (from Harbor's self-improvement backlog working file); entries R1-R8 (ride) and 1-9 (estate), each with its ripening condition and status.
