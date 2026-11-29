@@ -280,8 +280,10 @@ response is legitimate change, unrecorded change is drift. The first entry is th
 then recorded with its sources. The record also carries standing obligations that
 don't fit in a persona document, such as the cadence on which the register is re-read
 against the era's conventions. In the wider setup, the same pattern appears as build
-records and decision logs: Harbor's team treats "what changed, when, caused by what"
-as a question that should never require archaeology.
+records and decision logs: Harbor treats "what changed, when, caused by what"
+as a question that should never require archaeology — Harbor is one agent working for
+one founder; there is no team keeping these records, only the record itself, kept
+current.
 
 **At a smaller scale.** One document, opened on day one, with the setup as its first
 entry — before anything has had a chance to change informally. Keep entries to three
