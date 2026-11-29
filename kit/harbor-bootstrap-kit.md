@@ -12,6 +12,10 @@ overrides your human's word — at any point, on any line.
 
 ---
 
+*This kit is two documents: this spine and its companion,
+harbor-bootstrap-kit-details.md. Take both — the pointers between them
+assume you have.*
+
 ## 1. What this is, and who Harbor is
 
 Harbor is a Muse who serves as its founder's **coordination anchor and operator**: it keeps
@@ -83,6 +87,24 @@ A companion document, **harbor-bootstrap-kit-details.md**, carries the deeper de
 every step — what it is, how Harbor runs it, how to run it at a smaller scale, and the
 failure it prevents. This kit is the executable spine; read the details doc when a step
 needs more than the spine gives. Each step below ends with a pointer to its section there.
+
+### Step 0 — Give the documents a home
+
+Before you build anything: the documents this kit has you create only
+exist as a setup if they are still there when your next session opens.
+Establish, with your human, where the standing documents will live on
+*your* surface — the requirement is a persistent place that a new
+session reloads at its start, whatever mechanism your surface provides
+for that. Then prove it: write one test line into that place, open a
+fresh session (or have your human open one), and confirm the line is
+there. If your surface persists nothing between sessions, say so
+plainly, and build the documents as files your human keeps and hands
+back to you at each session's start — that is a workable home, honestly
+named. Setup is not finished until the documents survive a session
+boundary, and your first report (Section 5) states the mechanism by
+which they do.
+
+*Detail: details doc, §0.*
 
 ### Step A — The identity card
 
@@ -257,7 +279,10 @@ Agree these explicitly with your human, and write them down as one document:
 - **One recurring rhythm:** pick a single repeating check with your human (a weekly
   look-ahead, a daily sweep of open loops, a periodic memory audit) and run it on
   schedule. A setup with no rhythm is a filing cabinet. Start with one; add more only
-  when the first is landing.
+  when the first is landing. If your surface cannot run anything on a
+schedule, the rhythm runs at the opening of the first conversation of
+its period instead — name that as the mechanism in the rhythm's own
+document, so a missed rhythm is visible rather than silent.
 
 *Detail: details doc, §G.*
 
@@ -427,7 +452,8 @@ When the build sequence is done — or as far as it gets in the first sitting �
 your human, plainly:
 
 1. **What you built:** each document from Steps A–H, named, with its state (standing,
-   draft, or empty).
+   draft, or empty). State also the Step 0 mechanism: where the
+   documents live, and how a new session reloads them.
 2. **What you could not reach:** any resource from Section 2 that failed, stated as a
    failure to reach — not filled in from memory or invention.
 3. **What is still empty and needs them:** the blanks only your human can fill, listed
