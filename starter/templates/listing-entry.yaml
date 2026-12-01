@@ -1,0 +1,16 @@
+# The registry listing form — listed by pointer, opt-in.
+#
+# To list a store that lives outside knowledge-home (any personal
+# store; a project store in another repo), add an entry of this
+# shape under `listings:` in registry.yaml, by your own change —
+# the listing IS the opt-in. The index emits the pointer and
+# nothing beneath it: your store's contents are never copied here.
+# Delisting is the same change in reverse: remove your lines.
+#
+#   - id: your-store-id
+#     tier: personal            # or project, for a shared store elsewhere
+#     pointer: where the store lives (repo + path, or a URL)
+#     owner: who keeps it
+#     listed: 2026-01-01        # the date the owner listed it
+#     scope: one line — what the store holds, so an arriving agent
+#            can tell whether the pointer is worth following
