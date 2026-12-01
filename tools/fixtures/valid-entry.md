@@ -8,6 +8,10 @@ provenance:
 trigger:
   kind: dependency
   detail: "re-read if the wedge's construction or the mark schedule changes"
+confidence:
+  score: 0.9
+  importance: 8
+  level: canonical
 dependencies: [wedge-tilt-series, window-marks]
 killing_test:
   test: "counterfactual mark-read count on the motivating specimen, both windows, both assets"

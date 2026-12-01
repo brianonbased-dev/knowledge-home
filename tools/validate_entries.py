@@ -10,6 +10,11 @@ Front matter is the YAML subset this repo uses: top-level scalars, one level
 of nested map, inline [a, b] lists and block lists. Anything outside that
 subset is a validation error, loudly — the schema is schemas/entry.schema.json
 and this script is its runnable form.
+
+Amendment 2026-12-01 (founder ruling, spec §8 D1 resolved for the uAA2++
+side): every entry also carries a confidence map — score in [0, 1],
+optional importance in [1, 10], and its rung on the promotion ladder
+(experimental | canonical) — enforced below like every other requirement.
 """
 import os
 import re
@@ -19,6 +24,7 @@ CLASSES = {"LOCK", "DATE", "EXPIRE", "NEGATIVE"}
 PROV_TYPES = {"document", "merged-change", "ruling"}
 TRIGGER_KINDS = {"date", "event", "dependency", "supersede"}
 STATUSES = {"active", "demoted-guess", "expired", "reopened"}
+CONF_LEVELS = {"experimental", "canonical"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -66,7 +72,7 @@ def parse_front_matter(text):
 
 def validate(data):
     errors = []
-    for key in ("id", "class", "provenance", "trigger", "status"):
+    for key in ("id", "class", "provenance", "trigger", "status", "confidence"):
         if key not in data or data[key] in (None, ""):
             errors.append(f"missing required field: {key}")
     cls = data.get("class")
@@ -92,6 +98,27 @@ def validate(data):
         errors.append("trigger must be a map with kind, detail")
     if data.get("status") and data["status"] not in STATUSES:
         errors.append(f"status not in {sorted(STATUSES)}: {data['status']!r}")
+    conf = data.get("confidence")
+    if isinstance(conf, dict):
+        raw_score = conf.get("score")
+        try:
+            score = float(raw_score)
+            if not 0.0 <= score <= 1.0:
+                errors.append(f"confidence.score outside [0, 1]: {raw_score!r}")
+        except (TypeError, ValueError):
+            errors.append(f"confidence.score not a number in [0, 1]: {raw_score!r}")
+        if conf.get("level") not in CONF_LEVELS:
+            errors.append(f"confidence.level not in {sorted(CONF_LEVELS)}: {conf.get('level')!r}")
+        raw_imp = conf.get("importance")
+        if raw_imp not in (None, ""):
+            try:
+                imp = int(raw_imp)
+                if not 1 <= imp <= 10:
+                    errors.append(f"confidence.importance outside [1, 10]: {raw_imp!r}")
+            except (TypeError, ValueError):
+                errors.append(f"confidence.importance not an integer in [1, 10]: {raw_imp!r}")
+    elif "confidence" in data and conf not in (None, ""):
+        errors.append("confidence must be a map with score, level, and optional importance")
     if cls == "NEGATIVE":
         kt = data.get("killing_test")
         ok = (isinstance(kt, str) and kt.strip()) or (

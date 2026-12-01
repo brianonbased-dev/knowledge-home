@@ -108,7 +108,9 @@ field its home rather than merging them into a third:
 - In an **entry file**, the record's duties are carried by the
   front matter of §6 plus the body in the kind's full form
   (content = the claim, elaboration/example = the body, impact =
-  the kind form's closing line).
+  the kind form's closing line). The record's confidence,
+  importance, and promotion state are carried by the front
+  matter's `confidence` map (§6), per the D1 ruling (§8).
 - In the **generated index**, the record is a manifest row (§7) —
   the one-fetch machine shape an arriving agent reads.
 
@@ -181,6 +183,10 @@ provenance:
 trigger:
   kind: event           # date | event | dependency | supersede
   detail: "the kill condition, on its face"
+confidence:
+  score: 0.9            # [0, 1], as uAA2++ carries it (§8 D1)
+  importance: 8         # optional, [1, 10]
+  level: canonical      # experimental | canonical — the promotion ladder
 dependencies: [named-thing-this-stands-on]
 killing_test: null      # NEGATIVE only: {test, data, result}
 status: active          # active | demoted-guess | expired | reopened
@@ -236,14 +242,21 @@ rules where the schema and the doctrine meet:
 
 ## 8. Disagreements and open seams (named, not resolved by stealth)
 
-- **D1 — Confidence.** uAA2++ records carry confidence, importance,
-  and a trust/quorum promotion ladder (experimental →
-  canonical). The landed schema has no confidence field; it has
-  `status` instead. *Standing:* the schema governs — measured
-  confidence belongs in the body or the killing test's data, where
-  the number that earned it is visible. Whether the estate wants a
-  machine confidence field is an open question for Joseph, flagged
-  here, not decided here.
+- **D1 — Confidence. RESOLVED by founder ruling, 2026-12-01** —
+  the uAA2++ side wins, against this spec's original
+  schema-governs position. uAA2++ records carry confidence,
+  importance, and a trust/quorum promotion ladder (experimental →
+  canonical); the landed schema had no confidence field. *The
+  amendment, landed as one change with this note:* the schema
+  gains a required `confidence` map on every entry — `score` in
+  [0, 1], optional `importance` in [1, 10], and `level` on the
+  promotion ladder (`experimental`: asserted by its author, not
+  yet independently confirmed; `canonical`: independently
+  confirmed against its provenance — a second source, a
+  measurement, or a ruling). Promotion or demotion is a dated
+  change to the entry, noted in its provenance. The validator
+  enforces the field's shape. `status` is unchanged and means
+  something different (the entry's lifecycle, not its rung).
 - **D2 — ID shapes.** uAA2++ IDs are kind-prefixed; knowledge-home
   also holds stores whose IDs are not (the register's R-entries,
   dated-state notes). *Standing:* kind prefixes are required in
@@ -277,8 +290,11 @@ rules where the schema and the doctrine meet:
   runnable form) enforces, per entry file: required fields
   present; class / provenance-type / trigger-kind / status in
   their enums; provenance ref non-empty and date well-formed;
-  NEGATIVE ⇒ killing test with test and data; EXPIRE ⇒ event
-  trigger; DATE ⇒ date trigger. It does **not** enforce — and this
+  the `confidence` map present with score in [0, 1], importance
+  in [1, 10] when given, and level on the ladder (D1 amendment,
+  2026-12-01); NEGATIVE ⇒ killing test with test and data;
+  EXPIRE ⇒ event trigger; DATE ⇒ date trigger. It does **not**
+  enforce — and this
   spec does not pretend it does — the body's kind anatomy (§3),
   the store's tier marker, or D1's confidence question; those are
   graded by the index builder's coverage report and by review.
@@ -304,3 +320,11 @@ schema-deployment records, ∞.ULTRA_COMPRESSED.txt),
 in fifteen-minute-ride `knowledge/PATTERNS.md`. Filed into
 knowledge-home under RULES.md rule 1 (secret-scanned before
 landing; the scan's result is in the landing record).
+
+**Amendment 1 — 2026-12-01 (founder ruling, Joseph, main chat
+2026-12-01 08:48 MST):** D1 resolved for the uAA2++ side — the
+`confidence` field added to the entry schema and enforced by the
+validator, against this spec's original position. Spec, schema,
+validator, and the valid fixture amended as one change; the
+ruling is recorded in the amendment's provenance here and in the
+schema's field description.
