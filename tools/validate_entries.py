@@ -168,11 +168,13 @@ def main(argv):
                 files.extend(os.path.join(root, n) for n in names if n.endswith(".md"))
     failed = 0
     checked = 0
+    skipped = 0
     for path in sorted(files):
         with open(path, encoding="utf-8", errors="replace") as fh:
             head = fh.read(4)
         if not head.startswith("---"):
-            continue  # not an entry file (e.g. a directory README)
+            skipped += 1  # not an entry file (e.g. a directory README)
+            continue
         checked += 1
         errors = check_file(path)
         if errors:
@@ -182,6 +184,10 @@ def main(argv):
         else:
             print(f"PASS {path}")
     print(f"validate_entries: {checked} entr{'y' if checked == 1 else 'ies'} checked, {failed} failed")
+    if skipped:
+        print(f"validate_entries: {skipped} file{'s' if skipped != 1 else ''} skipped "
+              "(no front matter — not entry files; if one of them was meant to be "
+              "an entry, its front matter is malformed and it was NOT checked)")
     return 1 if failed else 0
 
 

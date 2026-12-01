@@ -24,19 +24,19 @@ Every store is one of two tiers (spec §5):
   by pointer (step 5) — a pointer, never the contents.
 
 Write the tier into your store's README, on its face, using
-`templates/store-README.md`. A store that doesn't declare its tier
-is unfinished.
+`starter/templates/store-README.md`. A store that doesn't declare
+its tier is unfinished.
 
 ## Step 1 — lay down the store
 
 A store is a directory: a README (the store's face — its tier, its
 owner, what it's for) plus one markdown file per entry. Copy
-`templates/store-README.md` to `<your-store>/README.md` and fill
-it in.
+`starter/templates/store-README.md` to `<your-store>/README.md`
+and fill it in.
 
 ## Step 2 — write entries from the templates
 
-One template per lifetime class, in `templates/`:
+One template per lifetime class, in `starter/templates/`:
 
 - `entry-LOCK.md` — a mechanism or invariant.
 - `entry-DATE.md` — a current-state fact, with its re-check date.
@@ -83,7 +83,7 @@ nothing in it is a credential in disguise.
 Project stores in this federation are registered in
 `registry.yaml`. A store that lives elsewhere — any personal
 store, or a project store in another repo — may be **listed by
-pointer**: `templates/listing-entry.yaml` is the form. A listing
+pointer**: `starter/templates/listing-entry.yaml` is the form. A listing
 is added by the store owner's own change (the listing *is* the
 opt-in), and the index emits the pointer and nothing beneath it.
 

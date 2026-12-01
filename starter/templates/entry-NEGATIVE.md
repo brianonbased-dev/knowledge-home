@@ -31,4 +31,8 @@ by naming why that test no longer governs.
 
 <!-- NEGATIVE = a dead end. The validator refuses a NEGATIVE
 without its killing test and data: a negative without them blocks
-forever and teaches nothing. -->
+forever and teaches nothing. On the confidence ladder: a NEGATIVE
+whose killing test is a recorded measurement may be marked
+canonical on that measurement (the measurement is the independent
+confirmation); a NEGATIVE resting on argument alone stays
+experimental. -->
