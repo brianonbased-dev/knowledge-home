@@ -1,0 +1,2338 @@
+{
+ "generated_at": "2026-12-01T16:19:31Z",
+ "builder": "tools/build_index.py 1.0",
+ "spec": "doctrine/compressed-knowledge-spec.md",
+ "stores": [
+  {
+   "id": "doctrine",
+   "tier": "project",
+   "location": "this repo, doctrine/",
+   "coverage": "pointer-only",
+   "entry_count": null,
+   "source": "this repo",
+   "reason": "document store — pointer record per spec §7"
+  },
+  {
+   "id": "example",
+   "tier": "project",
+   "location": "stores/example",
+   "coverage": "full",
+   "entry_count": 5,
+   "source": "this repo"
+  },
+  {
+   "id": "replication-kit",
+   "tier": "project",
+   "location": "this repo, kit/",
+   "coverage": "pointer-only",
+   "entry_count": null,
+   "source": "this repo",
+   "reason": "document store — pointer record per spec §7"
+  },
+  {
+   "id": "ride-dated-state",
+   "tier": "project",
+   "location": "brianonbased-dev/fifteen-minute-ride, knowledge/MEMORY.md",
+   "coverage": "pointer-only",
+   "entry_count": null,
+   "source": null,
+   "reason": "dated-state deposit — not entry-formatted"
+  },
+  {
+   "id": "ride-gotchas",
+   "tier": "project",
+   "location": "brianonbased-dev/fifteen-minute-ride, knowledge/GOTCHAS.md",
+   "coverage": "full",
+   "entry_count": 36,
+   "source": "checkout brianonbased-dev/fifteen-minute-ride@11198e1d04afc7b5e779979e208585244ce2c27a",
+   "status_source": "presence in the store file; fields the annotation face does not carry (confidence, dependencies, trigger kind, provenance date) are null"
+  },
+  {
+   "id": "ride-patterns",
+   "tier": "project",
+   "location": "brianonbased-dev/fifteen-minute-ride, knowledge/PATTERNS.md",
+   "coverage": "full",
+   "entry_count": 18,
+   "source": "checkout brianonbased-dev/fifteen-minute-ride@11198e1d04afc7b5e779979e208585244ce2c27a",
+   "status_source": "presence in the store file; fields the annotation face does not carry (confidence, dependencies, trigger kind, provenance date) are null"
+  },
+  {
+   "id": "ride-wisdoms",
+   "tier": "project",
+   "location": "brianonbased-dev/fifteen-minute-ride, knowledge/WISDOMS.md",
+   "coverage": "full",
+   "entry_count": 17,
+   "source": "checkout brianonbased-dev/fifteen-minute-ride@11198e1d04afc7b5e779979e208585244ce2c27a",
+   "status_source": "presence in the store file; fields the annotation face does not carry (confidence, dependencies, trigger kind, provenance date) are null"
+  },
+  {
+   "id": "unwritten-register",
+   "tier": "project",
+   "location": "this repo, register/REGISTER.md",
+   "coverage": "pointer-only",
+   "entry_count": null,
+   "source": "this repo",
+   "reason": "document store — pointer record per spec §7"
+  }
+ ],
+ "listings": [],
+ "entries": [
+  {
+   "store": "example",
+   "id": "G.EXAMPLE.01",
+   "kind": "G",
+   "class": "EXPIRE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "shop incident notes, 2026-11-10 to 2026-11-19: three lease drops, all on firmware 4.2",
+    "date": "2026-11-28"
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "the firmware 4.3 release ships — on its install this entry is re-read and promoted, rewritten, or deleted in the same motion"
+   },
+   "dependencies": [
+    "model-7-controller-firmware"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 5,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/example/g-controller-lease.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "example",
+   "id": "G.EXAMPLE.02",
+   "kind": "G",
+   "class": "NEGATIVE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "shop test log, 2026-10-03 to 2026-10-24: the belt-oil trial, four machines",
+    "date": "2026-11-28"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "reopens only if the belt material changes — the killing test ran on the current rubber compound and does not govern a different one"
+   },
+   "dependencies": [],
+   "killing_test": true,
+   "confidence": {
+    "score": 0.9,
+    "importance": 4,
+    "level": "canonical"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/example/g-belt-oil.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "example",
+   "id": "P.EXAMPLE.01",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the shop's intake log, 2025-2026: every skipped step on this list has bitten at least once",
+    "date": "2026-11-28"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when a machine arrives whose intake needs a step this list lacks"
+   },
+   "dependencies": [
+    "W.EXAMPLE.01"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 6,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/example/p-intake-checklist.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "example",
+   "id": "W.EXAMPLE.01",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Model 7 service manual, section 4.2 (torque sequence), carried in the shop since 2024",
+    "date": "2026-11-28"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the service manual's torque sequence is revised"
+   },
+   "dependencies": [
+    "model-7-service-manual"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.95,
+    "importance": 8,
+    "level": "canonical"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/example/w-torque-in-three-passes.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "example",
+   "id": "W.EXAMPLE.02",
+   "kind": "W",
+   "class": "DATE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "supplier quote sheet dated 2026-11-15, read off the sheet in the shop office",
+    "date": "2026-11-15"
+   },
+   "trigger": {
+    "kind": "date",
+    "detail": "2026-12-15 — re-verify against the supplier's current quote sheet before any order is priced from this entry"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.6,
+    "importance": 3,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/example/w-bar-stock-price.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G1",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident — bit 2026-11-20",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Coinbase's candle format changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G1"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g1-coinbase-candle-field-order-is-ts-low-high-open-close-volume"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G10",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "instance — the 2026-11-27 Kalshi key placement, where variable edits cycled the services' deployments (Live Window desk deploy record)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Railway's variable behavior changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G10"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g10-variable-changes-redeploy-the-current-head-with-no-approval"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G11",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident — PR #44 arrived on the stale base twice",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when branch discipline on the repo changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G11"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g11-check-base-ref-before-merging-any-pr"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G12",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "observed in this desk's merge verifications, 2026-11-26/27 (contents-API re-checks landing after merges)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when GitHub's contents behavior changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G12"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g12-the-contents-api-lags-after-a-merge"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G13",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "learned 2026-11-20/21, Basic channel",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the bot's listener architecture changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G13"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g13-never-poll-getupdates-from-a-second-place"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G14",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": "(mechanism only, after the 2026-11-28 split)",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "bot-API behavior and the probe practice, November 2026; wording ruling 2026-11-23",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Telegram's bot API or the pin mechanism changes. The character counts moved to dated state in `knowledge/MEMORY.md`."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G14"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g14-bots-cannot-fetch-arbitrary-channel-messages-by-id"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G15",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident, 2026-11-18; `tests/conftest.py` carries the block",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the suite's send-path discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G15",
+    "tests/conftest.py"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g15-the-test-fixture-leak-2026-11-18"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G16",
+   "kind": "G",
+   "class": "EXPIRE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`tests/test_pr28_fixes.py` in the current tree",
+    "date": null
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "as written in the entry — the test retires or its assertion is removed."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G16",
+    "tests/test_pr28_fixes.py"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g16-a-literal-string-landmine"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G17",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident — three correction rounds, 2026-11-21",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when mock-data practice changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G17"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g17-mock-data-must-be-clipped-to-ts-now"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G18",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incidents Nov 19/20 2026 (~19h and ~45m silent deaths); watchdog PR #41",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when every collector carries an external watcher — the entry's own standard."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G18"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g18-silent-death-is-the-recurring-failure-mode"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G19",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": "(the classification rule), with an EXPIRE half",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Nov 19 fault report; grader repair #102, 2026-11-21",
+    "date": null
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "as written in the entry — the completeness repair lands."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G19"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g19-archive-gaps-and-outages-looked-identical-to-the-grader"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G2",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "observed 2026-11-21; `tools/armb_candles.py` carries the chunking",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Coinbase's client policy changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G2",
+    "tools/armb_candles.py"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g2-coinbase-exchange-candles-refuse-anonymous-clients"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G20",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident; fixed PR #65, 2026-11-21",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the backup set's discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G20"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g20-new-state-files-join-the-backup-set-in-the-same-pr-that-creates-them"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G21",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`calls/poster/ad_style.py` and `calls/poster/run_poster.py` — host-flatten fallback imports (`except ImportError: # host flatten`), verified in tree 2026-11-28",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the flattened host layout retires, this entry dies with it."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G21",
+    "calls/poster/ad_style.py",
+    "calls/poster/run_poster.py",
+    "except ImportError: # host flatten"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g21-dual-import-lists"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G22",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "measured 2026-11-21 (918 Kraken trades / 217 distinct seconds)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when venue trade-tape spans change."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G22"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g22-venue-trade-tapes-differ-wildly-in-span"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G23",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident; recovered 2026-11-19 into `research/recovered-receipts-2026-11-19.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when deployment-history retention changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G23",
+    "research/recovered-receipts-2026-11-19.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g23-print-grades-to-files-not-just-logs"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G24",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "PR #92 apply, 2026-11-21; Joseph's warning, same day; apply verified a no-op with restart settings read before and after",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when `.railway/railway.ts` ownership changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G24"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g24-the-railway-config-file-owns-the-three-data-volumes"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G25",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "found and fixed 2026-11-21 (124 leaked tosses; the 74% vs 89% headline)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when label discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G25"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g25-exact-match-label-checks-rot-when-labels-gain-variants"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G26",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "found 2026-11-22; fixed behind `MTF_FORMING_BAR`, PR #127",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when replay-harness discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G26",
+    "MTF_FORMING_BAR"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g26-replays-must-use-live-shaped-inputs"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G27",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident — the 12:45 window's edit, 2026-11-22, refused MEDIA_CAPTION_TOO_LONG",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when caption composition moves out of `ad_style.compose`."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G27"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g27-the-open-line-edit-sends-its-caption-with-no-length-check-and-a-layer-that-appears-only-at-edit-time-can-push-it-over-the-cap"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G28",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "verified 2026-11-22, two incidents named in the entry",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Railway's approval semantics change."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G28"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g28-approving-a-deployment-that-is-not-the-newest-queued-one-does-not-stick"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G29",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "issue #214, fixed PR #216 (the key now carries the phrase)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the kit audit's dedupe changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G29"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g29-a-dedupe-key-that-omits-the-distinguishing-field-silently-skips-checks"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G3",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "verified 2026-11-20",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Kalshi's ticker or settlement construction changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G3"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g3-kalshi-ticker-times-are-eastern"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G30",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident 2026-11-24; the 2026-11-22 collector deaths (~50h silent)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Railway's restart policy or the supervisor design changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G30"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g30-a-recycle-that-exits-into-the-platform-s-restart-policy-is-a-countdown-not-a-cure-2026-11-24"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G31",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "proven by direct polling, 2026-11-25; the rider's flicker catch, same day",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Coinbase's cache behavior changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G31"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g31-coinbase-s-candles-endpoint-intermittently-serves-a-stale-cache-render-accumulated-series-never-raw-snapshots-2026-11-25"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G32",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "2026-11-25 — PR #294's partial carry of PR #292 (9 of 12 files), production error, corrected file lists",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when merge/carry discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G32"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g32-a-carry-pr-carries-the-source-pr-s-files-whole-and-the-suite-runs-on-merged-main-before-any-deployment-is-approved"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G33",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "2026-11-26, the standing Thursday closure; fault grader PR #322",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Kalshi's schedule or the closure discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G33"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g33-a-scheduled-exchange-closure-looks-exactly-like-an-outage-to-any-system-that-doesn-t-read-the-schedule"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G34",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the desk split, 2026-11-25/26; first full exercise the 2026-11-26 closure classification",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the desk structure changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G34"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g34-a-ruling-that-lives-in-only-one-chat-is-not-in-force"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G35",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the 2026-11-28 12:22 recording and its re-read (31 frames)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Telegram's sheet behavior or the Mini App container changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G35"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g35-telegram-sheet-geometry-is-a-black-screen-class-of-its-own"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G36",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the 2026-11-28 incident — the relayed claim stood an hour and fell on the re-read",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the frame-read rule (AGENTS.md) is superseded."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G36"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g36-a-proof-built-on-a-relayed-frame-read-is-a-relayed-claim"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G4",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "UNPROVENANCED on this face — 'bitten twice,' the incidents are not on file (annotated 2026-11-28; the rule stands as practice, its history unproduced)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "provenance produced, or the weekly sweep demotes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G4"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g4-never-hand-type-an-epoch-timestamp"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G5",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "UNPROVENANCED on this face — the format is producible from the book collector's parser; not produced in the 2026-11-28 pass (annotated 2026-11-28)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "provenance produced, or the weekly sweep demotes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G5"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g5-book-trade-records-are-ts-yes-price-qty-side"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G6",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the live-window leg is verified in this desk's deploy record (2026-11-27/28 — queue and removal behavior); the three-service scope is Operations' standing observation, unprovenanced on this face (annotated 2026-11-28)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Railway's deployment model changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G6"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g6-every-push-to-main-queues-a-needs-approval-deployment-for-all-three-services"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G7",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "UNPROVENANCED on this face — operational observation, no incident on file (annotated 2026-11-28)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "provenance produced, or the weekly sweep demotes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G7"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g7-deployment-logs-lag-and-drop-lines"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G8",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the custom.railway connector doc names `RAILWAY_API_TOKEN` as the variable the token rides (verified 2026-11-28)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the connector's auth changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G8",
+    "RAILWAY_API_TOKEN"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g8-the-account-token-rides-railway-api-token"
+   }
+  },
+  {
+   "store": "ride-gotchas",
+   "id": "G9",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": "with an EXPIRE tail",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "incident, book collector 2026-11-20",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "the tail dies when the Dec 1 grade lands carrying the loss — re-read in that motion."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "G9"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/GOTCHAS.md",
+    "anchor": "g9-a-stuck-service-s-fastest-recovery-is-approving-its-pending-deployment"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P1",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/flip-table.md`, `research/distance-from-even.md` (17.4k windows per asset)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when a larger graded corpus re-measures the law."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P1",
+    "research/distance-from-even.md",
+    "research/flip-table.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p1-the-distance-from-even-flip-law"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P10",
+   "kind": "P",
+   "class": "EXPIRE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/purple-line-recovery.md`, `research/recovery-count.md`; counts from the Nov 11–18 crash week",
+    "date": null
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "the staged calm-week replication runs — on its result this entry is promoted, rewritten, or deleted in the same motion."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P10",
+    "research/purple-line-recovery.md",
+    "research/recovery-count.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p10-purple-line-and-recovery-counts-report-only"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P11",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/rsi-sentiment-polarization.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P11",
+    "research/rsi-sentiment-polarization.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p11-polarization-locates-signals-doesn-t-aim-them"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P12",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": "with an embedded NEGATIVE (gold lead-lag is zero)",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/gold-daily-lead.md`, `research/gold-binary-correlation.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "the negative reopens only by naming why those studies no longer govern."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P12",
+    "research/gold-binary-correlation.md",
+    "research/gold-daily-lead.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p12-gold-is-weather-not-waves"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P13",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": "with an embedded NEGATIVE (flow bands carry no direction)",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/knock-test-v3.md`; the negative's data: 1,183 live graded rows via `research/replay/smarter-calls-2026-11-21.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "the negative reopens only by naming why that data no longer governs."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P13",
+    "research/knock-test-v3.md",
+    "research/replay/smarter-calls-2026-11-21.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p13-travel-gauges-move-size-never-direction"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P14",
+   "kind": "P",
+   "class": "NEGATIVE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": null,
+    "ref": null,
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "reopens only by naming why that test no longer governs."
+   },
+   "dependencies": [],
+   "killing_test": true,
+   "confidence": null,
+   "citations": [
+    "P14"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p14-telescope-agreement-describes-it-does-not-predict"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P15",
+   "kind": "P",
+   "class": "EXPIRE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "wall-check record, 2026-11-21; `research/orderbook-psychology.md` (single window, n=1)",
+    "date": null
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "as written in the entry — the Q4 pre-registration and its study."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P15",
+    "research/orderbook-psychology.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p15-walls-eaten-held-pulled"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P16",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": "(Q1/Q2 descriptive), with an EXPIRE tail",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/flip-timing-2026-11-24/q1-q2-results.md`, `research/flip-timing-prereg-2026-11-24.md` (34,851 windows)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "Q3's held-out test at the Nov 30 gate — this entry is re-read in the same motion as the gate (calendared, main 2026-11-28)."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P16",
+    "research/flip-timing-2026-11-24/q1-q2-results.md",
+    "research/flip-timing-prereg-2026-11-24.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p16-flip-timing-crossings-front-load-endings-cluster-late"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P17",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the 2026-11-28 re-read (`recording-2026-11-28-1222/reread-2026-11-28.md`) and Joseph's correction, 2026-11-28",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the uptake instruments (build-stamped beats) or the frame-audit discipline are superseded."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P17",
+    "recording-2026-11-28-1222/reread-2026-11-28.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p17-a-live-session-s-data-proves-nothing-about-its-code"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P18",
+   "kind": "P",
+   "class": "EXPIRE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/hollow-candles.md`; split from P9, 2026-11-28",
+    "date": null
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "Joseph's ruling on the fork — on the ruling this entry is promoted, rewritten, or deleted in the same motion."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P18",
+    "P9",
+    "research/hollow-candles.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p18-hollow-candles-unresolved"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P2",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/sits-at-even.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P2",
+    "research/sits-at-even.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p2-sits-at-even-are-sticky-not-coiled"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P3",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/move-exhaustion.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P3",
+    "research/move-exhaustion.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p3-move-exhaustion"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P4",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/spike-continuation.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P4",
+    "research/spike-continuation.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p4-spikes-reverse-first"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P5",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/agreement-range-swings.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P5",
+    "research/agreement-range-swings.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p5-agreement-buys-amplitude-not-tempo"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P6",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/next-round-outlook-2026-11-20.md` (34,814 consecutive pairs)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P6",
+    "research/next-round-outlook-2026-11-20.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p6-across-candle-reversion-bands"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P7",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": "with an embedded NEGATIVE (the step-down gate)",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph's formation layer, 2026-10-30; grind counts `research/grind-narration-2026-11-20.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "the negative reopens only by naming why the blind replay (`research/replay/smarter-calls-2026-11-21.md`) no longer governs."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P7",
+    "research/grind-narration-2026-11-20.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p7-formation-beats-close-color"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P8",
+   "kind": "P",
+   "class": "DATE",
+   "class_note": "— demoted to guess 2026-11-28",
+   "status": "demoted-guess",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "none producible (the audit's finding)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "a measured study filed in research/ re-earns it."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P8"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p8-arrival-demoted-to-guess-2026-11-28"
+   }
+  },
+  {
+   "store": "ride-patterns",
+   "id": "P9",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "`research/fakeouts.md`, `research/fakeout-drops.md`",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "corpus supersession."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "P18",
+    "P9",
+    "research/fakeout-drops.md",
+    "research/fakeouts.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/PATTERNS.md",
+    "anchor": "p9-fakeouts"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W1",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "founder doctrine — the 2026-06-15 thesis",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the founder supersedes the thesis."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W1"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w1-verification-is-the-product"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W10",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph's escalation rule, 2026-11-19",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the gates are restated."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W10"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w10-ship-and-report-inside-doctrine-escalate-only-the-gates"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W11",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph's parked-work rule, 2026-11-19",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the rule is superseded."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W11"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w11-a-parked-item-un-parks-when-its-blocker-resolves"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W12",
+   "kind": "W",
+   "class": "NEGATIVE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": null,
+    "ref": null,
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "reopens only by naming why that data no longer governs."
+   },
+   "dependencies": [],
+   "killing_test": true,
+   "confidence": null,
+   "citations": [
+    "W12"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w12-comfort-is-not-an-edge-label-it-as-comfort"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W13",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "PR #61, 2026-11-21; the detector fails toward posting on any doubt",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the dead-tape discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W13"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w13-dead-tape-has-nothing-to-teach"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W14",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph/Harbor working rule, 2026-11-19",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the rule is superseded."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W14"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w14-one-metaphor-one-translation-one-grade"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W15",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "first instance 2026-11-24 — the geometry/wall stack, proven by recompute at $3.58 apart (issue #262); the harness §4.7 works this way",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the visual-pass discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W15"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w15-the-image-proposes-the-numbers-dispose"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W16",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph's directive, 2026-11-25; first instance Live Window — Live, same day",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the visual-audit rule (AGENTS.md) is superseded."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W15",
+    "W16",
+    "W9"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w16-audit-the-render-yourself-in-motion"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W17",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "names locked 2026-11-25; legend placement frame-verified the same day",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when a new fan or band is born — it gets its own name at birth."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W16",
+    "W17"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w17-two-cones-two-names"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W2",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph, 2026-11-16; the pinned guide carries it",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the founder restates the stance."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W2"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w2-the-lighthouse"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W3",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": "on a NEGATIVE core",
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "the census — 15,918 scored forecasts (2,653 windows), `research/ride-v1/ai-calibration-grade.md`; Joseph's framing, 2026-11-26",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "the negative reopens only by naming why that census no longer governs."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W3",
+    "research/ride-v1/ai-calibration-grade.md"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w3-exclusion-over-prediction"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W4",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph, confirmed 2026-11-18",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when grading inputs change."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W4"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w4-settlements-are-the-only-teacher"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W5",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph's fee observation, with receipts, 2026-11; the pinned guide",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when Kalshi's fee schedule changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W5"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w5-fees-eat-small-flips"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W6",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph's frame, 2026-10-29, correcting Harbor",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the founder restates his frame."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W6"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w6-buy-cheap-not-direction"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W7",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "standing Harbor rule; producible from the repo's PR record (every recent PR carries its fault in the body)",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when fault-first practice changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W7"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w7-a-fix-counts-only-when-the-failing-input-stops-firing"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W8",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Joseph — 'make sure your checks are fresh'; the verify-before-quoting rule, AGENTS.md",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when the rule is superseded."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W8"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w8-checks-stay-fresh-or-they-re-stale-claims"
+   }
+  },
+  {
+   "store": "ride-wisdoms",
+   "id": "W9",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "repeated incidents; the papers-program citation corrected 2026-11-20",
+    "date": null
+   },
+   "trigger": {
+    "kind": null,
+    "detail": "when relay discipline changes."
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": null,
+   "citations": [
+    "W9"
+   ],
+   "location": {
+    "repo": "brianonbased-dev/fifteen-minute-ride",
+    "path": "knowledge/WISDOMS.md",
+    "anchor": "w9-relayed-premises-go-stale-within-hours"
+   }
+  }
+ ]
+}
