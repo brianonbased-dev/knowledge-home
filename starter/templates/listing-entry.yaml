@@ -9,7 +9,13 @@
 #
 #   - id: your-store-id
 #     tier: personal            # or project, for a shared store elsewhere
-#     pointer: where the store lives (repo + path, or a URL)
+#     pointer: where the store lives (repo + path, or a URL). Two
+#            kinds of pointer exist and both are honest: a RESOLVABLE
+#            pointer (a repo + path or URL another agent can fetch)
+#            and a DECLARATIVE pointer (a personal store's location
+#            on its owner's machine — it declares that the store
+#            exists and is private; it is not a fetchable link, and
+#            for a personal store it is not meant to be)
 #     owner: who keeps it
 #     listed: 2026-01-01        # the date the owner listed it
 #     scope: one line — what the store holds, so an arriving agent

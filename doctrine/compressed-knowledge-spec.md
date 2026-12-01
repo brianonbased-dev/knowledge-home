@@ -99,6 +99,14 @@ resolve by ID. Stores register their citation prefix in
 `registry.yaml`; the index keys entries by (store, ID), and no
 renumbering is ever performed to make sequences pretty.
 
+A store born outside any registry chooses its own DOMAIN token
+(the example store's `EXAMPLE` is the shape) and numbers its own
+sequence. Because the index keys by (store, ID), two stores may
+use the same DOMAIN without collision — a citation that travels
+carries its store with it. (Dogfood finding, 2026-12-01: this
+rule was implicit in the builder and is now stated here, where a
+store author looks for it.)
+
 ### 3.6 The machine record
 uAA2++'s JSON record form (wisdom_id, content, elaboration,
 example, impact, domain, category, source, tags, timestamps) is
@@ -212,6 +220,14 @@ rules where the schema and the doctrine meet:
   closing line carrying class, provenance, and re-check. The index
   reads both forms; a field a store's face does not carry is null
   in the index, never invented.
+- A DATE entry may live inside a general store beside LOCK
+  entries (the example store does). The doctrine's rule — dated
+  state never in the grammar of permanence — governs how the
+  entry is *written and read* (its date on its face, its trigger
+  a date, any use re-verified), not which directory it sits in.
+  (Dogfood finding, 2026-12-01: the doctrine's phrasing alone
+  pointed the other way; the example store's precedent is now
+  stated as the rule.)
 
 ## 7. Registry and index treatment, per tier
 
@@ -224,7 +240,11 @@ rules where the schema and the doctrine meet:
   date, one-line scope}. A listing is added only by the store
   owner's own change (the listing *is* the opt-in) and removed the
   same way. Personal stores appear only here, and only as
-  pointers.
+  pointers. Pointers come in two honest kinds: **resolvable** (a
+  repo + path or URL another agent can fetch) and **declarative**
+  (a personal store's location on its owner's machine — it
+  declares that the store exists and is private, and is not a
+  fetchable link, nor meant to be).
 - **The generated index** (`index/manifest.json`,
   `index/knowledge.sqlite`, built by `tools/build_index.py`) —
   one row per entry for project stores the builder can read,
