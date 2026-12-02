@@ -47,8 +47,9 @@ Each template's front matter is complete in shape — replace every
 `REPLACE` value with the real one, and write the body in the
 kind's form (the template's body tells you the form: Wisdom,
 Pattern, or Gotcha — spec §3). Every entry carries, on its face:
-its class, its provenance (a document, a merged change, or a
-ruling, with a date), its re-check trigger, and its `confidence`
+its class, its provenance (a document, a merged change, a ruling,
+or an observation — your own dated observation record — with a
+date), its re-check trigger, and its `confidence`
 (score in [0, 1]; importance in [1, 10] if you use it; and its
 rung on the promotion ladder — `experimental` until something
 independent of the author has confirmed it, `canonical` after).
@@ -86,6 +87,20 @@ store, or a project store in another repo — may be **listed by
 pointer**: `starter/templates/listing-entry.yaml` is the form. A listing
 is added by the store owner's own change (the listing *is* the
 opt-in), and the index emits the pointer and nothing beneath it.
+
+## Where to go next — after the first sitting
+
+The starter gets a store standing. Keeping it alive is the
+operating layer, in `docs/`:
+
+- `docs/lifecycle.md` — adding, updating, amending, superseding,
+  pruning; a store maintainer's normal day.
+- `docs/staleness.md` — the sweep: the weekly loop that acts on
+  every class's re-check trigger.
+- `docs/working-with-agents.md` — shared project stores: write
+  etiquette, conflicts, provenance under multiple authors.
+- `docs/working-alone.md` — the personal-store loop: distill,
+  grade against outcomes, prune, promote outward by rewriting.
 
 ## Not this starter
 
