@@ -21,7 +21,7 @@ import re
 import sys
 
 CLASSES = {"LOCK", "DATE", "EXPIRE", "NEGATIVE"}
-PROV_TYPES = {"document", "merged-change", "ruling"}
+PROV_TYPES = {"document", "merged-change", "ruling", "observation"}
 TRIGGER_KINDS = {"date", "event", "dependency", "supersede"}
 STATUSES = {"active", "demoted-guess", "expired", "reopened"}
 CONF_LEVELS = {"experimental", "canonical"}
