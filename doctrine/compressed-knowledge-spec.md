@@ -143,8 +143,9 @@ fork. Summary, for grading convenience:
   change. The killing test *is* the entry's re-check trigger.
 
 Every entry, any kind, any tier, carries on its face: its class,
-its provenance (a document, a merged change, or a ruling, with a
-date), its re-check trigger, and — LOCK and NEGATIVE — its
+its provenance (a document, a merged change, a ruling, or an
+observation, with a date), its re-check trigger, and — LOCK and
+NEGATIVE — its
 load-bearing dependencies.
 
 ## 5. Store tiers (tier)
@@ -185,7 +186,7 @@ matter conforms to `schemas/entry.schema.json`:
 id: G.EXAMPLE.01
 class: EXPIRE
 provenance:
-  type: document        # document | merged-change | ruling
+  type: document        # document | merged-change | ruling | observation
   ref: "the document, change, or ruling this entry stands on"
   date: 2026-11-30
 trigger:
@@ -348,3 +349,15 @@ validator, against this spec's original position. Spec, schema,
 validator, and the valid fixture amended as one change; the
 ruling is recorded in the amendment's provenance here and in the
 schema's field description.
+
+**Amendment 2 — 2026-12-01 (founder ruling, Joseph, main chat
+2026-12-01 21:46 MST):** the provenance types gain a fourth:
+**observation** — an entry that stands on its author's own dated
+observation record. The gap was found by the cold dogfood
+(2026-12-01, stuck log #5): a personal store's core content is
+the agent's own observations, which fit none of document /
+merged-change / ruling, and the cold agent fudged them as
+`document`. An observation's `ref` names the observation record
+(the dated log, notes, or ledger the author can produce) and its
+`date` is the observation's date. Schema enum, validator, this
+spec, and the doctrine (amendment A3) amended as one change.
