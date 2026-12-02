@@ -1,12 +1,16 @@
 # Compressed Knowledge Management — Specification
 
-_The format specification for knowledge-home: the entry forms, the
-lifetime classes, the store tiers, and what the registry, the
-generated index, and the validator each do with them. Commissioned
-by Joseph, 2026-11-30 ("Spec it — use resources in AI-Workspace and
-HoloScript"). This spec composes the estate's existing sources; it
-invents no new format beside them. Where sources disagree, §8
-names the disagreement instead of silently picking one._
+**House language. You are a house agent or a house tool, and
+this spec is the contract you build and grade against** — the
+entry forms, the lifetime classes, the store tiers, and what
+the registry, the generated index, and the validator each do
+with them. When your output disagrees with this spec, your
+output is wrong; when this spec disagrees with the sources
+below, §8 names the disagreement and the spec gets amended —
+you don't improvise a third reading. Commissioned by Joseph,
+2026-11-30 ("Spec it — use resources in AI-Workspace and
+HoloScript"). This spec composes the estate's existing sources;
+it invents no new format beside them.
 
 **Sources, in the order they govern:**
 1. The uAA2++ format specification — `AI_Workspace`,
@@ -25,13 +29,15 @@ names the disagreement instead of silently picking one._
 
 ## 1. Purpose
 
-Knowledge that travels as copied documents rots in transit. The
-estate's answer, in one sentence: **knowledge is kept in compressed
-entries — typed by kind, dated and sourced on their faces, classed
-by lifetime, held in tiered stores — and machines read a generated
-index of the entries instead of re-reading the world.** This spec
-is the document the index builder, the one-sitting starter, and
-the cold dogfood build and grade against.
+Knowledge that travels as copied documents rots in transit — you
+have watched it happen. The house's answer, in one sentence:
+**knowledge is kept in compressed entries — typed by kind, dated
+and sourced on their faces, classed by lifetime, held in tiered
+stores — and you read a generated index of the entries instead of
+re-reading the world.** This spec is the document the index
+builder, the one-sitting starter, and the cold dogfood build and
+grade against. Build to it exactly; grade against it without
+mercy; amend it through §10 when it is wrong, never around it.
 
 ## 2. Three independent axes
 
