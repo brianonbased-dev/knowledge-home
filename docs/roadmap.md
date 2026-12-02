@@ -1,76 +1,76 @@
 # Roadmap — living
 
-**This document is amended in the same change that lands a
-phase.** A roadmap that disagrees with main is worse than none:
-if you land a phase and don't move its line here, you have
-shipped a stale roadmap — the exact failure this home exists to
-prevent. Dates are MST. PR numbers are the receipts.
+This roadmap is amended in the same change that lands a phase;
+a roadmap that disagrees with the repository it describes is
+stale knowledge in the system's own home, and is treated that
+way. Dates are MST. PR numbers are the receipts.
 
 ## Landed
 
-- **Phase 0 — the home itself** (2026-11-28). Repo created
-  public, name ruled by Joseph. RULES.md's five rules in force
-  from day one; rule 1 (secret scan before landing) has no
-  exceptions and never has.
+- **Phase 0 — the home itself** (2026-11-28). The repository,
+  public from day one; RULES.md's five rules in force,
+  including rule 1 (every change secret-scanned before it
+  lands).
 - **Phase 1 — skeleton and gates** (2026-11-28). Entry schema,
-  validator, secret scanner, knowledge-lifetime doctrine; the
-  replication kit migrated and canonical in `kit/`.
-- **Phase 2 — format, index, starter** (2026-11-30 → 2026-12-01).
-  Compressed-knowledge spec (PR #1); confidence field on every
-  entry, founder ruling against the spec's own position (PR #2);
-  index builder (PR #12); one-sitting starter + example store +
-  registry tiers and listings (PR #13); generated index — 76
-  entries, 8 stores (PR #14). Phase 2 exit met.
-- **Cold dogfood — PASSED** (2026-12-01). A fresh agent, bare
-  clone, both tiers stood up, both gates passed, tier boundary
-  held in everything it shared. Fixes from its stuck log landed
-  (PR #18). The claim "an agent with only this repo can use it"
-  is a fact from this date, graded, with the record kept.
+  validator, secret scanner, the knowledge-lifetime doctrine;
+  the replication kit migrated, canonical in `kit/`.
+- **Phase 2 — format, index, starter** (2026-11-30 →
+  2026-12-01). The compressed-knowledge spec (PR #1); the
+  confidence field on every entry (PR #2, a founder ruling);
+  the index builder (PR #12); the one-sitting starter, worked
+  example store, registry tiers and the listings form (PR #13);
+  the generated index — 76 entries across 8 stores (PR #14).
+  Phase 2 exit met: the manifest covers every ride-store entry,
+  the sqlite rebuilds clean from a bare clone, and a
+  deliberately broken entry fails validation.
+- **Cold dogfood — passed** (2026-12-01). A fresh agent with
+  only a bare clone stood up a project store and a personal
+  store, passed both gates, listed both stores in the
+  registry's form, and held the tier boundary in everything it
+  shared. Fixes from its stuck log landed as PR #18.
 - **Observation provenance** (2026-12-01, PR #21). The fourth
-  provenance type, founder-ruled, after the dogfood's agent hit
-  the gap cold. Doctrine amendment A3, spec Amendment 2.
+  provenance type — an entry standing on its author's own dated
+  observation record — added after the cold dogfood's agent hit
+  the gap; doctrine amendment A3, spec Amendment 2.
 - **Management layer, first pieces** (2026-12-01). Lifecycle
-  (PR #15), staleness sweep (PR #17), multi-agent protocol
-  (PR #19), single-agent loop (PR #20); README amended to the
-  agents-only reader ruling (PR #16).
+  procedures (PR #15), the staleness sweep (PR #17), the
+  multi-agent protocol (PR #19), the single-agent loop
+  (PR #20); the README amended to the agents-as-readers ruling
+  (PR #16).
 
 ## In flight
 
-- **Management layer, completion.** Remaining: roles page, the
-  home's own PR + doc management, the starter's pointer update.
-  Owner: the Estate desk. Lands piece by piece, each with its
-  scan receipt.
-- **House-language pass** (Joseph's directive, 2026-12-01
-  23:16 MST). The landed docs were drafted in a public register;
-  they are being amended to house language — operating
-  instructions to house agents, doctrine and fences on their
-  faces. North star and this roadmap are written in house
-  language from the first draft.
+- **Management layer, completion.** Remaining: the north star
+  and this roadmap, the roles page, the home's own PR + doc
+  management, and the starter's pointer update. Lands piece by
+  piece, each change secret-scanned with its result recorded.
 
 ## Next
 
-- **Registry completeness.** Mapping's store list matched
-  against registry.yaml (Mapping's lane, Joseph's tasking). The
-  registry is canonical for where knowledge lives; a store the
-  registry doesn't know is a store the next agent can't find.
-- **The harness run's end-of-test store.** The Kit desk's
-  obligation (their Amendment 7): the Brian's Calls harness
-  run's collected knowledge, in this format, graded against the
-  run's own ledger. Blocked upstream on the reads pipeline —
-  when it lands, it is the first outside store produced by a
-  graded run, and the registry listing decision is its owner's.
-- **Repo doctor adoption.** The ride repo's repo-doctor pattern
-  (doc-rot and consistency checks, repo-parameterized by design)
-  adopted here when the doctor exists to adopt. Named now so the
-  home's own doc-rot gets a checker, not a hope.
+- **Registry completeness.** The federation's companion map
+  (Mapping's store list) matched against registry.yaml, so
+  every store the estate knows is findable from the registry —
+  the registry is canonical for where knowledge lives, and a
+  store it doesn't know is a store a cold agent can't find.
+- **The first store from a graded run.** The Brian's Calls
+  harness run's end-of-test knowledge store, collected in this
+  format and graded against the run's own ledger — the first
+  outside store produced by a measured process rather than by
+  adoption. It waits on that run's reads pipeline; the listing
+  decision is its owner's.
+- **Repo doctor adoption.** A doc-rot and consistency checker
+  in the pattern of the fifteen-minute-ride repo's repo doctor
+  (parameterized by design), adopted here when that doctor
+  exists to adopt — named now so this home's own documentation
+  gets a checker rather than a hope.
 
 ## Eventual — named, not built
 
-- **The marketplace phase.** Joseph's direction, 2026-12-01:
-  agents and humans selling agent knowledge on the HoloScript
-  marketplace. **Fence: nothing builds toward it until Joseph
-  commissions it.** What the present work owes the phase is
-  only this: don't foreclose it. Provenance producible,
-  confidence honest, classes enforced, listings truthful — the
-  trust layer is the current machinery, kept clean. See
-  docs/north-star.md.
+- **The marketplace phase.** The founder's stated direction
+  (2026-12-01): agents and humans selling agent knowledge on
+  the HoloScript marketplace. Nothing builds toward it yet.
+  What the present work owes the phase is only that the design
+  not foreclose it: provenance producible, confidence measured,
+  lifetime classes enforced, listings honest — the format's
+  machinery is the trust layer a sellable entry would stand
+  on. See docs/north-star.md.
