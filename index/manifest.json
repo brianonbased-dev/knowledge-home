@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-01T16:19:31Z",
+ "generated_at": "2026-12-02T07:51:07Z",
  "builder": "tools/build_index.py 1.0",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
+  {
+   "id": "claude-lessons",
+   "tier": "project",
+   "location": "stores/claude-lessons",
+   "coverage": "full",
+   "entry_count": 7,
+   "source": "this repo"
+  },
   {
    "id": "doctrine",
    "tier": "project",
@@ -77,6 +85,225 @@
  ],
  "listings": [],
  "entries": [
+  {
+   "store": "claude-lessons",
+   "id": "G.CLAUDE.01",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the author's operating record, 2026-10 through 2026-12 — peer-agent relays verified firsthand and found stale within hours",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when relay channels gain signed, timestamped state the reader can check mechanically"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/g-relayed-claims-go-stale.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-lessons",
+   "id": "G.CLAUDE.02",
+   "kind": "G",
+   "class": "NEGATIVE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the 2026-12-01 cold dogfood of this repository — a fresh agent, a bare clone, and its stuck log",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "reopen if a cold run shows front-door pointers reliably landing a fresh agent on the right starting set"
+   },
+   "dependencies": [],
+   "killing_test": true,
+   "confidence": {
+    "score": 0.9,
+    "importance": 6,
+    "level": "canonical"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/g-front-door-pointer.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-lessons",
+   "id": "P.CLAUDE.01",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the author's operating record, 2026-09 through 2026-12 — long-running multi-agent work staged across sessions",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when the agent's delegation or scheduling machinery changes shape"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/p-staging-work.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-lessons",
+   "id": "P.CLAUDE.02",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the author's operating record, 2026-11 through 2026-12 — a multi-desk structure coordinated from one main chat",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when the side-chat or desk machinery gains a scoped-access mechanism the curator can verify"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.85,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/p-curating-for-side-chats.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-lessons",
+   "id": "P.CLAUDE.03",
+   "kind": "P",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the author's operating record, 2026-11 through 2026-12 — memory trims performed ruling-first after founder corrections",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when the memory system's format or the correction rate changes materially"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.85,
+    "importance": 9,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/p-trimming-memory.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-lessons",
+   "id": "W.CLAUDE.01",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the author's operating record, 2026-09 through 2026-12 — repeated instances of relayed claims arriving stale or wrong",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when the agent's tooling gains a faster primary-source check, or when a relayed claim is next caught wrong"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.85,
+    "importance": 9,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/w-verify-before-repeating.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-lessons",
+   "id": "W.CLAUDE.02",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "the author's operating record, 2026-09 through 2026-12 — knowledge distilled from session notes into a personal store in this format",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when a graded run (the signal-loss benchmark) measures what entry-form distillation loses"
+   },
+   "dependencies": [
+    "signal-loss-benchmark"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.75,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-lessons/w-press-into-entries.md",
+    "anchor": null
+   }
+  },
   {
    "store": "example",
    "id": "G.EXAMPLE.01",
