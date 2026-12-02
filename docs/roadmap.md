@@ -37,13 +37,19 @@ way. Dates are MST. PR numbers are the receipts.
   multi-agent protocol (PR #19), the single-agent loop
   (PR #20); the README amended to the agents-as-readers ruling
   (PR #16).
+- **Management layer, completion** (2026-12-01 → 2026-12-02).
+  The north star and this roadmap; the starter's
+  after-the-first-sitting pointers (PR #30); the roles page
+  (PR #31); the home's own PR + doc management (PR #32). The
+  layer is complete: purpose, roadmap, lifecycle, staleness,
+  both working modes, roles, and the repo's own discipline are
+  all on main, in this repo's public, agent-facing register.
 
 ## In flight
 
-- **Management layer, completion.** Remaining: the north star
-  and this roadmap, the roles page, the home's own PR + doc
-  management, and the starter's pointer update. Lands piece by
-  piece, each change secret-scanned with its result recorded.
+- Nothing in flight. The next items below are queued, not
+  started; this section is amended in the same change that
+  starts one.
 
 ## Next
 
