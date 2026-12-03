@@ -69,6 +69,15 @@ way. Dates are MST. PR numbers are the receipts.
   (parameterized by design), adopted here when that doctor
   exists to adopt — named now so this home's own documentation
   gets a checker rather than a hope.
+- **The Railway mirror.** Commissioned 2026-12-02: the ride's
+  engine reads its knowledge from a mirror of this home on
+  Railway and writes its own gotchas, patterns, and wisdoms
+  back as candidates. The home's side of the design — the
+  contract for mirroring, the candidate queue, and the
+  promotion path — is filed at docs/railway-mirror.md. The
+  service build is the ride side's; the first candidate
+  promoted through the path it specifies is this item's
+  landing receipt.
 
 ## Eventual — named, not built
 
