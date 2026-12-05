@@ -1,13 +1,54 @@
-# Signal-loss benchmark — battery, FROZEN 2026-12-02
+# Signal-loss benchmark — battery, DRAFT (frozen 2026-12-02; freeze lifted 2026-12-04)
 
-*Frozen under the founder's word to proceed (2026-12-02), per
-`docs/signal-loss-benchmark.md`: the battery is frozen before
-the first run; changing a question after seeing answers voids
-the run. Reference date: 2026-12-02 — the freeze date, so the
-reality section stands as written, no re-base needed. If a
-later run reuses this battery, its run owner re-bases the
-reality section to the record on run day and re-freezes; the
-vision and decision sections are stable across dates.*
+## Status amendment — 2026-12-04: the freeze is lifted; this battery is a draft
+
+This battery was frozen on 2026-12-02 (PR #40) and the freeze
+record stands below, unedited. The freeze is now lifted and
+the battery re-opens as a **draft**, on the following record:
+
+- **The hold recommendation predates the freeze.** Harbor's
+  recommendation, put to the founder on 2026-12-02 and
+  restated on 2026-12-03, was to *hold the battery as a draft
+  and re-base it at run time*: a battery frozen well before
+  its run grades a store against stale reality — its reality
+  section is true of the freeze date, not of the run — while
+  the freeze discipline itself (no question changes after
+  answers are seen) is fully preserved by freezing on run
+  day, on a reality section re-based to that day's record.
+- **The freeze's authorship was never confirmed.** The freeze
+  executed on the founder's "Continue" after the freeze-vs-
+  hold choice was put to him. On 2026-12-03 Harbor flagged to
+  the founder that the freeze had landed opposite the hold
+  recommendation, and that his word would re-open it as a
+  draft if the freeze was not his call. No confirmation that
+  it was his call appears in the record.
+- **The founder has now delegated the question.** On
+  2026-12-04 the founder declined to rule on the battery's
+  substance and delegated it to Harbor's recommendation
+  ("just your recommendation is fine"). The recommendation
+  on record is the hold. It is applied here.
+- **Effect.** This battery stands as a draft. The first run
+  does **not** execute under the 2026-12-02 frozen plan.
+  §5's run plan stands as the plan for a future run, with
+  one step added ahead of it: the run owner re-bases the
+  reality section to the record on run day and freezes the
+  battery then, before any arm runs. (§2's keys are graded
+  against rulings, not dates, and stand; §3's plant stands.)
+  Run 1 additionally still awaits its cross-family grader
+  seat (issue #41).
+
+---
+
+*Freeze record (2026-12-02, superseded as to status by the
+amendment above): frozen under the founder's word to proceed
+(2026-12-02), per `docs/signal-loss-benchmark.md`: the
+battery is frozen before the first run; changing a question
+after seeing answers voids the run. Reference date:
+2026-12-02 — the freeze date, so the reality section stands
+as written, no re-base needed. If a later run reuses this
+battery, its run owner re-bases the reality section to the
+record on run day and re-freezes; the vision and decision
+sections are stable across dates.*
 
 *Separation: the arms receive §1 only (the questions and the
 brief task). The answer keys (§2) go to the grader alone. The
