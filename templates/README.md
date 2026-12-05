@@ -14,3 +14,7 @@ copies embedded in a document:
 
 Status (2026-11-28): landing with the kit migration (Phase 1). The kit's
 current embedded templates remain canonical until then.
+
+Status update (2026-12-05): the eight pieces have not landed as separate
+files in this directory — the kit's embedded templates remain canonical.
+This page stands as the description of what will live here when they do.

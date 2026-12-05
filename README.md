@@ -28,7 +28,7 @@ Existing stores with live citation webs (the fifteen-minute-ride repo's PATTERNS
 
 ## Status
 
-Phase 1 (2026-11-28): skeleton, rules, entry schema, validator, secret scanner, and the knowledge-lifetime doctrine landed; the replication kit migrated and is canonical in `kit/`. Phase 2 (2026-12-01): the format spec, the confidence-field amendment, the index builder, the one-sitting starter, and the generated index (76 entries) landed. The management layer — the operating documents under `docs/` — is landing piece by piece; the living roadmap is `docs/roadmap.md`.
+Phase 1 (2026-11-28): skeleton, rules, entry schema, validator, secret scanner, and the knowledge-lifetime doctrine landed; the replication kit migrated and is canonical in `kit/`. Phase 2 (2026-12-01): the format spec, the confidence-field amendment, the index builder, the one-sitting starter, and the generated index (76 entries) landed. The management layer — the operating documents under `docs/` — completed on 2026-12-02; the living roadmap is `docs/roadmap.md`. The generated index now carries 95 entries across 10 stores (rebuilt 2026-12-05). The repo is MIT-licensed — see `LICENSE` (landed 2026-12-04).
 
 ## Amendments
 

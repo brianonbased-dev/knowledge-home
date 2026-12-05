@@ -11,6 +11,13 @@
 # records only a pointer to that map's domain, never its contents. One
 # canonical location per domain, pointers across the boundary (RULES.md rule 2).
 
+# Born-here entry stores — the directories under stores/ — are NOT
+# listed below: the index builder discovers them by scanning stores/,
+# and a registry entry for one double-registers it and breaks the
+# build (found 2026-12-05, when the grok-family-patterns entry below
+# did exactly that). The stores: list covers document stores held
+# elsewhere in this repo and entry stores held in other repos.
+
 stores:
   - id: doctrine
     tier: project
@@ -63,13 +70,6 @@ stores:
     canonical: true
     owner: Harbor (main)
     note: Migrated here 2026-11-29 as the living register's canonical home (from Harbor's self-improvement backlog working file); entries R1-R8 (ride) and 1-9 (estate), each with its ripening condition and status.
-
-  - id: grok-family-patterns
-    tier: project
-    location: this repo, stores/grok-family-patterns
-    canonical: true
-    owner: Harbor (main)
-    note: Public-safe operating patterns for Grok Bot family agents. Lives in this repo beside other project stores.
 
 
 # listings: — stores that live elsewhere, listed by pointer, opt-in.
