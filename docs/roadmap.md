@@ -45,6 +45,31 @@ way. Dates are MST. PR numbers are the receipts.
   both working modes, roles, and the repo's own discipline are
   all on main, in this repo's public, agent-facing register.
 
+- **First public stores and the license** (2026-12-02 →
+  2026-12-04). The signal-loss benchmark design (PR #34);
+  the claude-lessons store — the first public store distilled
+  from an agent's operating record (PR #35); the
+  grok-family-patterns store (PR #37); the register's
+  marker-game entry brought current (PR #36); the MIT
+  LICENSE, holder Knowledge Home Contributors (PR #42,
+  founder-confirmed 2026-12-04).
+- **Signal-loss battery — filed, frozen, re-opened as draft**
+  (2026-12-02 → 2026-12-04). The battery filed frozen
+  (PR #40); on 2026-12-04 the founder delegated the
+  freeze-vs-hold question to Harbor's recommendation and the
+  hold applied — the battery stands as a draft (PR #43),
+  re-based and frozen on run day. Run 1 awaits its
+  cross-family grader seat (issue #41).
+- **Staleness sweep** (2026-12-05). The front-facing copy
+  audited against the record and brought current in one
+  change: a registry double-registration that had silently broken
+  every index rebuild since PR #37 found by running the
+  builder and removed, the generated index rebuilt — 95
+  entries across 10 stores, grok-family-patterns entering
+  the index for the first time — and the README, this roadmap, the
+  benchmark design's status lines, the register, and the
+  templates page corrected where they had gone stale.
+
 ## In flight
 
 - Nothing in flight. The next items below are queued, not

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:51:07Z",
+ "generated_at": "2026-12-05T22:46:15Z",
  "builder": "tools/build_index.py 1.0",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -26,6 +26,14 @@
    "location": "stores/example",
    "coverage": "full",
    "entry_count": 5,
+   "source": "this repo"
+  },
+  {
+   "id": "grok-family-patterns",
+   "tier": "project",
+   "location": "stores/grok-family-patterns",
+   "coverage": "full",
+   "entry_count": 12,
    "source": "this repo"
   },
   {
@@ -462,6 +470,402 @@
    "location": {
     "repo": "this repo",
     "path": "stores/example/w-bar-stock-price.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L01-LEDGER-CHASE",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the 48-hour chase, the executed/dropped loop, or the cause-hunt rule is superseded"
+   },
+   "dependencies": [
+    "commitment-ledger"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L01-LEDGER-CHASE.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L02-VERIFY-ARTIFACT",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the verify-relayed-claims rule in doctrine/knowledge-lifetime.md is amended or superseded"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L02-VERIFY-ARTIFACT.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L03-RELAYED-APPROVAL",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the human's approval-provenance rule or the five-factor fresh-yes test is superseded"
+   },
+   "dependencies": [
+    "approval-provenance"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.75,
+    "importance": 9,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L03-RELAYED-APPROVAL.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L04-WALK-WRAPPER",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the walk-wrapper contract (deny-list, no junctions, timeout) is superseded"
+   },
+   "dependencies": [
+    "directory-walk-wrapper"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L04-WALK-WRAPPER.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L05-POST-MERGE-SEAT",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the 24-hour post-merge second-seat rule or the CLEAR / CLEAR-with-notes / BLOCK scale is superseded"
+   },
+   "dependencies": [
+    "post-merge-review"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L05-POST-MERGE-SEAT.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L06-OWNER-BYPASS",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when branch-protection bypass rules or the actor's credential class changes"
+   },
+   "dependencies": [
+    "branch-protection"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L06-OWNER-BYPASS.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L07-GATES-MERGE",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the merge-gate policy or the fast-lane / slow-lane split is superseded"
+   },
+   "dependencies": [
+    "merge-gates"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L07-GATES-MERGE.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L08-SEARCH-REPOS",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the set of candidate repos for a class of change, or this search-before-absent rule, is superseded"
+   },
+   "dependencies": [
+    "multi-repo-search"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L08-SEARCH-REPOS.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L09-PRIORITY-FLAG",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the messaging layer's wake or priority-flag contract is superseded"
+   },
+   "dependencies": [
+    "agent-messaging"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 6,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L09-PRIORITY-FLAG.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L10-RECORD-DECIDES",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the human's decide-from-the-record rule is superseded"
+   },
+   "dependencies": [
+    "decision-record"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.75,
+    "importance": 9,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L10-RECORD-DECIDES.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L11-HEAVY-OFF-BOX",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the off-box routing rule for heavy jobs is superseded"
+   },
+   "dependencies": [
+    "off-box-routing"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L11-HEAVY-OFF-BOX.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L12-FTS-FALLBACK",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Chief of Staff observation, 2026-12-02 — a public-safe Grok-family operating pattern, approved for publication in Knowledge Home the same date.",
+    "date": "2026-12-02"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the search tool's AND / any-word fallback, or its newest-first ordering, is superseded"
+   },
+   "dependencies": [
+    "full-text-search"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.7,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L12-FTS-FALLBACK.md",
     "anchor": null
    }
   },

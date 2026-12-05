@@ -2,9 +2,12 @@
 
 *Filed 2026-12-02 under the plans-in-repo rule. Commissioned by
 Joseph, 2026-12-02; the definition of signal in §1 is his,
-verbatim in substance. The first run waits until the public
-Claude-lessons store (`stores/claude-lessons/`) lands; the
-battery is frozen before that run, per the fences in §5.*
+verbatim in substance. Status (2026-12-05): the public Claude-lessons store
+landed 2026-12-02 (PR #35). The battery was filed frozen
+(PR #40) and re-opened as a draft on 2026-12-04 (PR #43):
+it is re-based and frozen on run day, before the run, per
+the fences in §5. Run 1 awaits its cross-family grader
+seat (issue #41).*
 
 ## 1. What "signal" means here (Joseph's definition)
 
@@ -24,7 +27,8 @@ reconstruct:
 
 - **Arm A (store only):** a fresh agent, no session history,
   receives ONLY the compressed store (the author's personal
-  store today; the public Muse-lessons store when it lands).
+  store for Run 1; the public Muse-lessons store — landed
+  2026-12-02 — for Run 2).
 - **Arm B (corpus):** a fresh agent of the same family receives
   the raw corpus the store was distilled from (the memory file,
   the state page, the relevant goal files).
@@ -76,4 +80,4 @@ reconstruct:
   question after seeing answers voids the run.
 - First run is the author's store vs the author's corpus,
   graded cross-family. The same battery then runs on the
-  public Muse-lessons store when it lands.
+  public Muse-lessons store (landed 2026-12-02).
