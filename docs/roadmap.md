@@ -19,8 +19,8 @@ way. Dates are MST. PR numbers are the receipts.
   confidence field on every entry (PR #2, a founder ruling);
   the index builder (PR #12); the one-sitting starter, worked
   example store, registry tiers and the listings form (PR #13);
-  the generated index — 76 entries across 8 stores (PR #14).
-  Phase 2 exit met: the manifest covers every ride-store entry,
+  the generated index (PR #14).
+  Phase 2 exit was then recorded against the original index shape;
   the sqlite rebuilds clean from a bare clone, and a
   deliberately broken entry fails validation.
 - **Cold dogfood — passed** (2026-12-01). A fresh agent with
@@ -64,11 +64,16 @@ way. Dates are MST. PR numbers are the receipts.
   audited against the record and brought current in one
   change: a registry double-registration that had silently broken
   every index rebuild since PR #37 found by running the
-  builder and removed, the generated index rebuilt — 95
-  entries across 10 stores, grok-family-patterns entering
+  builder and removed, the generated index rebuilt,
+  grok-family-patterns entering
   the index for the first time — and the README, this roadmap, the
   benchmark design's status lines, the register, and the
   templates page corrected where they had gone stale.
+
+- **Private-store index boundary** (2026-12-12, founder ruling).
+  The public index carries public stores only, and the builder
+  fails if an entry's source is a private store. This changes the
+  current index only; git history is not rewritten.
 
 ## In flight
 

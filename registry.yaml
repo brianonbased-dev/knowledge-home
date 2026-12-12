@@ -18,6 +18,7 @@
 # did exactly that). The stores: list covers document stores held
 # elsewhere in this repo and entry stores held in other repos.
 
+# Private house stores exist and aren't published.
 stores:
   - id: doctrine
     tier: project
@@ -25,37 +26,6 @@ stores:
     canonical: true
     owner: Harbor (main)
     note: Standing doctrines and their dated amendments.
-
-  - id: ride-patterns
-    tier: project
-    location: brianonbased-dev/fifteen-minute-ride, knowledge/PATTERNS.md
-    citation_prefix: P
-    canonical: true
-    owner: Live Window desk
-    note: Registered and indexed in place; entry numbers are cited across the ride repo's PRs.
-
-  - id: ride-gotchas
-    tier: project
-    location: brianonbased-dev/fifteen-minute-ride, knowledge/GOTCHAS.md
-    citation_prefix: G
-    canonical: true
-    owner: Live Window desk
-    note: Registered and indexed in place.
-
-  - id: ride-wisdoms
-    tier: project
-    location: brianonbased-dev/fifteen-minute-ride, knowledge/WISDOMS.md
-    citation_prefix: W
-    canonical: true
-    owner: Live Window desk
-    note: Registered and indexed in place.
-
-  - id: ride-dated-state
-    tier: project
-    location: brianonbased-dev/fifteen-minute-ride, knowledge/MEMORY.md
-    canonical: true
-    owner: Live Window desk
-    note: Dated-state deposit (values that rot, kept out of the locked entries).
 
   - id: replication-kit
     tier: project
