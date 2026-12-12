@@ -13,12 +13,14 @@ Coverage rules, per the spec:
 - Front-matter entry stores (this repo's stores/*/) are validated with
   tools/validate_entries.py before indexing; an invalid entry fails the
   build loudly and nothing is written.
-- Public registered section stores may be parsed from an
+- Every registered store and listing must declare ``visibility: public``
+  or ``visibility: private``; a missing or unknown value refuses the
+  build. Public registered section stores may be parsed from an
   operator-supplied checkout. A store marked ``visibility: private``
   is ALWAYS omitted from this public index, even when a checkout
   is supplied: no store row and no entry metadata. The build
   refuses if a private-store entry reaches the manifest by any path.
-- Document stores (doctrine, kit, the register, dated state) are pointer
+- Document stores are pointer
   records: location and owner, no entry expansion.
 - Registry listings are pointer rows only. A personal-tier store is
   NEVER expanded, even if a checkout of one is offered — its row is the
@@ -40,7 +42,7 @@ from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import validate_entries  # the enforcement source for front-matter entries
 
-BUILDER_VERSION = "1.1"
+BUILDER_VERSION = "1.2"
 SECTION_STORE_FILES = {"PATTERNS.md", "GOTCHAS.md", "WISDOMS.md"}
 HEADING_RE = re.compile(r"^## ([PGW][\w.]*?)\.\s+(.*)$")
 ANNOTATION_RE = re.compile(r"_Class:\s*(.+?)_\n", re.S)
@@ -161,7 +163,7 @@ ENTRY_START_RE = re.compile(
 
 def collect_section_store(store_id, tier, repo_label, filepath, rel):
     """Section stores carry entries in two grammars, both measured in the
-    ride stores: heading entries (`## P1. Title` — PATTERNS, WISDOMS) and
+    section stores: heading entries (`## P1. Title` — PATTERNS, WISDOMS) and
     bold-lead entries (`**G1. Title**` under topic headings — GOTCHAS).
     Each entry closes with its annotation line; fields the annotation
     does not carry stay null."""
@@ -176,8 +178,7 @@ def collect_section_store(store_id, tier, repo_label, filepath, rel):
     for i, (pos, entry_id, title) in enumerate(starts):
         end = starts[i + 1][0] if i + 1 < len(starts) else len(text)
         # No cut at topic headings: a trailing entry's annotation can sit
-        # below the next topic heading (measured in GOTCHAS: G5's
-        # annotation follows the "## Railway" heading). Annotations stay
+        # below the next topic heading. Annotations stay
         # in entry order, so the first one in the span is the entry's own.
         block = text[pos:end]
         # The annotation line, parsed by its labeled segments — the faces
@@ -250,12 +251,22 @@ def refuse_private_entries(entries, private_store_ids):
             + ", ".join(leaked))
 
 
+def require_visibility(records, kind):
+    for record in records:
+        if record.get("visibility", "").lower() not in {"public", "private"}:
+            raise BuildError(
+                f"registry {kind} {record.get('id')!r} must declare "
+                "visibility: public or visibility: private")
+
+
 # ---------- the build ----------
 
 def build(root, checkouts):
     """checkouts: {repo_name: local_path}. Returns the manifest dict."""
     with open(os.path.join(root, "registry.yaml"), encoding="utf-8") as fh:
         reg_stores, reg_listings = parse_registry(fh.read())
+    require_visibility(reg_stores, "store")
+    require_visibility(reg_listings, "listing")
     stores_out, entries_out, errors = [], [], []
     private_store_ids = {s.get("id") for s in reg_stores
                          if s.get("visibility", "").lower() == "private"}
@@ -310,7 +321,7 @@ def build(root, checkouts):
                                    "(confidence, dependencies, trigger kind, "
                                    "provenance date) are null"})
                 continue
-        reason = ("dated-state deposit — not entry-formatted"
+        reason = ("document deposit — not entry-formatted"
                   if not base else "no checkout supplied for the registered repo")
         stores_out.append({"id": sid, "tier": tier, "location": loc,
                            "coverage": "pointer-only", "entry_count": None,
@@ -324,6 +335,8 @@ def build(root, checkouts):
     # Listings: pointer rows only, never expanded (spec §7).
     listings_out = []
     for l in reg_listings:
+        if l.get("visibility", "").lower() == "private":
+            continue
         listings_out.append({"id": l.get("id"), "tier": l.get("tier"),
                              "pointer": l.get("pointer"), "owner": l.get("owner"),
                              "listed": l.get("listed"), "scope": l.get("scope"),
@@ -435,7 +448,7 @@ SECTION_FILE = """# PATTERNS — fixture
 
 The pattern's measured claim. (`research/fixture.md`)
 
-_Class: LOCK · Provenance: `research/fixture.md` (10 windows) · Re-check: corpus supersession._
+_Class: LOCK · Provenance: `research/fixture.md` (10 cases) · Re-check: corpus supersession._
 ## P2. A second fixture pattern
 
 Another claim.
@@ -455,7 +468,8 @@ _Class: LOCK · Provenance: incident — bit 2026-11-20 · Re-check: when the fi
 
 REGISTRY = """stores:
   - id: fixture-store-1
-    location: example/ride, knowledge/PATTERNS.md
+    visibility: public
+    location: example/project, knowledge/PATTERNS.md
     citation_prefix: P
     canonical: true
     owner: fixture
@@ -463,7 +477,7 @@ REGISTRY = """stores:
   - id: private-patterns
     tier: project
     visibility: private
-    location: example/ride, knowledge/PATTERNS.md
+    location: example/project, knowledge/PATTERNS.md
     canonical: true
     owner: fixture
     note: private fixture store, omitted.
@@ -471,6 +485,7 @@ REGISTRY = """stores:
 listings:
   - id: someones-personal
     tier: personal
+    visibility: public
     pointer: their-machine.example/store
     owner: fixture owner
     listed: 2026-12-01
@@ -489,18 +504,18 @@ def selftest():
         fh.write("# demo store\ntier: project\n")
     with open(os.path.join(root, "stores", "demo", "w-test.md"), "w") as fh:
         fh.write(VALID_ENTRY)
-    ride = os.path.join(tmp, "ride")
-    os.makedirs(os.path.join(ride, "knowledge"))
-    with open(os.path.join(ride, "knowledge", "PATTERNS.md"), "w") as fh:
+    project = os.path.join(tmp, "project")
+    os.makedirs(os.path.join(project, "knowledge"))
+    with open(os.path.join(project, "knowledge", "PATTERNS.md"), "w") as fh:
         fh.write(SECTION_FILE)
-    gpath = os.path.join(ride, "knowledge", "GOTCHAS.md")
+    gpath = os.path.join(project, "knowledge", "GOTCHAS.md")
     with open(gpath, "w") as fh:
         fh.write(GOTCHA_FILE)
-    grows = collect_section_store("fixture-store-2", "project", "example/ride",
+    grows = collect_section_store("fixture-store-2", "project", "example/project",
                                   gpath, "knowledge/GOTCHAS.md")
     assert len(grows) == 1 and grows[0]["id"] == "G1" and grows[0]["class"] == "LOCK", grows
 
-    manifest = build(root, {"example/ride": ride})
+    manifest = build(root, {"example/project": project})
     ids = {(e["store"], e["id"]) for e in manifest["entries"]}
     assert ("demo", "W.TEST.01") in ids, f"front-matter entry missing: {ids}"
     assert ("fixture-store-1", "P1") in ids and ("fixture-store-1", "P2") in ids, ids
@@ -513,25 +528,47 @@ def selftest():
         "a personal listing was expanded — rule 4 breach in the builder itself"
     assert not any(s["id"] == "private-patterns" for s in manifest["stores"]), "private store row leaked"
     assert not any(e["store"] == "private-patterns" for e in manifest["entries"])
-    refuse_private_entries(manifest["entries"], {"private-patterns"})  # clean: green
+    # Full-build fault: an entry reaches collection under a private
+    # registered store id by another path. Only the build's final guard
+    # call can refuse it, so removing that call turns this test red.
+    planted = os.path.join(root, "stores", "private-patterns")
+    os.makedirs(planted)
+    with open(os.path.join(planted, "README.md"), "w") as fh:
+        fh.write("# planted store\ntier: project\n")
+    with open(os.path.join(planted, "w-test.md"), "w") as fh:
+        fh.write(VALID_ENTRY)
     try:
-        refuse_private_entries(manifest["entries"] + [{"store": "private-patterns", "id": "PLANTED"}],
-                               {"private-patterns"})
+        build(root, {"example/project": project})
     except BuildError as e:
         assert "private-store entry metadata refused" in str(e), str(e)
     else:
         raise AssertionError("selftest: planted private entry was ACCEPTED")
+    os.remove(os.path.join(planted, "w-test.md"))
+    os.remove(os.path.join(planted, "README.md"))
+    os.rmdir(planted)
+
+    # Fail closed when visibility is absent.
+    with open(os.path.join(root, "registry.yaml"), "w") as fh:
+        fh.write(REGISTRY.replace("    visibility: public\n", "", 1))
+    try:
+        build(root, {"example/project": project})
+    except BuildError as e:
+        assert "must declare visibility" in str(e), str(e)
+    else:
+        raise AssertionError("selftest: unmarked store was ACCEPTED")
+    with open(os.path.join(root, "registry.yaml"), "w") as fh:
+        fh.write(REGISTRY)
 
     with open(os.path.join(root, "stores", "demo", "g-test.md"), "w") as fh:
         fh.write(BROKEN_ENTRY)
     try:
-        build(root, {"example/ride": ride})
+        build(root, {"example/project": project})
     except BuildError as e:
         assert "killing test" in str(e), str(e)
     else:
         raise AssertionError("selftest: build ACCEPTED a NEGATIVE with no killing test")
     print("selftest OK: fm + public section entries indexed; personal/private "
-          "stores omitted/pointer-only; planted private entry RED, clean GREEN; "
+          "stores omitted/pointer-only; full-build planted private entry and unmarked store RED, clean GREEN; "
           "broken NEGATIVE refused the build")
     return 0
 

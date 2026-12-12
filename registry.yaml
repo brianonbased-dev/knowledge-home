@@ -19,9 +19,11 @@
 # elsewhere in this repo and entry stores held in other repos.
 
 # Private house stores exist and aren't published.
+# Every store and listing below must declare visibility: public or private.
 stores:
   - id: doctrine
     tier: project
+    visibility: public
     location: this repo, doctrine/
     canonical: true
     owner: Harbor (main)
@@ -29,6 +31,7 @@ stores:
 
   - id: replication-kit
     tier: project
+    visibility: public
     location: this repo, kit/
     canonical: true
     owner: Kit & Harness desk
@@ -36,6 +39,7 @@ stores:
 
   - id: unwritten-register
     tier: project
+    visibility: public
     location: this repo, register/REGISTER.md
     canonical: true
     owner: Harbor (main)
@@ -52,6 +56,7 @@ stores:
 # listing-entry.yaml):
 #   - id: store-id
 #     tier: personal | project
+#     visibility: public | private
 #     pointer: repo + path, or URL
 #     owner: who keeps it
 #     listed: YYYY-MM-DD

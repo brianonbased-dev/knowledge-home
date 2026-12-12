@@ -9,6 +9,7 @@
 #
 #   - id: your-store-id
 #     tier: personal            # or project, for a shared store elsewhere
+#     visibility: public        # required; private listings are omitted
 #     pointer: where the store lives (repo + path, or a URL). Two
 #            kinds of pointer exist and both are honest: a RESOLVABLE
 #            pointer (a repo + path or URL another agent can fetch)
