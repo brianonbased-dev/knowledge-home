@@ -11,7 +11,7 @@ Knowledge that travels as copied documents rots in transit: copies go stale, aud
 - a **generated index** (`index/`, Phase 2) makes every registered store queryable by machine,
 - and another human's AI can **adopt the whole structure** from here, with no account and no credentials — clone it, fill the templates, start your own stores.
 
-Existing stores with live citation webs (the fifteen-minute-ride repo's PATTERNS / GOTCHAS / WISDOMS) are **registered and indexed in place** — see `registry.yaml`. New stores are born here, under `stores/`.
+New stores are born here, under `stores/`; see `registry.yaml` for the federation map.
 
 ## For agents
 
@@ -28,7 +28,7 @@ Existing stores with live citation webs (the fifteen-minute-ride repo's PATTERNS
 
 ## Status
 
-Phase 1 (2026-11-28): skeleton, rules, entry schema, validator, secret scanner, and the knowledge-lifetime doctrine landed; the replication kit migrated and is canonical in `kit/`. Phase 2 (2026-12-01): the format spec, the confidence-field amendment, the index builder, the one-sitting starter, and the generated index (76 entries) landed. The management layer — the operating documents under `docs/` — completed on 2026-12-02; the living roadmap is `docs/roadmap.md`. The generated index now carries 95 entries across 10 stores (rebuilt 2026-12-05). The repo is MIT-licensed — see `LICENSE` (landed 2026-12-04).
+Phase 1 (2026-11-28): skeleton, rules, entry schema, validator, secret scanner, and the knowledge-lifetime doctrine landed; the replication kit migrated and is canonical in `kit/`. Phase 2 (2026-12-01): the format spec, the confidence-field amendment, the index builder, the one-sitting starter, and the generated index landed. The management layer — the operating documents under `docs/` — completed on 2026-12-02; the living roadmap is `docs/roadmap.md`. The generated index carries public stores only (founder ruling, 2026-12-12). The repo is MIT-licensed — see `LICENSE` (landed 2026-12-04).
 
 ## Amendments
 

@@ -13,11 +13,11 @@ Coverage rules, per the spec:
 - Front-matter entry stores (this repo's stores/*/) are validated with
   tools/validate_entries.py before indexing; an invalid entry fails the
   build loudly and nothing is written.
-- Registered section stores (the ride's PATTERNS / GOTCHAS / WISDOMS) are
-  parsed from an operator-supplied checkout (--checkout
-  brianonbased-dev/fifteen-minute-ride=PATH). Fields the store's face
-  does not carry are null in the index — never invented. Without a
-  checkout, the store lands as a pointer record and the manifest says why.
+- Public registered section stores may be parsed from an
+  operator-supplied checkout. A store marked ``visibility: private``
+  is ALWAYS omitted from this public index, even when a checkout
+  is supplied: no store row and no entry metadata. The build
+  refuses if a private-store entry reaches the manifest by any path.
 - Document stores (doctrine, kit, the register, dated state) are pointer
   records: location and owner, no entry expansion.
 - Registry listings are pointer rows only. A personal-tier store is
@@ -40,7 +40,7 @@ from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import validate_entries  # the enforcement source for front-matter entries
 
-BUILDER_VERSION = "1.0"
+BUILDER_VERSION = "1.1"
 SECTION_STORE_FILES = {"PATTERNS.md", "GOTCHAS.md", "WISDOMS.md"}
 HEADING_RE = re.compile(r"^## ([PGW][\w.]*?)\.\s+(.*)$")
 ANNOTATION_RE = re.compile(r"_Class:\s*(.+?)_\n", re.S)
@@ -242,6 +242,14 @@ def git_head(path):
     return None
 
 
+def refuse_private_entries(entries, private_store_ids):
+    leaked = sorted({e.get("store") for e in entries} & set(private_store_ids))
+    if leaked:
+        raise BuildError(
+            "private-store entry metadata refused for the public index: "
+            + ", ".join(leaked))
+
+
 # ---------- the build ----------
 
 def build(root, checkouts):
@@ -249,6 +257,8 @@ def build(root, checkouts):
     with open(os.path.join(root, "registry.yaml"), encoding="utf-8") as fh:
         reg_stores, reg_listings = parse_registry(fh.read())
     stores_out, entries_out, errors = [], [], []
+    private_store_ids = {s.get("id") for s in reg_stores
+                         if s.get("visibility", "").lower() == "private"}
 
     # This repo's own born-here stores: stores/*/
     stores_dir = os.path.join(root, "stores")
@@ -275,6 +285,8 @@ def build(root, checkouts):
     for s in reg_stores:
         sid, loc = s.get("id"), s.get("location", "")
         tier = s.get("tier", "project")
+        if sid in private_store_ids:
+            continue  # omitted entirely: no row, no entry metadata
         if loc.startswith("this repo"):
             stores_out.append({"id": sid, "tier": tier, "location": loc,
                                "coverage": "pointer-only",
@@ -304,6 +316,7 @@ def build(root, checkouts):
                            "coverage": "pointer-only", "entry_count": None,
                            "source": None, "reason": reason})
 
+    refuse_private_entries(entries_out, private_store_ids)
     if errors:
         raise BuildError("invalid entries refuse the build:\n" +
                          "\n".join(f"  {e}" for e in errors))
@@ -441,12 +454,19 @@ _Class: LOCK · Provenance: incident — bit 2026-11-20 · Re-check: when the fi
 """
 
 REGISTRY = """stores:
-  - id: ride-patterns
+  - id: fixture-store-1
     location: example/ride, knowledge/PATTERNS.md
     citation_prefix: P
     canonical: true
     owner: fixture
     note: fixture section store.
+  - id: private-patterns
+    tier: project
+    visibility: private
+    location: example/ride, knowledge/PATTERNS.md
+    canonical: true
+    owner: fixture
+    note: private fixture store, omitted.
 
 listings:
   - id: someones-personal
@@ -476,14 +496,14 @@ def selftest():
     gpath = os.path.join(ride, "knowledge", "GOTCHAS.md")
     with open(gpath, "w") as fh:
         fh.write(GOTCHA_FILE)
-    grows = collect_section_store("ride-gotchas", "project", "example/ride",
+    grows = collect_section_store("fixture-store-2", "project", "example/ride",
                                   gpath, "knowledge/GOTCHAS.md")
     assert len(grows) == 1 and grows[0]["id"] == "G1" and grows[0]["class"] == "LOCK", grows
 
     manifest = build(root, {"example/ride": ride})
     ids = {(e["store"], e["id"]) for e in manifest["entries"]}
     assert ("demo", "W.TEST.01") in ids, f"front-matter entry missing: {ids}"
-    assert ("ride-patterns", "P1") in ids and ("ride-patterns", "P2") in ids, ids
+    assert ("fixture-store-1", "P1") in ids and ("fixture-store-1", "P2") in ids, ids
     p1 = next(e for e in manifest["entries"] if e["id"] == "P1")
     assert p1["class"] == "LOCK" and p1["confidence"] is None, p1
     assert p1["provenance"]["date"] is None, "a date the face lacks was invented"
@@ -491,6 +511,16 @@ def selftest():
     assert len(lst) == 1 and lst[0]["tier"] == "personal", lst
     assert not any(e["store"] == "someones-personal" for e in manifest["entries"]), \
         "a personal listing was expanded — rule 4 breach in the builder itself"
+    assert not any(s["id"] == "private-patterns" for s in manifest["stores"]), "private store row leaked"
+    assert not any(e["store"] == "private-patterns" for e in manifest["entries"])
+    refuse_private_entries(manifest["entries"], {"private-patterns"})  # clean: green
+    try:
+        refuse_private_entries(manifest["entries"] + [{"store": "private-patterns", "id": "PLANTED"}],
+                               {"private-patterns"})
+    except BuildError as e:
+        assert "private-store entry metadata refused" in str(e), str(e)
+    else:
+        raise AssertionError("selftest: planted private entry was ACCEPTED")
 
     with open(os.path.join(root, "stores", "demo", "g-test.md"), "w") as fh:
         fh.write(BROKEN_ENTRY)
@@ -500,7 +530,8 @@ def selftest():
         assert "killing test" in str(e), str(e)
     else:
         raise AssertionError("selftest: build ACCEPTED a NEGATIVE with no killing test")
-    print("selftest OK: fm + section entries indexed; personal listing pointer-only; "
+    print("selftest OK: fm + public section entries indexed; personal/private "
+          "stores omitted/pointer-only; planted private entry RED, clean GREEN; "
           "broken NEGATIVE refused the build")
     return 0
 
