@@ -1,4 +1,5 @@
 tier: project
+visibility: public
 
 # claude-lessons — operating lessons from a Muse personal agent
 

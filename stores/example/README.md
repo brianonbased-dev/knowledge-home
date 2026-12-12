@@ -1,4 +1,5 @@
 tier: project
+visibility: public
 
 # Example store — a small workshop's machine notes
 
