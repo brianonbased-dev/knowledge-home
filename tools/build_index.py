@@ -157,6 +157,17 @@ def store_tier(dirpath):
     return "project"
 
 
+def store_visibility(dirpath):
+    readme = os.path.join(dirpath, "README.md")
+    if os.path.isfile(readme):
+        with open(readme, encoding="utf-8", errors="replace") as fh:
+            head = fh.read(2000)
+        m = re.search(r"^visibility:\s*(\w+)", head, re.M)
+        if m:
+            return m.group(1).lower()
+    return None
+
+
 ENTRY_START_RE = re.compile(
     r"(?m)^## ([PGW][\w.]*?)\.\s+(.*)$|^\*\*([PGW][\w.]*?)\.\s+(?s:(.*?))\*\*")
 
@@ -278,6 +289,11 @@ def build(root, checkouts):
             dirpath = os.path.join(stores_dir, name)
             if not os.path.isdir(dirpath):
                 continue
+            visibility = store_visibility(dirpath)
+            if visibility != "public":
+                raise BuildError(
+                    f"stores/{name} must declare visibility: public in its "
+                    "README.md; private stores are never held in this repo")
             tier = store_tier(dirpath)
             if tier == "personal":
                 raise BuildError(
@@ -461,9 +477,9 @@ GOTCHA_FILE = """# GOTCHAS — fixture
 ## Fixture topic
 
 **G1. A fixture gotcha** — its shape in one line. Swapping the
-fields silently corrupts the calculation. (Bit 2026-11-20.)
+fields silently corrupts the calculation. (Fixture case.)
 
-_Class: LOCK · Provenance: incident — bit 2026-11-20 · Re-check: when the fixture format changes._
+_Class: LOCK · Provenance: fixture document · Re-check: when the fixture format changes._
 """
 
 REGISTRY = """stores:
@@ -501,7 +517,7 @@ def selftest():
     with open(os.path.join(root, "registry.yaml"), "w") as fh:
         fh.write(REGISTRY)
     with open(os.path.join(root, "stores", "demo", "README.md"), "w") as fh:
-        fh.write("# demo store\ntier: project\n")
+        fh.write("# demo store\ntier: project\nvisibility: public\n")
     with open(os.path.join(root, "stores", "demo", "w-test.md"), "w") as fh:
         fh.write(VALID_ENTRY)
     project = os.path.join(tmp, "project")
@@ -534,7 +550,7 @@ def selftest():
     planted = os.path.join(root, "stores", "private-patterns")
     os.makedirs(planted)
     with open(os.path.join(planted, "README.md"), "w") as fh:
-        fh.write("# planted store\ntier: project\n")
+        fh.write("# planted store\ntier: project\nvisibility: public\n")
     with open(os.path.join(planted, "w-test.md"), "w") as fh:
         fh.write(VALID_ENTRY)
     try:
@@ -556,8 +572,39 @@ def selftest():
         assert "must declare visibility" in str(e), str(e)
     else:
         raise AssertionError("selftest: unmarked store was ACCEPTED")
+    # Listing declaration, unknown values, and case.
+    head, sep, tail = REGISTRY.rpartition("    visibility: public\n")
+    for bad, label in [
+            (head + tail, "unmarked listing"),
+            (REGISTRY.replace("visibility: public", "visibility: internal", 1),
+             "unknown visibility")]:
+        with open(os.path.join(root, "registry.yaml"), "w") as fh:
+            fh.write(bad)
+        try:
+            build(root, {"example/project": project})
+        except BuildError as e:
+            assert "must declare visibility" in str(e), str(e)
+        else:
+            raise AssertionError(f"selftest: {label} was ACCEPTED")
+    with open(os.path.join(root, "registry.yaml"), "w") as fh:
+        fh.write(REGISTRY.replace("visibility: public", "visibility: PUBLIC")
+                         .replace("visibility: private", "visibility: Private"))
+    build(root, {"example/project": project})  # case-insensitive: green
     with open(os.path.join(root, "registry.yaml"), "w") as fh:
         fh.write(REGISTRY)
+
+    # Born-here stores declare too.
+    demo_readme = os.path.join(root, "stores", "demo", "README.md")
+    with open(demo_readme, "w") as fh:
+        fh.write("# demo store\ntier: project\n")
+    try:
+        build(root, {"example/project": project})
+    except BuildError as e:
+        assert "must declare visibility: public" in str(e), str(e)
+    else:
+        raise AssertionError("selftest: unmarked born-here store was ACCEPTED")
+    with open(demo_readme, "w") as fh:
+        fh.write("# demo store\ntier: project\nvisibility: public\n")
 
     with open(os.path.join(root, "stores", "demo", "g-test.md"), "w") as fh:
         fh.write(BROKEN_ENTRY)
@@ -568,7 +615,7 @@ def selftest():
     else:
         raise AssertionError("selftest: build ACCEPTED a NEGATIVE with no killing test")
     print("selftest OK: fm + public section entries indexed; personal/private "
-          "stores omitted/pointer-only; full-build planted private entry and unmarked store RED, clean GREEN; "
+          "stores omitted/pointer-only; full-build planted private entry and unmarked/unknown declarations RED, clean GREEN; "
           "broken NEGATIVE refused the build")
     return 0
 
