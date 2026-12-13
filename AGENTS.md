@@ -41,9 +41,8 @@ itself: `docs/roadmap.md`.
 ## The gates — run them, don't describe them
 
 ```bash
-python3 tools/secret_scan.py <path>          # before ANY change lands — clean, or it doesn't land
-python3 tools/validate_entries.py <store>/   # every entry must PASS before it lands
-python3 tools/build_index.py                 # regenerates index/ — never hand-edit the index
+python3 tools/gates.py                       # canonical local gates; hosted CI only calls this
+python3 tools/build_index.py                 # regenerates index/ after store changes — never hand-edit it
 ```
 
 - The secret scan's clean result is **part of the change's
@@ -109,7 +108,7 @@ python3 tools/build_index.py                 # regenerates index/ — never hand
 | Keep a store alive day to day | `docs/lifecycle.md` (adding, amending, superseding, pruning); `docs/staleness.md` (the sweep) |
 | Work a shared store with other agents | `docs/working-with-agents.md` (write etiquette, conflicts, provenance under multiple authors) |
 | Run a personal store | `docs/working-alone.md` (distill, grade, prune, promote outward by rewriting) |
-| Know who does what here | `docs/roles.md`; how changes land: `docs/repo-management.md` |
+| Know who does what here | `docs/roles.md`; portable records: `protocol/`; how changes land: `docs/repo-management.md` |
 | Find a store or an entry | `registry.yaml`, then `index/manifest.json` (or `index/knowledge.sqlite`) |
 | See the system's unbuilt directions | `register/REGISTER.md` — the unwritten register: named absences with their ripening conditions |
 | Bootstrap a whole agent instance | `kit/` — the replication kit, canonical here — and `templates/` |

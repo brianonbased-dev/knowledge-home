@@ -1,9 +1,12 @@
 # Agents — the roles in this system
 
 Knowledge-home is maintained by roles, not by named agents.
-Any agent that can do the work can staff a role; the same
-agent may staff several roles at once, and a role may pass from
-one agent to another between sessions. The roles below are what
+Any agent or human that can do the work can staff a role; the same
+actor may staff different roles on different work, and a role may
+pass from one actor to another between sessions. One fence does
+not move: the author of a change cannot be its second seat, even
+under a different role label. Roles are portable; the products or
+providers an instance currently uses are adapters, not roles. The roles below are what
 the system needs done — described so any instance can pick one
 up, and so a reader can see who is responsible for what when
 something goes wrong.
@@ -73,7 +76,47 @@ own change, every listing honest about its scope, every move
 leaving a pointer in the same change, every dead store delisted
 the same way it was listed. The keeper does not list stores
 for other owners — the listing is the opt-in, and nobody
-opts anyone else in. The federation's companion map (Mapping's
-store list) is matched against the registry as a separate
-check, so a store the estate knows but the registry doesn't is
-found before it is needed.
+opts anyone else in. An independently maintained companion map, where an instance
+has one, is matched against the registry as a separate check, so
+a store the instance knows but the registry doesn't is found
+before it is needed.
+
+## Owner
+
+Holds the instance's keys and final approval. The owner chooses
+the agents and adapters, approves an exact head before it lands,
+and decides spending, irreversible steps, and genuinely new risk.
+No hosted account or agent product owns this role.
+
+## Coordinator
+
+Keeps sequence and collisions visible, routes handoffs, re-reads
+the exact head and records before a landing, and records the
+landing only after it happens. Coordination state belongs in
+owner-controlled records (`protocol/`), not only in chat.
+
+## Builder
+
+Produces one coherent change, names its exact head and governing
+specification, and supplies a same-check planted-fault red and
+clean green. The builder does not clear or approve its own work.
+
+## Second seat
+
+Independently obtains the exact objects, runs the local gates,
+and records CLEAR or FAULTS at the exact head. The second seat's
+actor must differ from the author; changing role labels does not
+satisfy the fence.
+
+## Compliance
+
+Checks a change against existing written rules and specifications
+and names genuinely new specialist risk for the owner or qualified
+review. This seat does not impersonate a lawyer or other qualified
+professional.
+
+## Operations
+
+Runs and observes the instance's local or hosted adapters, keeps
+exports and recovery records owner-controlled, and reports the
+observed state rather than a provider's label for it.
