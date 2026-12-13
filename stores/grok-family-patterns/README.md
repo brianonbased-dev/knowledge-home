@@ -1,4 +1,5 @@
 tier: project
+visibility: public
 
 # Grok-family patterns
 
