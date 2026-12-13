@@ -6,6 +6,7 @@
     "tree_hash",
     "author_actor",
     "author_role",
+    "owner_actor",
     "spec_refs",
     "sequence"
   ],

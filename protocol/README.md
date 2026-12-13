@@ -56,9 +56,12 @@ and held for the owner or qualified review.
   mirror.
 - `artifacts/<sha256>` — logs, reports, patches, pictures, and
   signatures addressed by content hash.
-- `verifier.py` — offline checks for the hash chain, exact head, a
-  same-check planted-fault red and clean green, a non-author CLEAR,
-  and owner approval.
+- `verifier.py` — offline checks for the hash chain, required record
+  fields and evidence, roles, exact head, a same-check planted-fault
+  red and clean green, the latest second-seat verdict (a later FAULTS
+  overrides an earlier CLEAR), owner approval matching the work's
+  owner, and sequence: work, handoff and proofs, review, approval,
+  then any landing.
 
 The builder emits work, handoff, and proof records. The second seat
 independently obtains the exact objects, runs the local gates, and
