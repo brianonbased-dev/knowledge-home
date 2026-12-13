@@ -7,31 +7,35 @@ and the roadmap moved in the same change that lands a phase.
 This page is the repo's own procedure — how to change
 knowledge-home itself.
 
-## Pull requests
+## Changes, records, and adapters
 
-- **One coherent change per PR.** A schema change, its
-  validator change, and its spec note land together (the
-  confidence field, PR #2; the observation type, PR #21) — a
-  PR that changes the machine form without its documentation
-  is incomplete, and a PR that changes the documentation
-  without the machine it describes is a claim without a test.
-- **Every change is secret-scanned before it lands**
-  (RULES.md rule 1, `tools/secret_scan.py`), and the clean
-  result is recorded in the PR. No exceptions, no allowlist
-  other than the on-the-line marker. The repository is public;
-  a pushed secret is never un-pushed.
-- **Branches carry their purpose in their name**
-  (`docs/<topic>-<date>`, `fix/<topic>-<date>`,
-  `feat/<topic>-<date>`), and the merge commit carries the
-  change's reasoning — not just what changed, but the ruling,
-  the grade, or the stuck-log finding that moved it, so a
-  later reader can re-derive the decision without asking the
-  author.
-- **Merges go through pull requests.** Knowledge-home has no
-  required status check, so a PR shows mergeable as soon as
-  its tree is clean — the check that matters is the one named
-  above: the scan, and the contents verified against the
-  record by the author before the merge button is pressed.
+The owner-controlled change record in `protocol/` is the portable
+authority: exact head, governing specification, same-check fault
+pair, non-author second-seat verdict, owner approval, and landing.
+A pull request, issue, hosted review, or CI status is a forge or CI
+adapter that may mirror that record; it is not the only place the
+record may live. Bare Git, another forge, an archive, or a directory
+can carry the same objects and events.
+
+- **One coherent change per record.** A schema change, its
+  validator change, and its spec note land together — a change to
+  the machine form without its documentation is incomplete, and a
+  change to the documentation without the machine it describes is
+  a claim without a test.
+- **The local gates are canonical:** `python3 tools/gates.py`.
+  They include the secret scan required by RULES.md rule 1. Hosted
+  CI, where present, calls the same command rather than defining a
+  second gate set. The clean result is recorded with the change.
+- **The author cannot be the second seat.** A different actor
+  independently checks the exact head and records CLEAR or FAULTS.
+  The owner gives final approval at that head; the coordinator
+  re-reads sequence and collisions before landing.
+- **Branches and commits carry their purpose.** The landing record
+  carries the reasoning — the ruling, grade, or finding that moved
+  it — so a later reader can re-derive the decision without asking
+  the author or depending on a provider's comment history.
+- **A landing is recorded only after it happens,** from the landed
+  tree and its gates, never in advance.
 
 ## Document rot
 
@@ -66,8 +70,8 @@ skips one is incomplete.
 
 ## Amending this page
 
-This page is a procedure, not doctrine: it changes by pull
-request, with the change's reasoning in the commit message,
+This page is a procedure, not doctrine: it changes through the
+same recorded change process, with the reasoning in the record,
 like any other document. If a procedure here contradicts a
 rule in RULES.md, the rule governs and the contradiction is
 fixed in the same motion — a procedure never quietly

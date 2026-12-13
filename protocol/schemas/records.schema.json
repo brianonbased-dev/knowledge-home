@@ -1,0 +1,44 @@
+{
+  "title": "Required fields by house record type",
+  "work": [
+    "id",
+    "head",
+    "tree_hash",
+    "author_actor",
+    "author_role",
+    "owner_actor",
+    "spec_refs",
+    "sequence"
+  ],
+  "handoff": [
+    "work_id",
+    "from_actor",
+    "to_role",
+    "inputs",
+    "done_test"
+  ],
+  "proof": [
+    "head",
+    "check_id",
+    "result:red_fault|green_clean",
+    "command",
+    "artifact_sha256"
+  ],
+  "review": [
+    "head",
+    "reviewer_actor",
+    "reviewer_role",
+    "verdict:CLEAR|FAULTS",
+    "evidence_refs"
+  ],
+  "owner_approval": [
+    "head",
+    "owner",
+    "signature_ref"
+  ],
+  "landing": [
+    "head",
+    "landed_tree_hash",
+    "verifier_artifact_sha256"
+  ]
+}

@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Canonical local gates for this repository. Stdlib only; no network.
+
+Hosted CI is an adapter and should call this command instead of
+maintaining a second definition of the gates.
+"""
+import pathlib
+import subprocess
+import tempfile
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+COMMANDS = [
+    [sys.executable, "tools/secret_scan.py", "."],
+    [sys.executable, "tools/validate_entries.py", "--selftest"],
+    [sys.executable, "tools/validate_entries.py", "stores"],
+    [sys.executable, "tools/build_index.py", "--selftest"],
+    # Actual repository build, not only fixtures: an unmarked or
+    # invalid real store must fail here. Output goes to a temporary
+    # directory in main(), so the gate never rewrites the index.
+    [sys.executable, "tools/build_index.py", "--out", "{build_out}"],
+    [sys.executable, "-m", "unittest", "discover", "-s", "protocol",
+     "-p", "test_*.py", "-v"],
+]
+
+
+def main():
+    with tempfile.TemporaryDirectory(prefix="knowledge-home-gates-") as build_out:
+        for template in COMMANDS:
+            command = [part.format(build_out=build_out) for part in template]
+            print("+", " ".join(command), flush=True)
+            result = subprocess.run(command, cwd=ROOT)
+            if result.returncode:
+                print(f"gates: RED ({command[1]} exited {result.returncode})")
+                return result.returncode
+    print("gates: GREEN")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

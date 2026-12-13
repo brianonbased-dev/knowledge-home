@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "House event envelope",
+  "type": "object",
+  "required": [
+    "type",
+    "prev_hash",
+    "event_hash"
+  ],
+  "properties": {
+    "type": {
+      "enum": [
+        "work",
+        "handoff",
+        "proof",
+        "review",
+        "owner_approval",
+        "landing"
+      ]
+    },
+    "prev_hash": {
+      "type": "string"
+    },
+    "event_hash": {
+      "type": "string"
+    },
+    "head": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "actor_id": {
+      "type": "string"
+    },
+    "actor_role": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

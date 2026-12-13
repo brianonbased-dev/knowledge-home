@@ -1,0 +1,16 @@
+{
+  "roles": [
+    "owner",
+    "coordinator",
+    "builder",
+    "second-seat",
+    "compliance",
+    "operations"
+  ],
+  "rules": {
+    "second_seat_actor_not_author": true,
+    "owner_final_approval": true,
+    "vendors_are_adapters": true,
+    "records_are_owner_controlled": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "instance_id": "owner-chosen",
+  "owner_public_key_ref": "keys/owner.pub",
+  "adapters": {
+    "agent_runner": null,
+    "forge": null,
+    "ci": null,
+    "runtime": null,
+    "messaging": null,
+    "storage": "local",
+    "external_data": null,
+    "secrets": "owner-keyring",
+    "signatures": null
+  }
+}
