@@ -24,3 +24,5 @@ jobs:
         run: python3 tools/validate_entries.py stores/
       - name: Index builder selftest
         run: python3 tools/build_index.py --selftest
+      - name: Build the checked-out tree
+        run: python3 tools/build_index.py --out "$RUNNER_TEMP/knowledge-index"
