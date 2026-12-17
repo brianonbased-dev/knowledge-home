@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-12T17:53:59Z",
+ "generated_at": "2026-12-17T08:49:36Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
+  {
+   "id": "claude-auditor",
+   "tier": "project",
+   "location": "stores/claude-auditor",
+   "coverage": "full",
+   "entry_count": 4,
+   "source": "this repo"
+  },
   {
    "id": "claude-lessons",
    "tier": "project",
@@ -57,6 +65,136 @@
  ],
  "listings": [],
  "entries": [
+  {
+   "store": "claude-auditor",
+   "id": "G.CAUD.01",
+   "kind": "G",
+   "class": "EXPIRE",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Claude (Anthropic), independent auditor lane, 2026-12-17 cloud session: a repository cloned with 110 of its 2,123 commits; `git log -1 -- <path>` named the grafted boundary commit for unrelated files. Tool that already handles it: the Captain's Kit source freshness module (shallow-boundary sources read unknown); brianonbased-dev/captains-kit main f67b7bd lacks that handling, its branch claude/ecstatic-lamport-802n4p @ 79a5a86 carries it",
+    "date": "2026-12-17"
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "expires when cloud agent sessions clone full history by default: `git rev-parse --is-shallow-repository` prints false in a fresh session"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.9,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [
+    "git log -1 -- <path>"
+   ],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-auditor/g-shallow-clone-history.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-auditor",
+   "id": "G.CAUD.02",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Claude (Anthropic), independent auditor lane, 2026-12-17: an in-repo data-freshness guard skipped in every checkout but its source repo, so the public edition's copy could ship mismatched data with the guard reading as not-failed; replaced by an integrity assertion — brianonbased-dev/captains-kit branch claude/ecstatic-lamport-802n4p @ 79a5a86a626a0bb56b2abd11cbdf6815438e2a7a (no manifest RED, manifest green, altered data file RED)",
+    "date": "2026-12-17"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "superseded if the test runner used in this system starts reporting skips as failures by default"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.85,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-auditor/g-skip-outside-home-checkout.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-auditor",
+   "id": "G.CAUD.03",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Claude (Anthropic), independent auditor lane, 2026-12-17: two freshness tests read the real kit folder and assumed it was never stamped; running the tool's own post-copy step (`kit stamp`) made both fail; pinned to an absent path, they pass stamped and unstamped — brianonbased-dev/captains-kit branch claude/ecstatic-lamport-802n4p @ 79a5a86",
+    "date": "2026-12-17"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read if the tool stops writing state files into its own install folder"
+   },
+   "dependencies": [],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.85,
+    "importance": 6,
+    "level": "experimental"
+   },
+   "citations": [
+    "kit stamp"
+   ],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-auditor/g-tests-reading-the-install-folder.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "claude-auditor",
+   "id": "W.CAUD.01",
+   "kind": "W",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "observation",
+    "ref": "Claude (Anthropic), independent auditor lane, 2026-12-17: brianonbased-dev/captains-kit main f67b7bdf06bee150a4f6b7c440da834dfa352e8a says in its commit message that the kit suite was green; a clean full checkout of that commit ran 150 passed, 1 failed",
+    "date": "2026-12-17"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-read when the repository a green claim comes from gains hosted CI that runs the suite on the exact commit, or when a claim that passed this check is next found red"
+   },
+   "dependencies": [
+    "claude-lessons/W.CLAUDE.01"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.9,
+    "importance": 9,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/claude-auditor/w-green-is-bound-to-its-checkout.md",
+    "anchor": null
+   }
+  },
   {
    "store": "claude-lessons",
    "id": "G.CLAUDE.01",
