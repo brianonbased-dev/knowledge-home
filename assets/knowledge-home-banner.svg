@@ -21,6 +21,10 @@
     <text x="361" y="445">re-check trigger</text>
   </g>
 
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#aeb9cb">
+    <text x="80" y="471">a HoloScript Product</text>
+  </g>
+
   <g transform="translate(950 240)">
     <g stroke="#9db0c9" stroke-width="3" fill="none" opacity="0.9">
       <line x1="0" y1="0" x2="0" y2="-145"/>
