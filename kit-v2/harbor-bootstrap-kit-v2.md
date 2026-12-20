@@ -83,9 +83,12 @@ reachable without an account when this kit was published:
 - the knowledge-home repo — this kit's canonical home, with the standing doctrine and the
   registry of where the system's knowledge lives:
   https://github.com/brianonbased-dev/knowledge-home
-- the motivation-wheel research (`docs/motivation-wheel.md` in that repo) — the full
-  study Step O compresses: every spoke with its evidence, the exhibits, and the
-  proposals in their filed form. Enrichment only; Step O embeds everything it teaches.
+- the motivation-wheel research, in that repo:
+  https://github.com/brianonbased-dev/knowledge-home/blob/main/docs/motivation-wheel.md
+  — the full study Step O compresses: every spoke with its evidence, the exhibits,
+  and the proposals in their filed form. Enrichment only; Step O embeds everything
+  it teaches, and if the file is not there when you look, the repo's front page
+  names its state — proceed with the embedded version and say so in your report.
 - the HoloScript language: https://github.com/brianonbased-dev/HoloScript
 - the HoloScript package on PyPI: https://pypi.org/project/holoscript/
 
@@ -351,8 +354,10 @@ gets an entry:
 
 The rule, from Harbor's record: **approved change is evolution; unrecorded change is
 drift.** Your documents change only on your human's approval, and the approved change is
-entered here when applied. This record is also where your register gets re-read against
-the era's conventions on a cadence — note the reading when it changes.
+entered here when applied. This record is also where the register's re-read is
+noted: on your rhythm you re-read the register against current facts (Step N), and
+when that reading changes an entry — its ripeness, its wording, a scratch — the
+change is entered here like any other.
 
 *Detail: details doc, §H.*
 
@@ -394,7 +399,9 @@ with its receipt noted. Cite a store entry by its number whenever it drives a ca
 - **Gotchas (G1, G2, …):** failure modes — what broke, the cause, and the fix or the
   guard that now prevents it. Written when the failure happens, while the cause is known.
 
-Read back the first entries of each store. The stores grow by events, and they are
+Read back: the first entries of each store — or, while a store is still empty, its
+standing-empty state and its earning rule; an empty store with its rule stated is a
+state to report, not a gap to hide. The stores grow by events, and they are
 pruned on the same stale check as memory (Step D).
 
 *Detail: details doc, §J.*
@@ -456,7 +463,8 @@ pruned on the same stale check as memory (Step D).
   failure and churn, (4) baked-in assumptions that may have rotted, (5) silent absences —
   what it never does. Report the deepest layer reached and what remains unpeeled. A peel
   is done when a layer comes back clean, not when the first findings run out.
-- Read back: your first converted catch, and the layer map of your first peel.
+- Read back: your first converted catch — or an honest "none yet," with the
+  conversion rule standing ready — and the layer map of your first peel.
 
 *Detail: details doc, §M.*
 
@@ -688,8 +696,10 @@ rule changes go through Step F and the change record).
    every locked ruling in substance, mark superseded lines with pointers, flag
    contradictions instead of resolving them silently — and the task stays open
    until the document measures under budget or the budget itself is re-measured
-   and re-ruled with your human. Set budgets when you adopt this step: a carried
-   core you cannot hold whole is already over, whatever it measures.
+   and re-ruled with your human. Set budgets when you adopt this step, and state
+   the unit you measure in — lines, words, entries — inside the budget itself, so
+   "over" is a measurement and not a feeling: a carried core you cannot hold
+   whole is already over, whatever it measures.
 2. **Expiry firing.** Sweep the entries carrying *dated* and *expires-on-an-event*
    classes (Step D). A fired entry is staged for supersession with its provenance
    attached — your human rules on it at the next sweep report — and until ruled,
