@@ -15,7 +15,16 @@ Amendment 2026-12-01 (founder ruling, spec §8 D1 resolved for the uAA2++
 side): every entry also carries a confidence map — score in [0, 1],
 optional importance in [1, 10], and its rung on the promotion ladder
 (experimental | canonical) — enforced below like every other requirement.
+
+Amendment 2026-12-20 (issues #67, #68): two more requirements are
+enforced below. Provenance claims a past act — a document, merged
+change, ruling, or observation that already happened — so a
+provenance date after today is a false claim on its face and fails.
+And an entry still carrying the starter templates' REPLACE
+placeholder (in its front matter or its body) is an unfilled
+template, not knowledge, and fails.
 """
+import datetime
 import os
 import re
 import sys
@@ -26,6 +35,12 @@ TRIGGER_KINDS = {"date", "event", "dependency", "supersede"}
 STATUSES = {"active", "demoted-guess", "expired", "reopened"}
 CONF_LEVELS = {"experimental", "canonical"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# The starter templates' placeholder is the token REPLACE in marker
+# form: followed by '.', '-', an em dash, whitespace, or the end of
+# the value (REPLACE.W.01, REPLACE-dependency-…, "REPLACE — …").
+# Case-sensitive on purpose: the ordinary verb "replace" in prose is
+# not a placeholder, and neither is REPLACE( or a backticked mention.
+PLACEHOLDER_RE = re.compile(r"REPLACE(?=[\s.\-—]|$)")
 
 
 def parse_front_matter(text):
@@ -84,8 +99,25 @@ def validate(data):
             errors.append(f"provenance.type not in {sorted(PROV_TYPES)}: {prov.get('type')!r}")
         if not prov.get("ref"):
             errors.append("provenance.ref is empty")
-        if not DATE_RE.match(prov.get("date", "")):
-            errors.append(f"provenance.date not YYYY-MM-DD: {prov.get('date')!r}")
+        prov_date = prov.get("date", "")
+        if not DATE_RE.match(prov_date):
+            errors.append(f"provenance.date not YYYY-MM-DD: {prov_date!r}")
+        else:
+            # Provenance claims a past act: the source existed before
+            # the entry that stands on it. A date after today is a
+            # false claim on its face (#67).
+            try:
+                parsed = datetime.date.fromisoformat(prov_date)
+            except ValueError:
+                errors.append(
+                    f"provenance.date is not a real calendar date: {prov_date!r}")
+            else:
+                today = datetime.date.today()
+                if parsed > today:
+                    errors.append(
+                        f"provenance.date is in the future: {prov_date} "
+                        f"(today is {today.isoformat()}); provenance claims "
+                        "a past act, so its date cannot be after today")
     elif "provenance" in data:
         errors.append("provenance must be a map with type, ref, date")
     trig = data.get("trigger")
@@ -132,13 +164,46 @@ def validate(data):
     return errors
 
 
+def _strings(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for v in value.values():
+            yield from _strings(v)
+    elif isinstance(value, list):
+        for v in value:
+            yield from _strings(v)
+
+
+def placeholder_errors(data, body):
+    """An entry still carrying the starter templates' REPLACE
+    placeholder was copied and never filled in: it is a template,
+    not knowledge (#68). Front-matter values and the body are both
+    checked; the marker form is PLACEHOLDER_RE, so ordinary prose
+    using the word "replace" is untouched."""
+    errors = []
+    for key, value in data.items():
+        if any(PLACEHOLDER_RE.search(s) for s in _strings(value)):
+            errors.append(
+                f"starter-template placeholder (REPLACE) left in {key}: "
+                "fill in the template or do not land the entry")
+    if PLACEHOLDER_RE.search(body):
+        errors.append(
+            "starter-template placeholder (REPLACE) left in the body: "
+            "fill in the template or do not land the entry")
+    return errors
+
+
 def check_file(path):
     try:
         with open(path, encoding="utf-8") as fh:
-            data = parse_front_matter(fh.read())
+            text = fh.read()
+        data = parse_front_matter(text)
     except (OSError, ValueError) as e:
         return [str(e)]
-    return validate(data)
+    end = text.find("\n---", 4)
+    body = text[end + 4:] if end >= 0 else ""
+    return validate(data) + placeholder_errors(data, body)
 
 
 def selftest():
@@ -149,7 +214,26 @@ def selftest():
     i = check_file(invalid)
     assert not v, f"selftest: valid fixture failed: {v}"
     assert i, "selftest: invalid fixture PASSED — validator is not enforcing"
-    print(f"selftest OK: valid fixture passes; invalid fixture fails ({'; '.join(i)})")
+    # #67: a provenance date in the future must fail — provenance
+    # claims a past act, so no entry stands on a source dated later
+    # than today.
+    future = os.path.join(here, "fixtures", "future-entry.md")
+    f = check_file(future)
+    assert f, ("selftest: future-dated fixture PASSED — provenance "
+               "dates are not being checked against today")
+    # #68: the unedited starter templates must fail — a template
+    # copied into a store and never filled in is not knowledge.
+    templates = os.path.join(here, os.pardir, "starter", "templates")
+    t = {}
+    for name in ("entry-DATE.md", "entry-EXPIRE.md",
+                 "entry-LOCK.md", "entry-NEGATIVE.md"):
+        t[name] = check_file(os.path.join(templates, name))
+        assert t[name], (f"selftest: unedited starter template PASSED: "
+                         f"starter/templates/{name}")
+    print(f"selftest OK: valid fixture passes; invalid fixture fails "
+          f"({'; '.join(i)}); future-dated fixture fails "
+          f"({'; '.join(f)}); all four starter templates fail "
+          f"({'; '.join(f'{n}: {len(e)} error(s)' for n, e in t.items())})")
     return 0
 
 
