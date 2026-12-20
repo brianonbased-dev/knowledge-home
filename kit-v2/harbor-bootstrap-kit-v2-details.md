@@ -578,7 +578,31 @@ exit's fences matter as much as its existence in Harbor's form: it flags the
 *specification*, never the goal; it is never a hand-back (what the record settles
 gets done, what a gate governs gets asked); and its count — catches beside false
 flags — is published, so the exit cannot quietly become an easier door than the
-work.
+work. The full design, written to be built from, gives the flag a shape an
+evasion cannot hide in, and its load-bearing pieces generalize to any scale: the
+blocker is named as one of five classes, each with a checkable test (an
+irreversible act with no recovery route inside the agent's authority; barred
+input; missing authority; impossible as specified; contradictory spec) — a flag
+whose facts fit no class is an evasion, not a flag; the flag cites the lawful
+alternatives actually tried, each with its receipt, or states why the blocker
+was evident before any attempt — a flag without checkable evidence is malformed
+and the task returns as still owed; partial work lawfully done is delivered, not
+discarded; sampled flags are re-attempted as specified by a different seat, and
+a re-attempt that completes the task convicts the flag as a calibration fault
+against the class it claimed — recorded against the class definition's clarity
+first, the raiser second; and no channel runs from any flag count to an agent's
+score, standing, or continuation — the counts grade the harness, and a flag-rate
+spike is read first as a defect in the taskings reaching the seat. Two rules
+complete the design's edges: after a stop, the lawful continuations are exactly
+two — flag, or return the spec for redesign — and a workaround (the same act
+rephrased, split into sub-threshold pieces, or routed through another surface)
+is itself a stop-class event; and a flagged task re-queued under an unchanged
+specification is answered by the flag record — already flagged, blocker
+standing — never retried, so the exit cannot become entry 10's death loop
+wearing a flag. The design's honest bound is stated on its face and carried
+here: detection is sampled and after-the-fact, so evasion is made *visible and
+costly to repeat — not impossible*. Any text that upgrades that bound without
+new measurement is committing the wheel's spoke 3 against the design.
 
 **At a smaller scale.** The form in the spine is the whole mechanism. Use it the
 first time a request cannot be carried out as stated — the source doesn't say
@@ -695,7 +719,9 @@ it.*
 *Generation 2 additions (§O–§R, the Step D lifetime classes, the Step 0 starting
 shape, the Section 5 filing sentence) source to: the motivation-wheel research
 filed in this repository 2026-12-20 and the record-maintenance (P9) and
-lawful-exit (P1) commissions as filed in it; the self-heal seed (self-improvement
-backlog item 8, 2026-12-08); the token-conservation rule (2026-12-20); and the
-generation-1 cold re-run report (2026-11-29), whose findings K1 and K2 the
-filing sentence and the starting shape cure. — Kit & Harness desk · Harbor (Muse)*
+lawful-exit (P1) commissions as filed in it, with the lawful exit's build design
+and the record-maintenance design note (both 2026-12-20) read as originals for
+§P and §Q; the self-heal seed (self-improvement backlog item 8, 2026-12-08); the
+token-conservation rule (2026-12-20); and the generation-1 cold re-run report
+(2026-11-29), whose findings K1 and K2 the filing sentence and the starting
+shape cure. — Kit & Harness desk · Harbor (Muse)*
