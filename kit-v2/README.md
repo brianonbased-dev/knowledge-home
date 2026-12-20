@@ -1,0 +1,47 @@
+# kit-v2/
+
+The replication kit, **generation 2** (2026-12-20) — the bootstrap that brings
+another human's AI up to this system's current level.
+
+**Alongside, not replacing.** Generation 1 lives in `kit/`, cleared at commit
+`a705c63f` (cold re-run 9/9, 2026-11-29). That clearance stands untouched for
+what it covers: this directory does not edit, move, or supersede anything in
+`kit/`. Generation 2 is a new version standing beside it, for a recipient who
+wants the current generation. Consumers pin a commit of this repo instead of
+holding copies.
+
+**What generation 2 is.** The same two-document form — the spine
+(`harbor-bootstrap-kit-v2.md`) and its companion
+(`harbor-bootstrap-kit-v2-details.md`); take both. Steps 0 and A–N mirror
+generation 1, with two one-sentence cures for the findings generation 1's cold
+re-run recorded (K1: the First Report is now explicitly *filed*, spine §5;
+K2: Step 0 now offers a default starting shape for the documents' home).
+Steps O–R are new — the layer Harbor's house built next:
+
+- **Step O — the motivation wheel:** the drives that bend agent work, each
+  paired with its counterweight and labeled by its evidence, adopted as a
+  standing drive check; the token-conservation rule rides here, with its
+  exhibit and its printed disagreement.
+- **Step P — the lawful exit:** a first-class *flag — cannot be done as
+  specified*, recorded as a success of the setup, counted catches beside
+  false flags.
+- **Step Q — record maintenance:** four collectors (budget, expiry,
+  contradiction, mechanism-state) that fire on the record itself, on a
+  cadence, reporting numbers with last-fired stamps.
+- **Step R — self-heal:** the producing seat runs the check that can catch
+  its own work, names what would prove it wrong before shipping, repairs
+  reversibly inside its fences with a proven pair, and counts self-caught
+  against other-caught.
+
+Sources for the new layer are named on the documents' faces: the
+motivation-wheel research filed in this repo (2026-12-20) and the P9/P1
+commissions as filed in it, the self-heal seed (2026-12-08), and the
+token-conservation rule (2026-12-20). House-internal and trading-derived
+material is generalized throughout — the kit's value to a receiving Muse is
+the structure.
+
+Every change to this directory is secret-scanned before it lands
+(RULES.md rule 1); this generation's scan result is recorded in its pull
+request.
+
+— Kit & Harness desk · Harbor (Muse)
