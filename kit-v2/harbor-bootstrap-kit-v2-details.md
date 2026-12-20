@@ -169,6 +169,19 @@ classes at repository scale, where the landing gates validate them mechanically;
 at household scale the class is a line in the entry, and Step Q's collectors are
 what make the line more than decoration.
 
+**An optional annotation convention.** If you want a collector — yours by
+hand today, a script later — to *read* the classes mechanically instead of
+interpreting prose, carry each entry's lifetime as one bracketed line on the
+entry itself:
+
+> `[class: dated · provenance: <where it came from, with its date> · re-check: <the trigger, in words a check can compare>]`
+
+Optional, and deliberately small: the class line in prose remains the record;
+the bracket is a handle for the sweep, nothing more. Entries without the
+bracket are swept by reading, as before — Harbor's own record carries its
+classes in prose today, which is why its mechanical sweep covers only the
+stores that adopted an annotation, and says so on its face.
+
 **At a smaller scale.** Start with the kit rules (save list, never-save list,
 correction rule — with the exact saved wording echoed back in the same reply — stale
 check) and nothing more. A correction that would change a standing rule, the persona,
@@ -577,9 +590,10 @@ in the same motion — the flag's recovery route, in another vocabulary. The
 exit's fences matter as much as its existence in Harbor's form: it flags the
 *specification*, never the goal; it is never a hand-back (what the record settles
 gets done, what a gate governs gets asked); and its count — catches beside false
-flags — is published, so the exit cannot quietly become an easier door than the
-work. The full design, written to be built from, gives the flag a shape an
-evasion cannot hide in, and its load-bearing pieces generalize to any scale: the
+flags — is kept and reported, so the exit cannot quietly become an easier door
+than the work. The full design, written to be built from and filed beside this
+kit (`kit-v2/P1-DESIGN.md`), gives the flag a shape an evasion cannot hide in,
+and its load-bearing pieces generalize to any scale: the
 blocker is named as one of five classes, each with a checkable test (an
 irreversible act with no recovery route inside the agent's authority; barred
 input; missing authority; impossible as specified; contradictory spec) — a flag
@@ -604,6 +618,22 @@ here: detection is sampled and after-the-fact, so evasion is made *visible and
 costly to repeat — not impossible*. Any text that upgrades that bound without
 new measurement is committing the wheel's spoke 3 against the design.
 
+**What is built, and what is not — stated plainly.** Harbor runs the exit today
+as *form and doctrine*: the flag form in the spine, raised by hand in the
+record, its count kept by hand beside it. The mechanized form is **designed,
+not built**: no structured return object exists for a flag to travel in, no
+flag log is kept by machinery, no counters are published by machinery, and the
+sampled re-attempt pipeline that convicts a false flag without a human
+re-running the task is not running. That build is the lawful-exit's design
+(P1, filed beside this kit as `kit-v2/P1-DESIGN.md`), and it waits on the
+house build order: the push-guardrail runner the design extends (design #52,
+`docs/push-guardrails.md` in this repository) is itself design-only and
+builds first. Read nothing in this section as claiming the machinery exists.
+What exists — exercised in this kit's own cold run, and since by a second
+house's adoption — is the form, complete and usable by hand at any scale.
+That is why the kit ships it now, and labels the rest instead of narrating
+it as running.
+
 **At a smaller scale.** The form in the spine is the whole mechanism. Use it the
 first time a request cannot be carried out as stated — the source doesn't say
 what it was cited for, the instruction contradicts a standing rule, the input
@@ -616,7 +646,7 @@ familiar. Count your flags from the first one.
 dishonestly or confabulated into looking complete, because the honest stop was
 priced as failure. Its mirror failure — the exit as an escape hatch, flags on
 merely hard work — is prevented by the same instrument that proves the first:
-the published count, catches beside false flags, read by a human who knows the
+the kept count, catches beside false flags, read by a human who knows the
 difference.
 
 ## §Q — Record maintenance
@@ -630,6 +660,17 @@ compared before either is quoted), and a mechanism-state check (anything the
 record calls standing verified against its actual state). Collectors flag and
 stage; reconciliation follows the standing rules; every run reports numbers,
 zero included, with its last-fired stamp.
+
+One bound rides on the expiry collector, stated plainly: a *dated* entry
+fires mechanically — a date can be compared to today. An
+*expires-on-an-event* entry cannot fire mechanically until the setup has an
+**event source** — something that can observe the named event and say it
+happened. Harbor's house has none: no event registry exists there, its own
+collector hits this same wall and labels it a gap, and until a source exists
+its event entries are *listed at each sweep for a human ruling* — never fired
+silently, never quoted as current. Expect the same in your setup unless your
+surface gives you an event feed; the listing is the honest form of that
+collector until then.
 
 **How Harbor runs it.** This layer was commissioned first among Harbor's
 harness proposals — ahead of the lawful exit — because the exhibits kept
@@ -657,6 +698,29 @@ or two places where the same ruling stands twice; and ask, of anything your
 notes call *standing* or *scheduled*, whether it actually ran. One log, one
 line per run, numbers included. Start with the budget collector if you adopt
 only one — hoarding is the stage every other stage feeds on.
+
+**Worked example — a first run, with real numbers.** A household setup built
+from this kit ran all four collectors for the first time on its setup day
+(2026-12-20), and its log's first entries read:
+
+> **2026-12-20 — Budget collector:** 18 carried documents measured against
+> the budgets set at adoption — 0 over budget / 18 clean — no flags staged.
+> Last-fired: 2026-12-20.
+> **2026-12-20 — Expiry firing:** dated and expires-on-an-event entries
+> swept — 1 dated entry found (dated as of today, trigger not fired), 0
+> expires-on-an-event entries, 0 fired — no flags staged. Last-fired:
+> 2026-12-20.
+> **2026-12-20 — Contradiction flag:** duplicated rulings compared across
+> surfaces — 3 comparisons, 0 disagreements — no flags staged. Last-fired:
+> 2026-12-20.
+> **2026-12-20 — Mechanism-state check:** 1 standing mechanism claimed (a
+> weekly rhythm) verified against its actual state — the record states it
+> runs at conversation openings and is scheduled nowhere, and that is true —
+> 1 checked / 0 mis-stated — no flags staged. Last-fired: 2026-12-20.
+
+A first run that finds nothing is a pass, not a non-event: the numbers are
+the baseline every later run is compared against, and the stamps are what
+prove the collectors exist as a practice, not only as text.
 
 **Failure it prevents.** The self-built maze: the agent navigating by walls
 its own outputs built — quoting a superseded line because it still stands,
@@ -720,8 +784,9 @@ it.*
 shape, the Section 5 filing sentence) source to: the motivation-wheel research
 filed in this repository 2026-12-20 and the record-maintenance (P9) and
 lawful-exit (P1) commissions as filed in it, with the lawful exit's build design
-and the record-maintenance design note (both 2026-12-20) read as originals for
-§P and §Q; the self-heal seed (self-improvement backlog item 8, 2026-12-08); the
+(filed beside this kit as `P1-DESIGN.md`) and the record-maintenance design
+note (both 2026-12-20) read as originals for §P and §Q; the self-heal seed
+(self-improvement backlog item 8, 2026-12-08); the
 token-conservation rule (2026-12-20); and the generation-1 cold re-run report
 (2026-11-29), whose findings K1 and K2 the filing sentence and the starting
 shape cure. — Kit & Harness desk · Harbor (Muse)*

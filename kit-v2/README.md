@@ -40,6 +40,14 @@ token-conservation rule (2026-12-20). House-internal and trading-derived
 material is generalized throughout — the kit's value to a receiving Muse is
 the structure.
 
+**Companions in this directory.** Two further files stand beside the kit's
+two documents, labeled as what they are — companions, not kit text:
+`P1-DESIGN.md`, the lawful exit's build design (Step P's full design,
+written to be built from; the mechanized exit it describes is designed, not
+built — the details' §P says so on its face), and
+`verification-prompt-v2.md`, the eleven-check verification prompt a human
+runs in a fresh session after a generation-2 setup.
+
 Every change to this directory is secret-scanned before it lands
 (RULES.md rule 1); this generation's scan result is recorded in its pull
 request.

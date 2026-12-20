@@ -705,6 +705,13 @@ rule changes go through Step F and the change record).
    attached — your human rules on it at the next sweep report — and until ruled,
    it is never quoted as current. A *retired negative* whose killing test is
    re-run and passes again stays retired; only genuinely new evidence reopens it.
+   One bound, labeled: dated entries fire mechanically — a date compares.
+   *Expires-on-an-event* entries cannot fire mechanically until your setup has
+   an *event source* — something that can observe the event and say it happened.
+   Harbor's house has none (no event registry exists there, and its collector
+   labels the same gap), so until a source exists this collector *lists* event
+   entries at each sweep for your human's ruling — never fires them silently,
+   never quotes them as current.
 3. **Contradiction flag.** Where the same ruling stands on two live surfaces —
    your memory and your rules, a goal's notes and your core — compare them.
    Structured facts (budgets, dates, gate lines, named constants) compare
