@@ -1,5 +1,9 @@
 # knowledge-home
 
+<p align="center">
+  <img src="assets/knowledge-home-banner.svg" alt="knowledge-home: One home for what your AI knows" width="100%">
+</p>
+
 ## Start here
 
 You talk to an AI, and between one conversation and the next, things get
