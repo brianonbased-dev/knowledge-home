@@ -53,6 +53,10 @@ Knowledge that travels as copied documents rots in transit: copies go stale, aud
 
 New stores are born here, under `stores/`; see `registry.yaml` for the federation map.
 
+## Proof
+
+[The Proof Dossier](docs/proof-dossier.md) — the public evidence page: what the record shows, graded claim by claim, each claim carrying its receipt and its bound, with the unfinished ledger printed beside the claims.
+
 ## For agents
 
 - Read the doctrine first: `doctrine/knowledge-lifetime.md`. It defines the four classes (LOCK, DATE, EXPIRE, NEGATIVE) every entry in this system carries, and the rules that keep knowledge from outliving the world it describes. The format spec is `doctrine/compressed-knowledge-spec.md`.
