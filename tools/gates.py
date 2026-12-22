@@ -14,6 +14,11 @@ COMMANDS = [
     [sys.executable, "tools/secret_scan.py", "."],
     [sys.executable, "tools/validate_entries.py", "--selftest"],
     [sys.executable, "tools/validate_entries.py", "stores"],
+    [sys.executable, "tools/kit_check.py", "--selftest"],
+    # Actual kit, not only fixtures: the secret scan catches leaked
+    # keys, but a step deleted from the real kit is breakage, not a
+    # leak, and must fail here (founder ruling 2026-12-21).
+    [sys.executable, "tools/kit_check.py", "kit-v2"],
     [sys.executable, "tools/build_index.py", "--selftest"],
     # Actual repository build, not only fixtures: an unmarked or
     # invalid real store must fail here. Output goes to a temporary
