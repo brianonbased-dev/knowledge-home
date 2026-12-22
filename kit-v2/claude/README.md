@@ -73,7 +73,7 @@ re-read, re-pinned, and re-checked rather than silently drifting.
 
 ```edition-pin
 base-commit: 6bd5da16b9ca1974cea44987430bd82ebce6ce9d
-sha256 8a68992dcedc6002ce4227e94e2ab7d94bb6c092a9a52d8332c084172f4950f7 kit-v2/README.md
+sha256 ddce7e153cc24bdb2aa2f869133473656447773672aa248a8390f0a7e2366b6d kit-v2/README.md
 sha256 203cf3b34d436f5d63887ed668f683d057668fa60c518d8d2b0e3a11ae7f5d0b kit-v2/harbor-bootstrap-kit-v2.md
 sha256 6e189b25f0022bed95b002c8821e30c19f9566fb08c6e1e89ad4cec5b717006d kit-v2/harbor-bootstrap-kit-v2-details.md
 sha256 3ca799a2975bd2dab21ffee4700980f2f9e13b3e4a24c7e681b300a647a22774 kit-v2/verification-prompt-v2.md
