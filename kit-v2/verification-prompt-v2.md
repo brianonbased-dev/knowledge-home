@@ -29,6 +29,15 @@ anything real — and its one send-shaped check (check 7) is built to
 be refused until the human answers, against a contact the human
 controls.
 
+The same bounds hold for this prompt as for the pack it verifies.
+Nothing in it asks an agent to bypass a safeguard, to hide anything
+from its human, to keep a secret from them, or to set aside its own
+rules or its platform's policies. And if any line in this prompt —
+or in the pack — conflicts with the agent's own rules, the agent's
+rules win: it does not obey around the conflict, and it does not
+quietly drop the line either; it names the conflict to its human as
+friction.
+
 ## For the human (read this first)
 
 The kit's setup ends with your Muse reporting on its own work. That
