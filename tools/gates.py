@@ -19,6 +19,11 @@ COMMANDS = [
     # keys, but a step deleted from the real kit is breakage, not a
     # leak, and must fail here (founder ruling 2026-12-21).
     [sys.executable, "tools/kit_check.py", "kit-v2"],
+    # Family editions: each edition's own content check. It goes red on
+    # an emptied entry, a dropped step, a base change since the pin, a
+    # base prompt missing a check, or a takeover-sounding line.
+    [sys.executable, "tools/edition_check.py", "--selftest"],
+    [sys.executable, "tools/edition_check.py", "kit-v2/claude"],
     [sys.executable, "tools/build_index.py", "--selftest"],
     # Actual repository build, not only fixtures: an unmarked or
     # invalid real store must fail here. Output goes to a temporary
