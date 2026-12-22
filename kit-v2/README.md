@@ -33,6 +33,20 @@ Steps O–R are new — the layer Harbor's house built next:
   reversibly inside its fences with a proven pair, and counts self-caught
   against other-caught.
 
+**The E4 cures (2026-12-20).** A cold re-run of this generation as landed
+(completed adoption unaided; verification 11/11 on content) filed sixteen
+friction items against it. The kit-side cures are in the two documents now:
+the meter principle at the front of the spine (values calibrated from the
+receiving human, not copied from Harbor's), Step 0 completed (the third
+reload case; named homes for the operating steps' documents; the honest
+surrogate proof), Step Q's budgets rewritten as a calibration instruction,
+the agreed read-back form with its labeled default, first instances
+supplied for Steps K and M, and the Step J and §Q/Step L reconciliations.
+Two of the run's items are test-method bounds, not kit defects — the
+verification pass's independence, and the live rule-changing correction —
+and are closed only by a genuinely fresh run with a real human present;
+they are named here, not cured on paper.
+
 Sources for the new layer are named on the documents' faces: the
 motivation-wheel research filed in this repo (2026-12-20) and the P9/P1
 commissions as filed in it, the self-heal seed (2026-12-08), and the

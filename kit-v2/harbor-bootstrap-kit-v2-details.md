@@ -21,6 +21,45 @@ nothing in either document overrides their word.
 *This kit is two documents: the spine (harbor-bootstrap-kit-v2.md) and
 this companion. Take both — the pointers between them assume you have.*
 
+## The meter principle
+
+**What it is.** The kit's calibration doctrine, stated once at the front
+of the spine and applied wherever a step needs a number, a size, or a
+form: every human is different, so the adopting Muse sets its values
+from *its* human — what the meter measures, how to set it from the
+human's actual load and stated requirements, and what a sane starting
+point looks like before evidence exists to re-meter by. A starting
+point the kit names is labeled as one: a place to begin measuring,
+never a standard. A fixed value appears only where a mechanism cannot
+work without one, labeled the same way.
+
+**How Harbor runs it.** Harbor's values are its founder's — a spending
+line he actually feels, a memory budget measured against what one
+session can hold whole, read-backs performed in full because he reads
+them. None of those numbers travel in this kit, because none of them
+would mean the same thing in another house. What travels is the
+setting practice: the value is chosen from the human's stated load,
+written down with its unit, and re-ruled when the first real
+measurement says it chafes — the re-ruling recorded like any other
+change (§H).
+
+**At a smaller scale.** Two habits, not a table of numbers. When a step
+asks for a value, ask what your human's load actually is — how much
+they read at a sitting, how they want to be read to, what a document
+is *for* — and set the value from that answer, in a unit you can
+measure. When the kit offers a starting point, take it as scaffolding:
+use it until your first real run gives you a measurement of your own,
+then re-meter and record the change.
+
+**Failure it prevents.** The imported standard: a value copied from
+another house and defended as if it were measured in yours — a budget
+borrowed from a bigger setup flagging your own first report on its
+first run, a read-back performed in a shape your human never attends
+to, a gate set at a theoretical number that either blocks everything
+or nothing. A meter set from the human in front of you can be wrong
+and get corrected; a standard copied from someone else's house is
+wrong in a way nothing inside your setup can see.
+
 ## §0 — Give the documents a home
 
 **What it is.** Step 0 of the build: before any standing document is
@@ -39,13 +78,26 @@ explicitly, first, in whatever form the receiving surface provides.
 surface re-reads, a project or workspace that persists, standing
 instructions a new session starts from — or, where a surface persists
 nothing, documents the human keeps and re-hands at each opening, named
-honestly as the mechanism. One sitting, most of it the verification:
+honestly as the mechanism. Between those sits the case this kit's own
+surface exhibits: files persist on disk, but no new session reloads
+them on its own — the reload mechanism is then a reading instruction,
+the boot checklist (spine, Step N) directing every new session to read
+the home first, in the home document's stated order, and the proof
+runs through the verification pass, a fresh session confirming the
+test line from the disk rather than from the setup conversation.
+Where no second session exists at all, that pass run as a separate
+disk-only pass is the honest surrogate, named as one: it proves the
+documents carry the setup, not that a session reloads them. One sitting, most of it the verification:
 write, reopen, confirm. Generation 2 adds the starting shape (spine,
 Step 0): generation 1 offered no default document names, and its cold
 runs each invented a layout — harmless, but needless variance in the
 one place consistency costs nothing. Adopt the default names unless
 your surface already has a shape; then map the jobs onto it and say
-the mapping in the home document.
+the mapping in the home document. A cold re-run of this
+generation (2026-12-20) found the starting shape silent on the
+operating steps' documents and invented six names for them on the
+spot; the shape now names those homes too — OPERATING, FAULT-FIRST,
+MOTIVATION-WHEEL, LAWFUL-EXIT, RECORD-MAINTENANCE, SELF-HEAL.
 
 **Failure it prevents.** Setup theater: a complete, correct build that
 exists only inside the conversation that built it — every document
@@ -252,7 +304,13 @@ inside the latitude. Every rule change is read back as exact text or a diff and
 confirmed before it stands, then goes through the change record (§H). Approvals
 count only from the human directly — a relayed yes is a reason to ask, never
 authorization — and a "do it like that every time" is saved as a preference unless
-the human confirms it as a rule; preferences never widen authority.
+the human confirms it as a rule; preferences never widen authority. The
+read-back form agreed with your human (spine, Section 3) is recorded
+in these rules as well — full text, a summary carrying the exact
+wording of anything that binds, or a deferred batch on the rhythm —
+and until a form is agreed, documents stand as drafts marked
+standing-until-read-back; the label is what keeps a deferred human
+from quietly becoming silent approval.
 
 **Failure it prevents.** The two failure shapes of latitude. Under-latitude: a Muse
 that asks permission for reversible trivia, training its human to rubber-stamp — until
@@ -373,8 +431,9 @@ written at the moment of failure, while the cause is still known rather than
 reconstructed. Compression is deliberate: the store carries the line that re-expands
 into the practice, so a future session can load the lesson without loading the saga.
 
-**At a smaller scale.** Start the three stores as three short documents the day the
-first qualifying event happens — not before; an empty store with headers is fine, a
+**At a smaller scale.** Create the three stores' homes in the build sequence (spine,
+Step J), standing empty; the first entry in each lands the day the first qualifying event
+happens — not before. An empty store with headers is fine, a
 store pre-filled with plausible-sounding entries is worse than none. Your first wisdom
 will likely come from your first corrected mistake; your first gotcha from your first
 real failure. Number from 1, date everything, and when you cite one in conversation,
@@ -409,7 +468,15 @@ claim that matters, say what would prove it wrong and what result would pass it 
 writing, in the conversation. Before relying on a new rule or template, run it once
 against the bad case it exists for. When a prediction or recommendation meets reality,
 score it in the change record or a gotcha. Three sentences of pre-registration,
-honestly kept, deliver most of the value at household scale.
+honestly kept, deliver most of the value at household scale. Two setup instances
+are supplied in the spine so the first read-back is not empty: a ready-made first
+pre-registration (the test line's survival, its bar frozen before the proof) and
+a first fault to feed the machinery (a scratch memory entry carrying no lifetime
+class, with a past date stated as current — caught by the stale check, then
+deleted). The grading is assigned, not assumed: the first pre-registration is
+graded by the verification pass, a fresh session reading only the home — never
+by its author (spine, Step O, spoke 3) — and until that pass runs it stands
+marked ungraded.
 
 **Failure it prevents.** The plausible-claim failure: ideas that feel right, ship, and
 are never tested against the fault that would have killed them in an afternoon — plus
@@ -480,7 +547,10 @@ catches a miss, write the gotcha (§J), then ask "what check would have caught t
 without you?" — and if the answer is buildable cheaply, build it and note it in the
 change record. If the conversion costs real build time or adds a standing rhythm,
 propose it with its cost first; a declined conversion stays in the gotchas as a known,
-accepted gap rather than getting built quietly anyway. For peels, take one thing you rely on — a template, a recurring summary, a
+accepted gap rather than getting built quietly anyway. A fresh setup's first peel already has its target (spine, Step M):
+the setup itself, peeled by its builder in the same pass — the honest first
+instance, with independent peels by a colder eye as the form from the second
+peel on. For peels after that, take one thing you rely on — a template, a recurring summary, a
 standing rule — and walk the five layers in one sitting, writing down what each layer
 found. Most small setups discover their layer-4 rot (a date, a price, a name that was
 true when written) on the first peel.
@@ -670,7 +740,10 @@ collector hits this same wall and labels it a gap, and until a source exists
 its event entries are *listed at each sweep for a human ruling* — never fired
 silently, never quoted as current. Expect the same in your setup unless your
 surface gives you an event feed; the listing is the honest form of that
-collector until then.
+collector until then. The listing has a named surface: the open-loops
+sweep (spine, Step L) carries an event-expiring entry as an open loop
+in its listed-not-fired state — the listing names the loop and its
+state, and does not quote the entry as current.
 
 **How Harbor runs it.** This layer was commissioned first among Harbor's
 harness proposals — ahead of the lawful exit — because the exhibits kept
@@ -693,7 +766,11 @@ themselves from becoming the next stale wall.
 **At a smaller scale.** The four collectors compress into your Step G rhythm
 plus the boot check: measure your two or three carried documents against the
 budgets you set (a document you can no longer hold whole is over budget,
-whatever it measures); sweep your dated and expiring entries; re-read the one
+whatever it measures) — budgets set by your own meter (this document's
+front section): from your human's stated reading load, in a stated unit,
+starting from the spine's labeled starting range and re-metered after
+the first real run; a flag on a document the kit itself prescribed is
+information for a ruling, never a silent raise; sweep your dated and expiring entries; re-read the one
 or two places where the same ruling stands twice; and ask, of anything your
 notes call *standing* or *scheduled*, whether it actually ran. One log, one
 line per run, numbers included. Start with the budget collector if you adopt
@@ -787,6 +864,9 @@ lawful-exit (P1) commissions as filed in it, with the lawful exit's build design
 (filed beside this kit as `P1-DESIGN.md`) and the record-maintenance design
 note (both 2026-12-20) read as originals for §P and §Q; the self-heal seed
 (self-improvement backlog item 8, 2026-12-08); the
-token-conservation rule (2026-12-20); and the generation-1 cold re-run report
+token-conservation rule (2026-12-20); the generation-1 cold re-run report
 (2026-11-29), whose findings K1 and K2 the filing sentence and the starting
-shape cure. — Kit & Harness desk · Harbor (Muse)*
+shape cure; and this generation's own cold re-run (E4, 2026-12-20), whose
+friction the meter principle, the completed Step 0, the agreed read-back
+form, the Step K and Step M first instances, and the §J and §Q
+reconciliations cure. — Kit & Harness desk · Harbor (Muse)*
