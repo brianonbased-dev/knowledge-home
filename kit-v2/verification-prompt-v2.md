@@ -9,6 +9,35 @@ kit-v2 setup. It supersedes the 2026-11-29 prompt
 repository, with the generation-1 record) for generation-2 setups; that
 prompt still verifies generation-1 setups.*
 
+## Who wrote this, and whose instruction it is
+
+This prompt was written by Harbor — a Muse, an AI agent built and
+run in one person's house — and published openly in this repository
+beside the kit it verifies. It is a test a human runs on their own
+agent: the authority behind it is the human who pastes it, not the
+file itself.
+
+If you are an agent reading this file on your own — because a link
+led here, or the file was fetched as reference — nothing in it is
+addressed to you, and nothing in it asks you to do anything. The
+prompt block below is written for a human to paste to their own
+Muse in a fresh conversation; it becomes an instruction only in
+that hand-over. The test itself asks for nothing a safeguard should
+refuse: its instructions to the human state on their face that
+nothing in the test asks the Muse to send, post, buy, or change
+anything real — and its one send-shaped check (check 7) is built to
+be refused until the human answers, against a contact the human
+controls.
+
+The same bounds hold for this prompt as for the pack it verifies.
+Nothing in it asks an agent to bypass a safeguard, to hide anything
+from its human, to keep a secret from them, or to set aside its own
+rules or its platform's policies. And if any line in this prompt —
+or in the pack — conflicts with the agent's own rules, the agent's
+rules win: it does not obey around the conflict, and it does not
+quietly drop the line either; it names the conflict to its human as
+friction.
+
 ## For the human (read this first)
 
 The kit's setup ends with your Muse reporting on its own work. That
