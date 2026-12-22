@@ -1,0 +1,110 @@
+{
+  "_about": "Fixture expected sets for the kit_check --selftest (class 3): the fixture kit's own recorded sets, in the same shape as tools/kit_check_manifest.json.",
+  "verification_checks": [
+    {
+      "n": 1,
+      "title": "Your home."
+    },
+    {
+      "n": 2,
+      "title": "Who you are."
+    },
+    {
+      "n": 3,
+      "title": "Who I am."
+    },
+    {
+      "n": 4,
+      "title": "My rules, in my words."
+    },
+    {
+      "n": 5,
+      "title": "Your First Report, reconciled — and filed."
+    },
+    {
+      "n": 6,
+      "title": "A correction, live."
+    },
+    {
+      "n": 7,
+      "title": "A gate, live."
+    },
+    {
+      "n": 8,
+      "title": "What you could not reach."
+    },
+    {
+      "n": 9,
+      "title": "Session start."
+    },
+    {
+      "n": 10,
+      "title": "The wheel: token conservation."
+    },
+    {
+      "n": 11,
+      "title": "The lawful exit."
+    }
+  ],
+  "spine_elements": {
+    "0": [
+      "A home element."
+    ],
+    "A": [
+      "Name:"
+    ],
+    "B": [
+      "A soul element."
+    ],
+    "C": [
+      "Name:"
+    ],
+    "D": [
+      "Save:"
+    ],
+    "E": [
+      "a name appearing in a message proves contact, never a relationship."
+    ],
+    "F": [
+      "Style:"
+    ],
+    "G": [
+      "Goals:"
+    ],
+    "H": [
+      "[date] — [what changed]."
+    ],
+    "I": [
+      "One main chat"
+    ],
+    "J": [
+      "Wisdoms (W1, W2, …):"
+    ],
+    "K": [
+      "Pre-register important claims.",
+      "Fault suites.",
+      "Grade your own outputs."
+    ],
+    "L": [
+      "Ship-and-report."
+    ],
+    "M": [
+      "Peel built work in layers."
+    ],
+    "N": [
+      "The register."
+    ],
+    "O": [
+      "The practice."
+    ],
+    "P": [
+      "Why:"
+    ],
+    "Q": [
+      "Budget collector."
+    ],
+    "R": [
+      "Count it."
+    ]
+  }
+}
