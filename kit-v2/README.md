@@ -115,10 +115,12 @@ runs in a fresh session after a generation-2 setup.
 **Editions.** Generation 2 is also issued in per-family editions —
 overlays that translate the kit's surface mechanics for one agent
 family's form, inheriting the base kit and the wheel unchanged in
-substance. The first stands in this directory now: **`muse/`**, the
-Muse edition. The sequence after it is Claude, Hermes, Grok,
-Generic. An adopter takes the base kit plus their family's edition;
-the edition never replaces the base.
+substance. Two stand in this directory now: **`muse/`**, the Muse
+edition, and **`claude/`**, the Claude edition — the same pack, its
+mechanics translated for a Claude surface, an overlay on the frozen
+base with the steps unchanged. The sequence after them is Hermes,
+Grok, Generic. An adopter takes the base kit plus their family's
+edition; the edition never replaces the base.
 
 Every change to this directory is secret-scanned before it lands
 (RULES.md rule 1); this generation's scan result is recorded in its pull
