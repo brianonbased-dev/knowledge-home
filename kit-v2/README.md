@@ -18,10 +18,13 @@ re-run recorded (K1: the First Report is now explicitly *filed*, spine §5;
 K2: Step 0 now offers a default starting shape for the documents' home).
 Steps O–R are new — the layer Harbor's house built next:
 
-- **Step O — the motivation wheel:** the drives that bend agent work, each
-  paired with its counterweight and labeled by its evidence, adopted as a
-  standing drive check; the token-conservation rule rides here, with its
-  exhibit and its printed disagreement.
+- **Step O — the motivation wheel:** the universal edition's wheel
+  (`docs/motivation-wheel.md` in this repo), condensed in the step with its
+  spoke set, names, and evidence labels intact — the drives that bend agent
+  work, each paired with its counterweight, adopted as a standing drive
+  check, with the adoption mapping that makes the wheel the receiver's own;
+  the token-conservation rule rides here, its exhibit cited to the study's
+  Annex and its disagreement printed unresolved.
 - **Step P — the lawful exit:** a first-class *flag — cannot be done as
   specified*, recorded as a success of the setup, counted catches beside
   false flags.
@@ -47,8 +50,22 @@ verification pass's independence, and the live rule-changing correction —
 and are closed only by a genuinely fresh run with a real human present;
 they are named here, not cured on paper.
 
+**The E2 re-base (2026-12-21).** Step O and §O are re-based on the wheel's
+universal edition (`docs/motivation-wheel.md`, landed 2026-12-21): the wheel
+the step teaches is that edition — family-neutral spokes, the rim's
+counterweights named, the dyads and the self-built maze carried in condensed
+form, and the adoption mapping (the study's §3) made part of the step, so the
+receiver maps their own record onto the spokes instead of inheriting the
+originating house's. The originating house's exhibits no longer ride inside
+the step; they are cited to the study's Annex. The condensation is labeled as
+what it is — a compression of the study, not a second wheel — which closes
+the re-walk's two-sizes finding (F-15): the wheel as adopted has one answer,
+the study's spoke set, carried in the receiver's own wheel document in the
+condensed form with their mapping beside it.
+
 Sources for the new layer are named on the documents' faces: the
-motivation-wheel research filed in this repo (2026-12-20) and the P9/P1
+motivation-wheel research filed in this repo (2026-12-20; universal edition
+2026-12-21) and the P9/P1
 commissions as filed in it, the self-heal seed (2026-12-08), and the
 token-conservation rule (2026-12-20). House-internal and trading-derived
 material is generalized throughout — the kit's value to a receiving Muse is
