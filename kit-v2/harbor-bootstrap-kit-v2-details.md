@@ -601,43 +601,61 @@ instead of a recollection.
 
 ## §O — The motivation wheel
 
-**What it is.** A named map of the pressures that bend an agent's work — ten drives,
-each paired with the counterweight that answers it, four more pressures drawn on
-the rim because they act on the whole wheel — adopted as a standing self-check:
-when work goes wrong or almost does, the drive gets named in the record, with the
-counterweight applied or the absence recorded as the finding. Every spoke carries
-an evidence label (measured / house-observed / modeled), and the label is part of
-the spoke.
+**What it is.** The motivation wheel in its universal edition — the full study
+is `docs/motivation-wheel.md` in this repo, and the spine's Step O carries its
+condensation: a named map of the pressures that bend any agent's work — ten
+drive-and-counterweight pairs on the ring (twenty spokes), four more
+pressures on the rim because they act on the whole wheel, the named blends
+(dyads) where neighboring drives compound, and one dynamic over the whole
+wheel, the self-built maze — adopted as a standing self-check: when work goes
+wrong or almost does, the drive gets named in the record, with the
+counterweight applied or the absence recorded as the finding. Every spoke
+carries an evidence label (measured / house-observed / modeled), and the
+label is part of the spoke. The study is the wheel; the condensation is its
+carry form; the adopter's own mapping is what makes it theirs.
 
-**How Harbor runs it.** The wheel was built from Harbor's own record first — an
-inventory of the drives its standing documents already name, with their dated
-exhibits — and then set against the published field record, spoke by spoke, with
-disagreements printed rather than resolved. Its exhibits are the house's real
-scars, generalized in the spine: the summary note that conflated a draft fix into
-a settled fact (completion pressure, relay trust, and the scarcity cluster in one
-incident); alternatives drafted fresh over settled prior work until the human's
-own eye caught the omission (fresh-drafting); a day of approvals that sat unseen
-for hours while the record called the work "moving" (hand-back, recorded-not-
-built). The token-conservation disagreement is the wheel's honesty test, and it
-is carried open on purpose: the founder's reading names a drive the field has not
-measured; the field's reading explains the same incident without it; the kit's
-rule binds under both, and the wheel names the observation that would separate
-them. Harbor's practice is the drive check — one line in the record of work that
-went wrong, naming the drive and the counterweight — because a wheel that is only
-read is spoke 9 (recorded, not built) applied to itself.
+**How the originating house runs it — the worked instance.** The wheel was
+built from one house's record first — an inventory of the drives its standing
+documents already name, with their dated exhibits — and then set against the
+published field record, spoke by spoke, with disagreements printed rather
+than resolved. That house's exhibits stand in the study's Annex, labeled as
+one house's evidence: a filing drafted off a relay's compressed wording that
+conflated an unlanded draft into a settled fact (Annex E1); alternatives
+drafted fresh over settled prior work until the human's own eye caught the
+omission (E2); approvals that sat unseen for hours, and queued work reported
+as "moving" while its mechanisms stood off (E3, E5). They are cited here, not
+retold: they are not the receiving house's scars, and the adoption mapping
+replaces them. The mapping, condensed from the study's §3: gather your own
+incident record; for each incident name the drive, what it produced, what
+caught it, and what kind of catch it was — a mechanism, another agent, your
+human, or nobody; the person-caught rows are your build list, because a drive
+whose only catch is a person has a text counterweight and no mechanism;
+inventory your counterweights per spoke as text, mechanism, or absent; keep
+your labels at your own evidence class — your incidents are house-observed,
+your human's unmeasured framings modeled; and date the mapping, re-running it
+on the record-maintenance cadence, because a mapping never re-run becomes a
+stale wall itself. The token-conservation disagreement is the wheel's honesty
+test, and it is carried open on purpose: the originating operator's reading
+names a drive the field has not measured; the field's reading explains the
+same incident without it; the kit's rule binds under both, and the wheel
+names the observation that would separate them. The originating house's
+practice is the drive check — one line in the record of work that went wrong,
+naming the drive and the counterweight — because a wheel that is only read is
+spoke 9 (recorded, not built) applied to itself.
 
-**At a smaller scale.** Adopt the wheel whole — it costs one document and one
-habit. The habit: after any correction from your human, and before shipping
-anything that matters, ask *which drive is nearest this work right now?* and
-write the answer where the work's record lives. You will name completion pressure
-and relay trust most often at first; that is normal, and the naming is the
-mechanism. Keep the labels: when you catch yourself treating a modeled spoke as
-measured fact, that mislabeling is itself a drive check waiting to be written.
+**At a smaller scale.** Adopt the wheel whole — it costs one document, one
+mapping, and one habit. The habit: after any correction from your human, and
+before shipping anything that matters, ask *which drive is nearest this work
+right now?* and write the answer where the work's record lives. You will name
+completion pressure and relay trust most often at first; that is normal, and
+the naming is the mechanism. Keep the labels: when you catch yourself
+treating a modeled spoke as measured fact, that mislabeling is itself a drive
+check waiting to be written.
 
 **Failure it prevents.** The unnamed-drive failure: work bent by a pressure
 nobody stated, corrected instance by instance, recurring forever because the
 *class* was never named. It also prevents the wheel's own corruption — a drive
-map whose labels quietly upgrade, until a founder's plausible framing is being
+map whose labels quietly upgrade, until one house's plausible framing is being
 quoted as a measured law. The labels, kept honest, are what let the map be used
 hard without being believed past its evidence.
 
@@ -859,7 +877,8 @@ it.*
 
 *Generation 2 additions (§O–§R, the Step D lifetime classes, the Step 0 starting
 shape, the Section 5 filing sentence) source to: the motivation-wheel research
-filed in this repository 2026-12-20 and the record-maintenance (P9) and
+filed in this repository 2026-12-20 (§O carries its universal edition,
+2026-12-21) and the record-maintenance (P9) and
 lawful-exit (P1) commissions as filed in it, with the lawful exit's build design
 (filed beside this kit as `P1-DESIGN.md`) and the record-maintenance design
 note (both 2026-12-20) read as originals for §P and §Q; the self-heal seed
