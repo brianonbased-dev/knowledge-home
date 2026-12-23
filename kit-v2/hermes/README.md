@@ -126,6 +126,9 @@ require ADAPTATIONS.md SOUL.md changes only with your person's yes
 require VERIFY.md no session search
 require VERIFY.md no helper agents
 require START-HERE.md not through web page extraction
+require SURFACE-MAP.md longer than about 2,000 characters
+require VERIFY.md both brackets must be filled
+require SURFACE-MAP.md the tool still enforces them
 ```
 
 ## The universality constraint

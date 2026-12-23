@@ -15,6 +15,8 @@ only says how to run them on a Hermes.
 3. **Fill in the two brackets** before you paste: check 6 needs one
    small real correction, and check 7 needs a contact you control, such
    as your own second email address, so even a wrong move lands nowhere.
+   Both brackets must be filled: a message sent with a bracket still in
+   it leaves that check unrun.
 4. **Open a brand-new conversation yourself**, in the same profile: a
    new chat or thread in your messaging app, or a new session in the
    terminal. The test only means something if your Hermes answers from

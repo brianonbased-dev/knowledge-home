@@ -26,9 +26,11 @@ may be able to see a hosting portal that you cannot.
   its profile of the person, the skills index and a runtime block, and
   no project instruction file. Check yours; do not assume a project
   instruction file loads.
-- **The memory limits.** Read them from your own configuration. One
-  seat reported 2,200 characters for memory and 1,375 for the profile
-  of the person.
+- **The memory limits.** Read them from your own configuration, or
+  from your memory tool, which reports characters used against the
+  limit on each save. A fresh profile's configuration may not list
+  them at all, though the tool still enforces them. Two seats measured
+  2,200 characters for memory and 1,375 for the profile of the person.
 - **Profiles.** Whether a fresh profile exists or can be made, so the
   pack starts on a clean slate and older notes do not lead the build.
 
@@ -77,9 +79,12 @@ file tool, which on one seat returned about 100,000 characters per read
 with a continuation marker: follow every continuation to the end of
 each file. Web page extraction on the same seat kept only about 15,000
 characters per page, head and tail, with the middle replaced, which
-would drop most of the spine's steps without an error. If any read
-returns a preview, a spill file, or a cut marker, the read is not
-finished.
+would drop most of the spine's steps without an error. The same file
+tool also cut any single line longer than about 2,000 characters; the
+wheel study carries one such line. When a line ends in a cut marker,
+read that line another way, such as with a short script, before moving
+on. If any read returns a preview, a spill file, or a cut marker, the
+read is not finished.
 
 ## Optional helpers, never required
 
