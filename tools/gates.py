@@ -21,9 +21,11 @@ COMMANDS = [
     [sys.executable, "tools/kit_check.py", "kit-v2"],
     # Family editions: each edition's own content check. It goes red on
     # an emptied entry, a dropped step, a base change since the pin, a
-    # base prompt missing a check, or a takeover-sounding line.
+    # base prompt missing a check, a takeover-sounding line, or a broken
+    # edition limit (Hermes edition: memory-sized blocks, kept rules).
     [sys.executable, "tools/edition_check.py", "--selftest"],
     [sys.executable, "tools/edition_check.py", "kit-v2/claude"],
+    [sys.executable, "tools/edition_check.py", "kit-v2/hermes"],
     [sys.executable, "tools/build_index.py", "--selftest"],
     # Actual repository build, not only fixtures: an unmarked or
     # invalid real store must fail here. Output goes to a temporary
