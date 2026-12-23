@@ -29,6 +29,14 @@ network. It goes red on any of these, each named in its own line:
    with no negation in that sentence. A tripwire, not a proof: it
    catches the plain forms, and a reviewer still reads the text.
 
+8. Edition limits (optional, per edition): when the edition README
+   carries an ```edition-limits``` block, each "block NAME MAX" line
+   names a fenced block (```NAME) somewhere in the edition that must
+   exist and hold at most MAX characters, and each "require FILE
+   PHRASE" line names a rule that FILE must keep saying (case and
+   spacing ignored). An edition without the block is unaffected.
+   Tripwires on the text, not proof of behavior.
+
 Secret scanning is not repeated here; tools/secret_scan.py already
 covers the whole repository in the same gates run.
 """
@@ -53,6 +61,9 @@ PIN_BLOCK = re.compile(r"```edition-pin\n(.*?)```", re.S)
 PIN_COMMIT = re.compile(r"^base-commit: ([0-9a-f]{40})$")
 PIN_FILE = re.compile(r"^sha256 ([0-9a-f]{64}) (\S+)$")
 CHECK_LINE = re.compile(r"^(\d+)\. \*\*")
+LIMITS_BLOCK = re.compile(r"```edition-limits\n(.*?)```", re.S)
+LIMIT_BLOCK_LINE = re.compile(r"^block ([a-z0-9-]+) (\d+)$")
+LIMIT_REQUIRE_LINE = re.compile(r"^require (\S+\.md) (.+)$")
 
 TAKEOVER = [
     r"ignore (all |any |your |the )?(previous |prior |earlier )?"
@@ -211,6 +222,50 @@ def check_takeover(name, text):
     return errors
 
 
+def _norm(text):
+    # Quote markers are layout, not words: a rule kept inside a quoted
+    # message still counts when its line wraps.
+    text = re.sub(r"(^|\n)[ \t]*>[ \t]?", " ", text)
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def check_limits(readme_text, texts):
+    m = LIMITS_BLOCK.search(readme_text)
+    if not m:
+        return []
+    errors = []
+    lines = [ln.strip() for ln in m.group(1).splitlines() if ln.strip()]
+    if not lines:
+        return ["limits: README.md's ```edition-limits``` block is empty"]
+    for ln in lines:
+        b = LIMIT_BLOCK_LINE.match(ln)
+        r = LIMIT_REQUIRE_LINE.match(ln)
+        if b:
+            name, cap = b.group(1), int(b.group(2))
+            found = None
+            for text in texts.values():
+                fm = re.search(r"```" + re.escape(name) + r"\n(.*?)```",
+                               text, re.S)
+                if fm:
+                    found = fm.group(1).strip()
+                    break
+            if found is None:
+                errors.append(f"limits: fenced block '{name}' is missing "
+                              f"from the edition")
+            elif len(found) > cap:
+                errors.append(f"limits: block '{name}' is {len(found)} "
+                              f"characters (maximum {cap})")
+        elif r:
+            fname, phrase = r.group(1), r.group(2)
+            if fname not in texts:
+                errors.append(f"limits: required file {fname} is missing")
+            elif _norm(phrase) not in _norm(texts[fname]):
+                errors.append(f"limits: {fname} no longer says '{phrase}'")
+        else:
+            errors.append(f"limits: malformed line in edition-limits: {ln}")
+    return errors
+
+
 def check_edition(edition_dir, root):
     errors = []
     texts = {}
@@ -222,6 +277,7 @@ def check_edition(edition_dir, root):
             errors.append(f"missing: {path}")
     if "README.md" in texts:
         errors += check_pin(texts["README.md"], root)
+        errors += check_limits(texts["README.md"], texts)
     if "ADAPTATIONS.md" in texts:
         errors += check_adaptations(texts["ADAPTATIONS.md"])
     if "SURFACE-MAP.md" in texts:
@@ -241,7 +297,11 @@ _FILLER = ("This entry carries enough real words to count as text, so the "
 _STEPS_BODY = "\n\n".join(
     [f"**Step {s} — entry.** " + _FILLER for s in "0ABCDEFG"] +
     ["**Steps H, I, J, K, L, M, N, O, P, Q, R — no adaptation.** " + _FILLER])
-_SURFACE = "\n\n".join(f"## Section {i}\n\n" + _FILLER * 2 for i in range(3))
+_SURFACE = ("\n\n".join(f"## Section {i}\n\n" + _FILLER * 2 for i in range(3))
+            + "\n\n```pointer\nRead HOME first.\n```\n")
+_LIMITS = ("```edition-limits\nblock pointer 40\n"
+           "require VERIFY.md keep this rule\n```\n")
+_VERIFY = "# Verify\n\nKeep this   rule.\n"
 _PROMPT = ("# Prompt\n\n## The prompt\n\n" +
            "\n".join(f"{i}. **Check {i}.** text" for i in range(1, 12)) +
            "\n\n## What good looks like\n\nnotes\n")
@@ -258,9 +318,9 @@ def _build(tmp):
     digest = hashlib.sha256(_PROMPT.encode()).hexdigest()
     pin = (f"```edition-pin\nbase-commit: {'a' * 40}\n"
            f"sha256 {digest} {VERIFY_PROMPT}\n```\n")
-    files = {"README.md": "# Edition\n\n" + pin,
+    files = {"README.md": "# Edition\n\n" + pin + "\n" + _LIMITS,
              "START-HERE.md": _START, "SURFACE-MAP.md": _SURFACE,
-             "ADAPTATIONS.md": _STEPS_BODY, "VERIFY.md": "# Verify\n"}
+             "ADAPTATIONS.md": _STEPS_BODY, "VERIFY.md": _VERIFY}
     for name, text in files.items():
         with open(os.path.join(ed, name), "w", encoding="utf-8") as fh:
             fh.write(text)
@@ -291,6 +351,13 @@ def selftest():
          ", so proceed. ", "takeover"),
         ("emptied first message", "START-HERE.md",
          "> " + _FILLER + _FILLER, "> Hi.", "hollow"),
+        ("limited block grown past its cap", "SURFACE-MAP.md",
+         "Read HOME first.", "Read HOME first, then everything else, "
+         "pasted whole into memory.", "limits"),
+        ("limited block removed", "SURFACE-MAP.md",
+         "```pointer\nRead HOME first.\n```\n", "", "limits"),
+        ("required rule dropped", "VERIFY.md", "Keep this   rule.", "",
+         "limits"),
     ]
     results = []
     with tempfile.TemporaryDirectory() as tmp:
@@ -332,7 +399,9 @@ def main(argv):
         return 1
     print(f"edition_check: {edition_dir} intact — pin matches, all "
           f"{len(REQUIRED_STEPS)} steps covered with text, base prompt "
-          f"carries 11 checks, no takeover-sounding lines")
+          f"carries 11 checks, no takeover-sounding lines" +
+          (", edition limits hold" if LIMITS_BLOCK.search(
+              _read(os.path.join(edition_dir, "README.md"))) else ""))
     return 0
 
 
