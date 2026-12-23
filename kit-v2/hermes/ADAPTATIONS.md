@@ -26,9 +26,10 @@ line there that points to the identity card, and record their answer.
 
 **Step B — the soul document.** Build it as its own file in the home,
 and tell your person plainly that it is not your SOUL.md, so the two
-names are never confused. In bullet 2, read "the access your human has
-connected" as the tools your surface actually provides, whether or not
-your person has connected any apps; say which ones you have.
+names are never confused. Bullet 2 already speaks of the access your
+person has given you through the tools your surface provides; on a
+Hermes, name those tools as they are, whether or not your person has
+connected any apps.
 
 **Step C — the about-your-person file.** The full file lives on disk.
 Your profile of the person, which loads every session and has a small
@@ -36,10 +37,13 @@ limit, holds only the short core shown in the surface map, and points
 to the full file. Re-meter the core with your person; never trim the
 full file to fit the profile.
 
-**Step D — memory discipline.** Your memory tool can save without an
-approval step, so the kit's show-before-save rule is yours to keep:
-ask your person before every memory write that records something about
-them, and show the exact words. Memory holds the boot pointer and
+**Step D — memory discipline.** The base kit has you echo the exact
+wording you saved in the same reply, and show the diff and get your
+person's yes before a change to a standing rule, your persona or your
+authority stands. Your memory tool can save with no approval step, so
+on this surface this edition translates that discipline into
+ask-before-you-save: before any memory write that records something
+about your person, show them the exact words and wait for their yes. Memory holds the boot pointer and
 little else; the kit's classed documents and lifetime classes run on
 the files in the home. Keep secrets, passwords and account numbers out
 of every document and out of memory.

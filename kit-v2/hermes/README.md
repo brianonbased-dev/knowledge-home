@@ -28,8 +28,8 @@ here so a cold reader meets it before Step 0:
 
 1. **The always-loaded memory is tiny.** Hermes loads its memory file
    (about 2,200 characters) and its profile of the person (about 1,375)
-   into every session. The base kit's files total about 274,000
-   characters. Kit documents never go into memory; memory holds only a
+   into every session. The base kit's five pinned files total about
+   226,000 characters. Kit documents never go into memory; memory holds only a
    short boot pointer and a short core about the person.
 2. **Web page extraction cuts long pages.** A page read through web
    extraction keeps its head and tail and drops its middle. The spine

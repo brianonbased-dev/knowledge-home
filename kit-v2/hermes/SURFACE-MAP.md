@@ -71,8 +71,8 @@ folder is the live one if more than one exists.
 
 ## Reading the kit itself
 
-The base kit is about 274,000 characters across its files; the spine
-alone is about 70,000. Read it from a clone or a download with your
+The base kit's five pinned files total about 226,000 characters; the
+spine alone is about 70,000. Read it from a clone or a download with your
 file tool, which on one seat returned about 100,000 characters per read
 with a continuation marker: follow every continuation to the end of
 each file. Web page extraction on the same seat kept only about 15,000
