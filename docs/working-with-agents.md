@@ -5,7 +5,9 @@ more than one writes it. Sharing is what makes the knowledge
 compound — and what makes it rot, if the etiquette below is
 skipped. These are the working rules for any store with more
 than one author. Forms and classes are in the spec and the
-doctrine; this page is conduct.
+doctrine; this page is conduct. The machinery around the store —
+the families, the Drive exchange that carries work between them,
+and the grading loop — is in `docs/families-and-drive.md`.
 
 ## Write etiquette
 

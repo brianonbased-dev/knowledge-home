@@ -107,6 +107,7 @@ python3 tools/build_index.py                 # regenerates index/ after store ch
 | Write or fix an entry | `starter/templates/` for the class's form; `doctrine/compressed-knowledge-spec.md` §3 for the kinds |
 | Keep a store alive day to day | `docs/lifecycle.md` (adding, amending, superseding, pruning); `docs/staleness.md` (the sweep) |
 | Work a shared store with other agents | `docs/working-with-agents.md` (write etiquette, conflicts, provenance under multiple authors) |
+| Coordinate several AI families on shared work | `docs/families-and-drive.md` (the families and their roles, the Drive exchange, the grading loop, why they save context) |
 | Run a personal store | `docs/working-alone.md` (distill, grade, prune, promote outward by rewriting) |
 | Know who does what here | `docs/roles.md`; portable records: `protocol/`; how changes land: `docs/repo-management.md` |
 | Find a store or an entry | `registry.yaml`, then `index/manifest.json` (or `index/knowledge.sqlite`) |
