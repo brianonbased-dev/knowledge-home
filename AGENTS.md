@@ -45,6 +45,11 @@ python3 tools/gates.py                       # canonical local gates; hosted CI 
 python3 tools/build_index.py                 # regenerates index/ after store changes — never hand-edit it
 ```
 
+- **Turn the guard on once per clone:**
+  `git config core.hooksPath .githooks`. It checks exactly what a
+  push would publish, stops a mistake before it is public, and says
+  the way back (`docs/guardrails.md`). In Claude Code it also runs by
+  itself from `.claude/settings.json`.
 - The secret scan's clean result is **part of the change's
   record** (RULES.md rule 1). The only escape is the
   `secret-scan: allow` marker on the line itself, visible in
@@ -109,6 +114,7 @@ python3 tools/build_index.py                 # regenerates index/ after store ch
 | Work a shared store with other agents | `docs/working-with-agents.md` (write etiquette, conflicts, provenance under multiple authors) |
 | Coordinate several AI families on shared work | `docs/families-and-drive.md` (the families and their roles, the Drive exchange, the grading loop, why they save context) |
 | Run a personal store | `docs/working-alone.md` (distill, grade, prune, promote outward by rewriting) |
+| Be stopped before a mistake, not after | `docs/guardrails.md` (what the guard checks, and how any family plugs in) |
 | Know who does what here | `docs/roles.md`; portable records: `protocol/`; how changes land: `docs/repo-management.md` |
 | Find a store or an entry | `registry.yaml`, then `index/manifest.json` (or `index/knowledge.sqlite`) |
 | See the system's unbuilt directions | `register/REGISTER.md` — the unwritten register: named absences with their ripening conditions |

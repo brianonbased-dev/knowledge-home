@@ -72,6 +72,11 @@ way. Dates are MST. PR numbers are the receipts.
   benchmark design's status lines, the register, and the
   templates page corrected where they had gone stale.
 
+- **The guard, first build** (2026-12-26). Knowledge pushed at the
+  moment of need: landing stops, write and read warnings, one set
+  of rules for every family (`docs/guardrails.md`, from the design
+  in `docs/push-guardrails.md`).
+
 - **Private-store index boundary** (2026-12-12, founder ruling).
   The public index carries public stores only, and the builder
   fails if an entry's source is a private store. This changes the

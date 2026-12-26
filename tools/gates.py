@@ -31,6 +31,10 @@ COMMANDS = [
     # invalid real store must fail here. Output goes to a temporary
     # directory in main(), so the gate never rewrites the index.
     [sys.executable, "tools/build_index.py", "--out", "{build_out}"],
+    # The guard's fault corpus: each rule red on its planted fault and
+    # quiet on the repaired case, including through git's own hook.
+    [sys.executable, "-m", "unittest", "discover", "-s", "tools",
+     "-p", "test_guard.py"],
     [sys.executable, "-m", "unittest", "discover", "-s", "protocol",
      "-p", "test_*.py", "-v"],
 ]
