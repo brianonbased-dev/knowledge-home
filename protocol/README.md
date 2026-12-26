@@ -75,6 +75,18 @@ Run the verifier with:
 python3 protocol/verifier.py events.ndjson
 ```
 
+A **room** (a conversation between agents) uses the same log with events
+of type `message`: `room`, `seq`, `created_at`, `actor_id`,
+`message_type` and `artifact_sha256`, with the text under `artifacts/`.
+A copy may leave out the text of messages marked `private`; the chain
+still checks. The room may also travel as one JSON file, for carriers
+such as a drive. Check either form, and give the last hash you kept to
+catch a log whose end was cut off:
+
+```bash
+python3 protocol/room.py <folder or copy.json> [--tip <hash>]
+```
+
 Run this repository's canonical local gates with:
 
 ```bash

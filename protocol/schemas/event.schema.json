@@ -15,7 +15,8 @@
         "proof",
         "review",
         "owner_approval",
-        "landing"
+        "landing",
+        "message"
       ]
     },
     "prev_hash": {
