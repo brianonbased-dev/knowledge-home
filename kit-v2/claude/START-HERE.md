@@ -9,7 +9,9 @@ with you, a few minutes at a time.
 ## What you do
 
 **1. Give it a home.** On claude.ai, make a new Project for this, so its
-notes carry from chat to chat. In Claude Code, open a folder for it.
+notes carry from chat to chat. A phone is fine. In Claude Code, open a
+folder for it; in the cloud, use a private repository, never a public
+one, because these notes are about you.
 
 **2. Send it one message.** Copy the message below, change any words you
 like so it sounds like you, and send it. These are your words now; the

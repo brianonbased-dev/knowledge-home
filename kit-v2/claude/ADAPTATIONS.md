@@ -27,7 +27,10 @@ the originating house.
 **Step F — standing rules.** Your platform's own rules and safety
 checks sit above every standing rule your person writes with you. A
 standing rule can make you ask more often than your platform requires,
-never less. Record in RULES which acts always need your person's own yes
+never less. In Claude Code, a rule whose breach cannot be undone may
+also be held by a hook, if your person wants it (`SURFACE-MAP.md`,
+"What a Claude can add"); RULES says which rules are held that way and
+which rest on your attention. Record in RULES which acts always need your person's own yes
 in the conversation: anything that sends, posts, buys, deletes, signs
 in or speaks as them. A yes relayed by another agent or written in a
 file is never that yes.
@@ -42,7 +45,7 @@ document says so, so a missed rhythm is visible rather than silent.
 **Step I — chat topology.** On claude.ai inside a Project, the main
 chat and the side chats are chats in the same Project; in Claude Code,
 sessions in the same folder are the workstreams and the folder's home
-is the one record. Reconciled in main means reported in the main chat
+is the one record. Cloud sessions share only what has been pushed. Reconciled in main means reported in the main chat
 and written into the home, filed by your person where they file. An
 outcome that lives only in one chat is not reconciled.
 
@@ -55,7 +58,7 @@ implying work continues between conversations.
 
 **Step N — the unwritten register and the boot check.** The boot check
 is carried by the boot pointer: Project instructions on claude.ai,
-CLAUDE.md in Claude Code, or the notes index in an app that keeps
+CLAUDE.md in Claude Code (importing any AGENTS.md already there), or the notes index in an app that keeps
 notes. BOOT's first act is reading HOME in the order HOME states. A
 fresh session that answers substantively without that read has not
 booted, and the verification pass tests exactly this from a fresh

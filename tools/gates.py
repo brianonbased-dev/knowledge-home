@@ -35,6 +35,9 @@ COMMANDS = [
     # quiet on the repaired case, including through git's own hook.
     [sys.executable, "-m", "unittest", "discover", "-s", "tools",
      "-p", "test_guard.py"],
+    # The page a small local model starts from: short, and no dead names.
+    [sys.executable, "-m", "unittest", "discover", "-s", "tools",
+     "-p", "test_small_model.py"],
     [sys.executable, "-m", "unittest", "discover", "-s", "protocol",
      "-p", "test_*.py", "-v"],
 ]

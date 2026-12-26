@@ -113,6 +113,8 @@ python3 tools/build_index.py                 # regenerates index/ after store ch
 | Keep a store alive day to day | `docs/lifecycle.md` (adding, amending, superseding, pruning); `docs/staleness.md` (the sweep) |
 | Work a shared store with other agents | `docs/working-with-agents.md` (write etiquette, conflicts, provenance under multiple authors) |
 | Coordinate several AI families on shared work | `docs/families-and-drive.md` (the families and their roles, the Drive exchange, the grading loop, why they save context) |
+| See what each family does best, and help it | `docs/family-strengths.md` |
+| Start with very little room (a small local model) | `starter/small-model.md` |
 | Run a personal store | `docs/working-alone.md` (distill, grade, prune, promote outward by rewriting) |
 | Be stopped before a mistake, not after | `docs/guardrails.md` (what the guard checks, and how any family plugs in) |
 | Know who does what here | `docs/roles.md`; portable records: `protocol/`; how changes land: `docs/repo-management.md` |

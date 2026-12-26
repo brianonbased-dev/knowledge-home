@@ -72,13 +72,38 @@ changed since, so a change to the base forces this edition to be
 re-read, re-pinned, and re-checked rather than silently drifting.
 
 ```edition-pin
-base-commit: 6bd5da16b9ca1974cea44987430bd82ebce6ce9d
-sha256 ddce7e153cc24bdb2aa2f869133473656447773672aa248a8390f0a7e2366b6d kit-v2/README.md
+base-commit: 3d4a7d6fc2762c192c515d0de26beeca06598f14
+sha256 94a7730f5c5d6ee2f51d97d7d769e6bbb6ad435a2b2c57e5d42312b40e3ad7df kit-v2/README.md
 sha256 203cf3b34d436f5d63887ed668f683d057668fa60c518d8d2b0e3a11ae7f5d0b kit-v2/harbor-bootstrap-kit-v2.md
 sha256 6e189b25f0022bed95b002c8821e30c19f9566fb08c6e1e89ad4cec5b717006d kit-v2/harbor-bootstrap-kit-v2-details.md
-sha256 3ca799a2975bd2dab21ffee4700980f2f9e13b3e4a24c7e681b300a647a22774 kit-v2/verification-prompt-v2.md
+sha256 fc0c93a2ae0f1800cd8880067d4d4645a850ae05a4fc4c0963784c9a10e3ee35 kit-v2/verification-prompt-v2.md
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
+
+## The edition's own limits
+
+The check also reads this block: the boot pointer must exist and stay
+short, and each named file must keep saying its rule. These are tripwires
+on the text, not proof of behavior; the cold walk is the behavior test.
+
+```edition-limits
+block boot-pointer 400
+require SURFACE-MAP.md make `@AGENTS.md` the first line
+require SURFACE-MAP.md The repository must be private
+require SURFACE-MAP.md its check never counts as an independent review
+require SURFACE-MAP.md The pack works without any of these
+require VERIFY.md both brackets must be filled
+require START-HERE.md ask me before you save anything
+```
+
+## Four words the base kit uses
+
+A cold reader found these opaque, so here they are in plain words. The
+**spine** is the kit's main document, the one with the steps. The
+**motivation wheel** is a list of the pulls that bend an agent's work,
+each with what to do instead. The **peel** is checking finished work
+layer by layer. The **meter principle** says to set every number from
+your own person's load, not from the house that wrote the kit.
 
 ## The universality constraint
 
@@ -99,7 +124,8 @@ with no house setup, adopting the pack with a real person present for
 every read-back. It is the pack's cross-family proof: a family other
 than the one that wrote the base kit, adopting it unaided. Publishing
 this edition closes none of that. It only makes the run possible; the
-run is the test.
+run is the test. As of 2026-12-26 no such run is on record in this
+repository. The Hermes edition has had one, and it produced three cures.
 
 ## Files
 

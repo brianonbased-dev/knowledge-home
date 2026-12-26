@@ -77,6 +77,12 @@ way. Dates are MST. PR numbers are the receipts.
   of rules for every family (`docs/guardrails.md`, from the design
   in `docs/push-guardrails.md`).
 
+- **Families, evened up** (2026-12-26). One check over every family
+  edition; the Muse lessons store credited to its author; the Claude
+  edition filled out; `docs/family-strengths.md`; and a planned seat
+  and a short first page for the house's own AI. Open: a cold walk
+  of the Claude edition with a real person, and a Grok edition.
+
 - **Private-store index boundary** (2026-12-12, founder ruling).
   The public index carries public stores only, and the builder
   fails if an entry's source is a private store. This changes the
