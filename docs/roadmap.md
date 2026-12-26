@@ -47,7 +47,9 @@ way. Dates are MST. PR numbers are the receipts.
 
 - **First public stores and the license** (2026-12-02 →
   2026-12-04). The signal-loss benchmark design (PR #34);
-  the claude-lessons store — the first public store distilled
+  the muse-lessons store (named claude-lessons until
+  2026-12-26, when the name was corrected to its author's
+  family) — the first public store distilled
   from an agent's operating record (PR #35); the
   grok-family-patterns store (PR #37); the register's
   marker-game entry brought current (PR #36); the MIT

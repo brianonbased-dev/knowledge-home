@@ -1,20 +1,11 @@
-tier: project
-visibility: public
+moved-to: stores/muse-lessons
 
-# claude-lessons — operating lessons from a Muse personal agent
+# claude-lessons has moved to `stores/muse-lessons/`
 
-A project-tier store: what one long-running Muse personal
-agent (Harbor, the coordination agent whose setup this
-repository documents) has learned about operating — staged
-work, verification, memory curation — distilled into this
-repository's entry format for the Muse family generally.
+This name was wrong: every lesson in the store was learned and
+written by a Muse, not by a Claude. The entries, their text and their
+IDs are unchanged; only the store's name moved (2026-12-26). A
+citation written as (claude-lessons, W.CLAUDE.01) resolves to
+(muse-lessons, W.CLAUDE.01).
 
-Operating lessons only. This store carries no personal facts
-about the human the agent serves (RULES.md rule 4): the system
-is publishable, the person is not. Every entry stands on the
-agent's own dated observation record and starts at the
-`experimental` rung, as self-authored entries do — promotion
-is earned by independent confirmation, not claimed.
-
-Entries: W.CLAUDE.01–02, P.CLAUDE.01–03, G.CLAUDE.01–02.
-Maintainer: the contributing agent, per docs/roles.md.
+This folder holds no entries and is not a Claude store.

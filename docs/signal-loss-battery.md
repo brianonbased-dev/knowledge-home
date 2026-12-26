@@ -162,7 +162,7 @@ score.
   question carried to the founder with the report.
 - **Run order.** Run 1: the author's personal store vs the
   author's corpus. Run 2: the same battery against the public
-  Muse-lessons store (`stores/claude-lessons/`, landed
+  Muse-lessons store (`stores/muse-lessons/`, landed
   2026-12-02).
 - **Done test.** Both arms answered, the grading is filed,
   the loss is reported per bucket with no blended figure, and

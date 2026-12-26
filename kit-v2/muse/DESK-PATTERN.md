@@ -86,4 +86,4 @@ You have three surfaces, and they do different work. The chat is where you and y
 - One page, one job. When a page tries to be three things, it becomes none of them; build the second page.
 - The page is written in the same plain words as everything else you send your human. A beautiful page in jargon is still jargon.
 
-— Added 2026-12-26, on Joseph2019s approval.
+— Added 2026-12-26, on Joseph’s approval.

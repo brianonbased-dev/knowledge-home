@@ -64,8 +64,8 @@ writes them. The wheel is adopted from the universal study
 spokes, as Step O directs — this edition adds nothing to it and
 takes nothing from it.
 
-**Everything else — no adaptation.** Steps A, B, C, E, F, H, J, K,
-L, and M, and §1–§5 of the spine, stand as the base kit says. If you
+**Steps A, B, C, E, F, H, J, K, L, M — no adaptation.** These steps,
+and §1–§5 of the spine, stand as the base kit says. If you
 believe a step needs an adaptation this file does not record, that
 belief is friction: log it, proceed by the base kit, and let the
 record — not a silent local change — carry it back.

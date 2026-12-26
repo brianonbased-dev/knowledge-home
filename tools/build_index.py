@@ -157,6 +157,38 @@ def store_tier(dirpath):
     return "project"
 
 
+def moved_to(dirpath):
+    """Target of a moved store's pointer README, or None.
+
+    A renamed store leaves a pointer at the old location (RULES.md
+    rule 2): a README whose first line is ``moved-to: stores/<name>``.
+    """
+    readme = os.path.join(dirpath, "README.md")
+    if not os.path.isfile(readme):
+        return None
+    with open(readme, encoding="utf-8", errors="replace") as fh:
+        first = fh.readline()
+    m = re.match(r"moved-to:\s*(\S*)\s*$", first)
+    return m.group(1) if m else None
+
+
+def check_moved(root, name, dirpath, target):
+    """A pointer holds nothing else, and points at a real store."""
+    extra = sorted(n for n in os.listdir(dirpath) if n != "README.md")
+    if extra:
+        raise BuildError(
+            f"stores/{name} is marked moved-to but still holds "
+            f"{', '.join(extra)}; a pointer holds no entries")
+    m = re.fullmatch(r"stores/([A-Za-z0-9._-]+)", target)
+    dest = os.path.join(root, "stores", m.group(1)) if m else None
+    if (dest is None or m.group(1) in (name, ".", "..")
+            or not os.path.isfile(os.path.join(dest, "README.md"))
+            or moved_to(dest) is not None):
+        raise BuildError(
+            f"stores/{name} is marked moved-to '{target}', which is not "
+            "a live store in this repo")
+
+
 def store_visibility(dirpath):
     readme = os.path.join(dirpath, "README.md")
     if os.path.isfile(readme):
@@ -289,6 +321,10 @@ def build(root, checkouts):
             dirpath = os.path.join(stores_dir, name)
             if not os.path.isdir(dirpath):
                 continue
+            target = moved_to(dirpath)
+            if target is not None:
+                check_moved(root, name, dirpath, target)
+                continue  # a pointer, not a store: no row
             visibility = store_visibility(dirpath)
             if visibility != "public":
                 raise BuildError(
@@ -614,7 +650,34 @@ def selftest():
         assert "killing test" in str(e), str(e)
     else:
         raise AssertionError("selftest: build ACCEPTED a NEGATIVE with no killing test")
-    print("selftest OK: fm + public section entries indexed; personal/private "
+    # A moved store: the pointer adds no row; a pointer that still
+    # holds an entry, or points nowhere, refuses the build.
+    for label, target, extra, ok in [
+            ("clean pointer", "stores/new-name", False, True),
+            ("pointer holding a file", "stores/new-name", True, False),
+            ("pointer to a missing store", "stores/gone", False, False),
+            ("pointer to itself", "stores/old-name", False, False)]:
+        with tempfile.TemporaryDirectory() as root:
+            for n, first in (("new-name", "tier: project\nvisibility: public"),
+                             ("old-name", f"moved-to: {target}")):
+                os.makedirs(os.path.join(root, "stores", n))
+                with open(os.path.join(root, "stores", n, "README.md"),
+                          "w", encoding="utf-8") as fh:
+                    fh.write(first + "\n")
+            if extra:
+                with open(os.path.join(root, "stores", "old-name", "e.md"),
+                          "w", encoding="utf-8") as fh:
+                    fh.write("left behind\n")
+            with open(os.path.join(root, "registry.yaml"), "w",
+                      encoding="utf-8") as fh:
+                fh.write("stores:\nlistings:\n")
+            try:
+                ids = [x["id"] for x in build(root, {})["stores"]]
+                passed = ids == ["new-name"]
+            except BuildError:
+                passed = False
+            assert passed is ok, f"selftest: {label}: passed={passed}"
+    print("selftest OK: moved-store pointers checked; fm + public section entries indexed; personal/private "
           "stores omitted/pointer-only; full-build planted private entry and unmarked/unknown declarations RED, clean GREEN; "
           "broken NEGATIVE refused the build")
     return 0

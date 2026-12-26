@@ -23,14 +23,25 @@ PATTERNS = [
     ("aws-access-key", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
     ("stripe-secret", re.compile(r"\b[sr]k_live_[A-Za-z0-9]{16,}\b|\bwhsec_[A-Za-z0-9]{16,}\b")),
     ("openai-anthropic-key", re.compile(r"\bsk-(?:ant-)?[A-Za-z0-9_-]{32,}\b")),
+    ("xai-key", re.compile(r"\bxai-[A-Za-z0-9]{40,}\b")),
     ("slack-token", re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b")),
     ("google-api-key", re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b")),
     ("jwt", re.compile(r"\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b")),
     ("bearer-token", re.compile(r"(?i)authorization:\s*bearer\s+[A-Za-z0-9._=-]{16,}")),
 ]
 
+# The name may carry a prefix or suffix (MY_API_KEY, API_KEY_PROD) and
+# may itself be quoted, as in JSON.
+SECRET_NAME = (r"(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|"
+               r"auth[_-]?token|password|passwd|private[_-]?key)")
 ASSIGNMENT = re.compile(
-    r"""(?i)\b(?:api[_-]?key|client[_-]?secret|access[_-]?token|auth[_-]?token|password|passwd|private[_-]?key)\b\s*[:=]\s*["']([^"']{8,})["']"""
+    r"""(?i)(?<![A-Za-z0-9])""" + SECRET_NAME +
+    r"""(?:[_-][A-Za-z0-9]+)*["']?\s*[:=]\s*["']([^"']{8,})["']"""
+)
+# Unquoted, as in a .env file: upper-case name, the whole line.
+ENV_ASSIGNMENT = re.compile(
+    r"^\s*(?:export\s+)?(?:[A-Z0-9]+_)*(?:API_KEY|SECRET|SECRET_KEY|TOKEN|"
+    r"PASSWORD|PRIVATE_KEY)(?:_[A-Z0-9]+)*=([A-Za-z0-9_./+=-]{16,})\s*$"
 )
 PLACEHOLDER_BITS = ("example", "placeholder", "changeme", "your_", "your-", "<", "xxx",
                     "redacted", "dummy", "sample", "${", "env.", "environ")
@@ -52,7 +63,7 @@ def scan_file(path):
         for name, pat in PATTERNS:
             if pat.search(line):
                 findings.append((path, lineno, name))
-        m = ASSIGNMENT.search(line)
+        m = ASSIGNMENT.search(line) or ENV_ASSIGNMENT.search(line)
         if m:
             value = m.group(1).lower()
             if not any(bit in value for bit in PLACEHOLDER_BITS):
@@ -73,19 +84,38 @@ def iter_files(paths):
 
 def selftest():
     import tempfile
-    fake = "ghp_" + "A" * 36
+    # Made-up values, joined at run time so this file holds no key shape.
+    body = "Ab3dE5gH7jK9mN1pQ3sT5vW7xY9zA2cD4fG6hJ8k"
+    planted = {
+        "github": 'token = "' + "ghp" + "_" + "A" * 36 + '"',
+        "anthropic": "sk" + "-ant-api03-" + body,
+        "openai": "sk" + "-proj-" + body,
+        "google": "AI" + "za" + body[:35],
+        "xai": "x" + "ai-" + body * 2,
+        "plain name": "api" + '_key = "' + body + '"',
+        "prefixed name": "MY_API" + '_KEY = "' + body + '"',
+        "suffixed name": "API" + '_KEY_PROD = "' + body + '"',
+        "json name": '{"api' + '_key": "' + body + '"}',
+        "env line": "export GROK_API" + "_KEY=" + body,
+    }
+    clean = [
+        "This file mentions tokens but holds none.",
+        'MY_API_KEY = "your_key_here"',
+        "GROK_API_KEY=${GROK_API_KEY}",
+        "The api_key field is read from the environment.",
+    ]
     with tempfile.TemporaryDirectory() as d:
-        bad = os.path.join(d, "bad.txt")
-        good = os.path.join(d, "good.txt")
-        with open(bad, "w") as fh:
-            fh.write("token = \"" + fake + "\"\n")
-        with open(good, "w") as fh:
-            fh.write("This file mentions tokens but holds none.\n")
-        bad_hits = scan_file(bad)
-        good_hits = scan_file(good)
-    assert bad_hits, "selftest: planted token was NOT caught"
-    assert not good_hits, f"selftest: clean file flagged: {good_hits}"
-    print("selftest OK: planted token caught, clean file passed")
+        path = os.path.join(d, "case.txt")
+        for label, line in planted.items():
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(line + "\n")
+            assert scan_file(path), f"selftest: planted {label} key NOT caught"
+        for line in clean:
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(line + "\n")
+            assert not scan_file(path), f"selftest: clean line flagged: {line}"
+    print("selftest OK: caught " + ", ".join(planted) +
+          f"; {len(clean)} clean lines passed")
     return 0
 
 

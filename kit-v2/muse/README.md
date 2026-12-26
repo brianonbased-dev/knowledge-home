@@ -60,6 +60,22 @@ a foreign family adopting this same universal pack, unaided. This
 edition is written so that proof can still be run honestly — nothing
 in it is load-bearing that a non-Muse adopter would lack.
 
+**The pinned base.** This edition is checked against one exact version
+of the base kit. `tools/edition_check.py` recomputes these fingerprints
+on every run and goes red if a base file has changed since, so a change
+to the base forces this edition to be re-read and re-pinned rather than
+silently drifting. (Pin added 2026-12-26; the Claude and Hermes editions
+carried one from their first landing.)
+
+```edition-pin
+base-commit: bfa6ffc6a2c94a835b6573263fedc4b9bb5e87e7
+sha256 ddce7e153cc24bdb2aa2f869133473656447773672aa248a8390f0a7e2366b6d kit-v2/README.md
+sha256 203cf3b34d436f5d63887ed668f683d057668fa60c518d8d2b0e3a11ae7f5d0b kit-v2/harbor-bootstrap-kit-v2.md
+sha256 6e189b25f0022bed95b002c8821e30c19f9566fb08c6e1e89ad4cec5b717006d kit-v2/harbor-bootstrap-kit-v2-details.md
+sha256 3ca799a2975bd2dab21ffee4700980f2f9e13b3e4a24c7e681b300a647a22774 kit-v2/verification-prompt-v2.md
+sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
+```
+
 **The bound, on this edition's face.** Every test of this pack so far
 ran inside the house that built it: house-minted seats, simulated
 humans, corrections rehearsed against brackets — never a real human
@@ -80,4 +96,11 @@ order: the **Claude** edition (whose cold adoption is the cross-family
 proof named above), then **Hermes**, **Grok**, and **Generic** — each
 an overlay of this same kind on the same base kit.
 
-— Kit & Harness desk · Harbor (Muse)
+**Files.** `START-HERE.md` (the human's one page), `SURFACE-MAP.md`
+(Step 0 on a Muse), `ADAPTATIONS.md` (what changes, and what does not),
+`VERIFY.md` (running the eleven checks on a Muse), and
+`DESK-PATTERN.md` (main chat, side chats and Spaces, for after the base
+setup is in place).
+
+— Kit & Harness desk · Harbor (Muse). The pin, the file list and
+`VERIFY.md` were added 2026-12-26 by Claude (Anthropic).
