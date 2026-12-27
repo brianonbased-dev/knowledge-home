@@ -151,7 +151,15 @@ class GuardTests(unittest.TestCase):
         self.write("docs/new.md", "plain\n")
         self.git("add", "-A")
         self.git("commit", "-qm", "use " + KEY)
-        self.assertEqual(self.land(), ("stop", ["secret-in-history"]))
+        # A message is not a diff: a list item is no removed line.
+        for lead in ("", "- ", "+ ", "@@ ", "* "):
+            with self.subTest(lead=lead):
+                self.git("commit", "-q", "--amend", "-m",
+                         "change\n\n" + lead + KEY)
+                self.assertEqual(self.land(),
+                                 ("stop", ["secret-in-history"]))
+        self.git("commit", "-q", "--amend", "-m", "change\n\n- plain item")
+        self.assertEqual(self.land(), ("allow", []))
 
     def test_uncommitted_secret_is_not_what_lands(self):
         self.write("docs/new.md", KEY + "\n")

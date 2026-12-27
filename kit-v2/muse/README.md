@@ -64,7 +64,9 @@ in it is load-bearing that a non-Muse adopter would lack.
 of the base kit. `tools/edition_check.py` recomputes these fingerprints
 on every run and goes red if a base file has changed since, so a change
 to the base forces this edition to be re-read and re-pinned rather than
-silently drifting. (Pin added 2026-12-26; the Claude and Hermes editions
+silently drifting. It also checks that the named commit is in this
+repository's history and held those same files, so run it from a full
+clone. (Pin added 2026-12-26; the Claude and Hermes editions
 carried one from their first landing.)
 
 ```edition-pin
