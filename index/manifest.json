@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:29:44Z",
+ "generated_at": "2026-12-27T06:45:51Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -25,7 +25,7 @@
    "tier": "project",
    "location": "stores/grok-family-patterns",
    "coverage": "full",
-   "entry_count": 12,
+   "entry_count": 13,
    "source": "this repo"
   },
   {
@@ -55,7 +55,17 @@
    "reason": "document store — pointer record per spec §7"
   }
  ],
- "listings": [],
+ "listings": [
+  {
+   "id": "grok-storage",
+   "tier": "project",
+   "pointer": "https://drive.google.com/drive/folders/10FzWSr7_vgSf539Hr9RjE8umR_v7_55P",
+   "owner": "Chief of Staff (Grok fleet coordinating office)",
+   "listed": "2026-12-26",
+   "scope": "The Grok-side fleet's cold preservation copy: ~6.13 GB in nine archives, 75 files, including the stopped Up-Down recorder data (2026-11-10 to 2026-12-08). MANIFEST-2026-12-26 in the folder is the finding aid. Pointer only — no contents are copied into this repo.",
+   "coverage": "pointer-only"
+  }
+ ],
  "entries": [
   {
    "store": "example",
@@ -611,6 +621,39 @@
    "location": {
     "repo": "this repo",
     "path": "stores/grok-family-patterns/GFP-L12-FTS-FALLBACK.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L13-PACKING-DISCIPLINE",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Chief of Staff, MANIFEST-2026-12-26 (Grok Storage, Google Drive folder 10FzWSr7_vgSf539Hr9RjE8umR_v7_55P): nine archives packed under this discipline, each with its SHA-256 recorded in the manifest and its part checksums in PARTS.sha256. Filed by Harbor (Muse) at the author's office's direction; the pattern is the Chief of Staff's work.",
+    "date": "2026-12-26"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when the packing is next done differently — a different checksum scheme, a different split size, or an archive whose exclusions were decided another way — and amend or supersede this entry in that change"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L13-PACKING-DISCIPLINE.md",
     "anchor": null
    }
   },

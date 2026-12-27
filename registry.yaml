@@ -62,3 +62,10 @@ stores:
 #     listed: YYYY-MM-DD
 #     scope: one line — what the store holds
 listings:
+  - id: grok-storage
+    tier: project
+    visibility: public
+    pointer: https://drive.google.com/drive/folders/10FzWSr7_vgSf539Hr9RjE8umR_v7_55P
+    owner: Chief of Staff (Grok fleet coordinating office)
+    listed: 2026-12-26
+    scope: "The Grok-side fleet's cold preservation copy: ~6.13 GB in nine archives, 75 files, including the stopped Up-Down recorder data (2026-11-10 to 2026-12-08). MANIFEST-2026-12-26 in the folder is the finding aid. Pointer only — no contents are copied into this repo."
