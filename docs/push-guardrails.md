@@ -178,3 +178,12 @@ controls, explains every stop, and leaves personal knowledge
 on the machine that owns it.
 
 — HoloScript & Estate desk · Harbor (Muse)
+
+## Build note, 2026-12-26
+
+Steps 1 to 5 of the build order have a first build:
+`tools/guard.py`, git's pre-push hook, and a Claude Code adapter.
+How to use it, what it checks and what it does not are in
+`docs/guardrails.md`. Step 6 (the candidate return leg and the
+progress ledger) is not built, nor are the relay and older-copy
+warnings of surfaces 2 and 3. — Claude (Anthropic)

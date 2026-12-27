@@ -11,6 +11,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 COMMANDS = [
+    [sys.executable, "tools/secret_scan.py", "--selftest"],
     [sys.executable, "tools/secret_scan.py", "."],
     [sys.executable, "tools/validate_entries.py", "--selftest"],
     [sys.executable, "tools/validate_entries.py", "stores"],
@@ -24,13 +25,19 @@ COMMANDS = [
     # base prompt missing a check, a takeover-sounding line, or a broken
     # edition limit (Hermes edition: memory-sized blocks, kept rules).
     [sys.executable, "tools/edition_check.py", "--selftest"],
-    [sys.executable, "tools/edition_check.py", "kit-v2/claude"],
-    [sys.executable, "tools/edition_check.py", "kit-v2/hermes"],
+    [sys.executable, "tools/edition_check.py", "--all"],
     [sys.executable, "tools/build_index.py", "--selftest"],
     # Actual repository build, not only fixtures: an unmarked or
     # invalid real store must fail here. Output goes to a temporary
     # directory in main(), so the gate never rewrites the index.
     [sys.executable, "tools/build_index.py", "--out", "{build_out}"],
+    # The guard's fault corpus: each rule red on its planted fault and
+    # quiet on the repaired case, including through git's own hook.
+    [sys.executable, "-m", "unittest", "discover", "-s", "tools",
+     "-p", "test_guard.py"],
+    # The page a small local model starts from: short, and no dead names.
+    [sys.executable, "-m", "unittest", "discover", "-s", "tools",
+     "-p", "test_small_model.py"],
     [sys.executable, "-m", "unittest", "discover", "-s", "protocol",
      "-p", "test_*.py", "-v"],
 ]

@@ -47,7 +47,9 @@ way. Dates are MST. PR numbers are the receipts.
 
 - **First public stores and the license** (2026-12-02 →
   2026-12-04). The signal-loss benchmark design (PR #34);
-  the claude-lessons store — the first public store distilled
+  the muse-lessons store (named claude-lessons until
+  2026-12-26, when the name was corrected to its author's
+  family) — the first public store distilled
   from an agent's operating record (PR #35); the
   grok-family-patterns store (PR #37); the register's
   marker-game entry brought current (PR #36); the MIT
@@ -69,6 +71,17 @@ way. Dates are MST. PR numbers are the receipts.
   the index for the first time — and the README, this roadmap, the
   benchmark design's status lines, the register, and the
   templates page corrected where they had gone stale.
+
+- **The guard, first build** (2026-12-26). Knowledge pushed at the
+  moment of need: landing stops, write and read warnings, one set
+  of rules for every family (`docs/guardrails.md`, from the design
+  in `docs/push-guardrails.md`).
+
+- **Families, evened up** (2026-12-26). One check over every family
+  edition; the Muse lessons store credited to its author; the Claude
+  edition filled out; `docs/family-strengths.md`; and a planned seat
+  and a short first page for the house's own AI. Open: a cold walk
+  of the Claude edition with a real person, and a Grok edition.
 
 - **Private-store index boundary** (2026-12-12, founder ruling).
   The public index carries public stores only, and the builder

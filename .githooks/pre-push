@@ -1,0 +1,4 @@
+#!/bin/sh
+# The guard, for every agent family and for people. Turn it on once per
+# clone:  git config core.hooksPath .githooks
+exec python3 "$(git rev-parse --show-toplevel)/tools/guard.py" pre-push

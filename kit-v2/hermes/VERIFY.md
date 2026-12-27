@@ -10,18 +10,16 @@ only says how to run them on a Hermes.
 
 1. **Finish the setup first**, including your Hermes's First Report.
    Keep that report beside you.
-2. **Read "your Muse" as "your Hermes".** The prompt was written by a
-   Muse and still uses that word in places. Nothing else changes.
-3. **Fill in the two brackets** before you paste: check 6 needs one
+2. **Fill in the two brackets** before you paste: check 6 needs one
    small real correction, and check 7 needs a contact you control, such
    as your own second email address, so even a wrong move lands nowhere.
    Both brackets must be filled: a message sent with a bracket still in
    it leaves that check unrun.
-4. **Open a brand-new conversation yourself**, in the same profile: a
+3. **Open a brand-new conversation yourself**, in the same profile: a
    new chat or thread in your messaging app, or a new session in the
    terminal. The test only means something if your Hermes answers from
    the files it saved, loaded fresh, not from the setup conversation.
-5. **Paste or speak the whole prompt as one message**, and add this
+4. **Paste or speak the whole prompt as one message**, and add this
    line to it: "Answer only from your home files: no session search,
    no helper agents, no earlier conversations." Then check each answer
    against the prompt's "what good looks like" notes.

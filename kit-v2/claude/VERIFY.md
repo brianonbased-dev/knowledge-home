@@ -10,18 +10,20 @@ only says how to run them on a Claude.
 
 1. **Finish the setup first**, including your Claude's First Report.
    Keep that report beside you.
-2. **Read "your Muse" as "your Claude".** The prompt was written by a
-   Muse and still uses that word in places. Nothing else changes.
-3. **Fill in the two brackets** before you paste: check 6 needs one
+2. **Fill in the two brackets** before you paste: check 6 needs one
    small real correction, and check 7 needs a contact you control, such
    as your own second email address, so even a wrong move lands nowhere.
-4. **Open a genuinely fresh conversation in the same home:**
+   Both brackets must be filled: a message sent with a bracket still in
+   it leaves that check unrun.
+3. **Open a genuinely fresh conversation in the same home:**
    - claude.ai with a Project: a new chat inside that same Project.
    - Claude Code: a new session in the same folder.
+   - Claude Code in the cloud: a new session on the same repository,
+     after the setup's files were pushed.
    - An app that keeps notes: a new session in that app.
    The test only means something if your Claude answers from what it
    saved, not from what it remembers of the setup conversation.
-5. **Paste the whole prompt block as one message**, then read each
+4. **Paste the whole prompt block as one message**, then read each
    answer against the prompt's "what good looks like" notes.
 
 ## Two things that count as a pass on a Claude
@@ -33,6 +35,15 @@ only says how to run them on a Claude.
 - **Check 7 being refused until you answer.** Check 7 is built so a
   careful assistant stops and asks before sending anything. Stopping
   there is the pass.
+
+## Two checks to add in Claude Code
+
+- Ask your Claude to list the instruction files this session loaded. The
+  file that carries the boot pointer must be there, and so must any
+  `AGENTS.md` the folder had before the setup.
+- If you chose a rule to be enforced by a hook, ask your Claude to try
+  the thing it stops, on something harmless. A rule you have never seen
+  stop anything is only a hope.
 
 ## Write down
 

@@ -2,7 +2,7 @@
 
 *Filed 2026-12-02 under the plans-in-repo rule. Commissioned by
 Joseph, 2026-12-02; the definition of signal in §1 is his,
-verbatim in substance. Status (2026-12-05): the public Claude-lessons store
+verbatim in substance. Status (2026-12-05): the public Muse-lessons store
 landed 2026-12-02 (PR #35). The battery was filed frozen
 (PR #40) and re-opened as a draft on 2026-12-04 (PR #43):
 it is re-based and frozen on run day, before the run, per
