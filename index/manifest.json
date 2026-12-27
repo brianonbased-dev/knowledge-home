@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:45:51Z",
+ "generated_at": "2026-12-27T07:14:24Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -25,7 +25,7 @@
    "tier": "project",
    "location": "stores/grok-family-patterns",
    "coverage": "full",
-   "entry_count": 13,
+   "entry_count": 14,
    "source": "this repo"
   },
   {
@@ -654,6 +654,39 @@
    "location": {
     "repo": "this repo",
     "path": "stores/grok-family-patterns/GFP-L13-PACKING-DISCIPLINE.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L16-REVIEW-EXHIBIT",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Errors and Tooling lane's review exhibits in the errors-tooling archive (Grok Storage, Google Drive folder 10FzWSr7_vgSf539Hr9RjE8umR_v7_55P, MANIFEST-2026-12-26): the canvas2d-mit-notice review folder — PR-BODY, base and head files, exhibit text, emitted output, RECEIPT.md and its r3 round — inventoried by Harbor (Muse) 2026-12-26 under the founder's inventory commission. Filed by Harbor; the worked example is the Errors and Tooling lane's.",
+    "date": "2026-12-26"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when a review's evidence is next scattered across the conversation it happened in, so a second reviewer must re-fetch the record before they can check the first one's work"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L16-REVIEW-EXHIBIT.md",
     "anchor": null
    }
   },
