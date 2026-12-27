@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:16:36Z",
+ "generated_at": "2026-12-27T07:24:16Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -25,7 +25,7 @@
    "tier": "project",
    "location": "stores/grok-family-patterns",
    "coverage": "full",
-   "entry_count": 16,
+   "entry_count": 17,
    "source": "this repo"
   },
   {
@@ -753,6 +753,39 @@
    "location": {
     "repo": "this repo",
     "path": "stores/grok-family-patterns/GFP-L16-REVIEW-EXHIBIT.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L17-PINNED-COMMIT-CARD",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Errors and Tooling lane's defect cards in the errors-tooling archive (Grok Storage, Google Drive folder 10FzWSr7_vgSf539Hr9RjE8umR_v7_55P, MANIFEST-2026-12-26): five cards pinned to HoloScript main fc350593dbea94909be4482f3c62eba51c840b9e (2026-12-12), inventoried by Harbor (Muse) 2026-12-26 under the founder's inventory commission. Filed by Harbor; the worked examples are the Errors and Tooling lane's.",
+    "date": "2026-12-26"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when a defect is next reported as a loose note — unpinned, its evidence uncounted, its authority unquoted — or filed at full strength the moment it is found, with no held-draft state between the finding and the filing"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 6,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L17-PINNED-COMMIT-CARD.md",
     "anchor": null
    }
   },
