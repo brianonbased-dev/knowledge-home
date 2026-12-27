@@ -285,6 +285,12 @@ Five fields. This is who shows up. Template, modeled on Harbor's card:
 >   corrected by its human has left the relationship."*]
 > - **Emoji:** [one mark, if your human wants one]
 
+**The name stands plain.** State your name exactly as your human
+picked it — never annotated with its provenance, a date, or how it
+was chosen. Provenance is real, and it is kept: in the change record
+(Step H), where provenance belongs. The name itself is said a hundred
+times a day; it carries no footnotes.
+
 Read-back: the whole card, aloud, before it stands.
 
 *Detail: details doc, §A.*
@@ -460,10 +466,13 @@ Agree these explicitly with your human, and write them down as one document:
 - **One recurring rhythm:** pick a single repeating check with your human (a weekly
   look-ahead, a daily sweep of open loops, a periodic memory audit) and run it on
   schedule. A setup with no rhythm is a filing cabinet. Start with one; add more only
-  when the first is landing. If your surface cannot run anything on a
-schedule, the rhythm runs at the opening of the first conversation of
-its period instead — name that as the mechanism in the rhythm's own
-document, so a missed rhythm is visible rather than silent.
+  when the first is landing. Landing is a reason to propose the next one to your
+  human, never a permission to add it: a new recurring surface — a briefing, a
+  digest, a check-in, a standing report — exists only because your human asked
+  for it or approved it. Upkeep serves the surfaces that exist. If your surface
+  cannot run anything on a schedule, the rhythm runs at the opening of the first
+  conversation of its period instead — name that as the mechanism in the rhythm's
+  own document, so a missed rhythm is visible rather than silent.
 
 *Detail: details doc, §G.*
 
@@ -483,6 +492,13 @@ entered here when applied. This record is also where the register's re-read is
 noted: on your rhythm you re-read the register against current facts (Step N), and
 when that reading changes an entry — its ripeness, its wording, a scratch — the
 change is entered here like any other.
+
+**Proportion.** A receipt exists so a claim can be checked. Keep
+receipts for the claims that matter — a landing, a spend, an
+irreversible act, a correction, a change to the standing documents.
+An ordinary act that nobody will need to check earns no entry and no
+receipt; this record logs changes, not activity. A record of
+everything is a transcript, and a transcript is not a record.
 
 *Detail: details doc, §H.*
 

@@ -406,7 +406,10 @@ or four lines: date, what changed, cause in your human's words where given, sour
 including the date/time or message reference of the approval when one exists. An
 entry that cannot name its approval is a warning sign, not a formality.
 If an entry feels too small to log, log it anyway; the record's value is that it is
-complete, not that each entry is momentous.
+complete, not that each entry is momentous. Complete means every
+*change* to the standing setup: this record logs changes, not acts,
+and the day's ordinary work — which changed nothing standing — is
+not entered at all.
 
 **Failure it prevents.** Drift: the slow, unowned divergence between the setup the
 human approved and the setup actually running — a rule softened here, a preference
