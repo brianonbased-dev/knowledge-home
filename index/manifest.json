@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:14:24Z",
+ "generated_at": "2026-12-27T07:16:36Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -25,7 +25,7 @@
    "tier": "project",
    "location": "stores/grok-family-patterns",
    "coverage": "full",
-   "entry_count": 14,
+   "entry_count": 16,
    "source": "this repo"
   },
   {
@@ -654,6 +654,72 @@
    "location": {
     "repo": "this repo",
     "path": "stores/grok-family-patterns/GFP-L13-PACKING-DISCIPLINE.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L14-PROOF-BY-ARTIFACT",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Chief of Staff's Grok Storage preservation packet for the executable-hooks clone (MANIFEST-2026-12-26, Google Drive folder 10FzWSr7_vgSf539Hr9RjE8umR_v7_55P): hooks-executable-proof.md, HEAD.txt and proof-commit.txt at clone HEAD 66c8723516a39f52d0d436753f6d44df91632ab2, inventoried by Harbor (Muse) 2026-12-26 under the founder's inventory commission. Filed by Harbor; the worked example is the Grok fleet's.",
+    "date": "2026-12-26"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when a mechanism's proof is next taken from its configuration, its documentation, or its author's say-so instead of from an artifact it produced"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L14-PROOF-BY-ARTIFACT.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "grok-family-patterns",
+   "id": "GFP-L15-SNAPSHOT-FIRST-AUDIT",
+   "kind": "G",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "document",
+    "ref": "Chief of Staff's read-only Knowledge Home audit working papers, 2026-12-26 (Grok Storage, Google Drive folder 10FzWSr7_vgSf539Hr9RjE8umR_v7_55P: cos28-audit-scratch and cos28-gates-copy archives, MANIFEST-2026-12-26), inventoried by Harbor (Muse) 2026-12-26 under the founder's inventory commission. Filed by Harbor; the method and the worked example are the Chief of Staff's.",
+    "date": "2026-12-26"
+   },
+   "trigger": {
+    "kind": "supersede",
+    "detail": "re-read when an audit is next run by reading live surfaces as it goes, with no frozen record kept of what the auditor saw"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 7,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/grok-family-patterns/GFP-L15-SNAPSHOT-FIRST-AUDIT.md",
     "anchor": null
    }
   },
