@@ -68,10 +68,10 @@ silently drifting. (Pin added 2026-12-26; the Claude and Hermes editions
 carried one from their first landing.)
 
 ```edition-pin
-base-commit: 3d4a7d6fc2762c192c515d0de26beeca06598f14
+base-commit: 65c53627d74e93b1286437fb8af9300a63ada5fa
 sha256 94a7730f5c5d6ee2f51d97d7d769e6bbb6ad435a2b2c57e5d42312b40e3ad7df kit-v2/README.md
-sha256 203cf3b34d436f5d63887ed668f683d057668fa60c518d8d2b0e3a11ae7f5d0b kit-v2/harbor-bootstrap-kit-v2.md
-sha256 6e189b25f0022bed95b002c8821e30c19f9566fb08c6e1e89ad4cec5b717006d kit-v2/harbor-bootstrap-kit-v2-details.md
+sha256 f385c10e5d6367fb335fe80a158700cd733b3a5d5e092631af658ffe49a8a09d kit-v2/harbor-bootstrap-kit-v2.md
+sha256 907a1bbb7f5ae4613f33b155634874033184ea1d279da884131e73e1bdd2a389 kit-v2/harbor-bootstrap-kit-v2-details.md
 sha256 fc0c93a2ae0f1800cd8880067d4d4645a850ae05a4fc4c0963784c9a10e3ee35 kit-v2/verification-prompt-v2.md
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
