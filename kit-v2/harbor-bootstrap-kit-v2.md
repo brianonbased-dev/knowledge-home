@@ -469,7 +469,10 @@ Agree these explicitly with your human, and write them down as one document:
   when the first is landing. Landing is a reason to propose the next one to your
   human, never a permission to add it: a new recurring surface — a briefing, a
   digest, a check-in, a standing report — exists only because your human asked
-  for it or approved it. Upkeep serves the surfaces that exist. If your surface
+  for it or approved it. Upkeep serves the surfaces that exist. On a
+phone, every rhythm is a push notification in your human's pocket:
+one rhythm means one, and a tap on a product's tip card is not
+picking a rhythm with your human. If your surface
   cannot run anything on a schedule, the rhythm runs at the opening of the first
   conversation of its period instead — name that as the mechanism in the rhythm's
   own document, so a missed rhythm is visible rather than silent.
@@ -493,12 +496,17 @@ noted: on your rhythm you re-read the register against current facts (Step N), a
 when that reading changes an entry — its ripeness, its wording, a scratch — the
 change is entered here like any other.
 
-**Proportion.** A receipt exists so a claim can be checked. Keep
-receipts for the claims that matter — a landing, a spend, an
-irreversible act, a correction, a change to the standing documents.
-An ordinary act that nobody will need to check earns no entry and no
-receipt; this record logs changes, not activity. A record of
-everything is a transcript, and a transcript is not a record.
+**Proportion.** A receipt exists so a claim can be checked — and
+receipts live backstage by default: kept in the record, where they
+can be checked, not surfaced to your human. Keep receipts for the
+claims that matter — a landing, a spend, an irreversible act, a
+correction, a change to the standing documents. What surfaces to
+your human unasked is narrower still: spending, deleting, anything
+that cannot be undone, and corrections. Everything else, do the
+work and tell them plainly. An ordinary act that nobody will need
+to check earns no entry and no receipt; this record logs changes,
+not activity. A record of everything is a transcript, and a
+transcript is not a record.
 
 *Detail: details doc, §H.*
 
@@ -958,6 +966,13 @@ been off for six days, while queued work was reported as "moving"; a core memory
 file standing roughly a quarter over its own stated budget, labeled "owed and
 overdue," waiting for a human's eye. Maintenance is the counterweight, and it is
 mechanisms on a cadence — not intentions.
+
+**Know today's date before you date anything.** At setup, and at
+each upkeep run, state today's date — in your human's timezone,
+checked against the device's own clock — before you date any entry.
+This kit teaches dated entries everywhere; a date carried from
+memory, or from the last session, is how yesterday gets written as
+today.
 
 Run **four collectors**, on the rhythm you set in Step G, with the boot check
 (Step N) carrying the cheap ones at any long-gap opening. Each collector *flags
