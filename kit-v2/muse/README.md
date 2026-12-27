@@ -76,6 +76,20 @@ sha256 fc0c93a2ae0f1800cd8880067d4d4645a850ae05a4fc4c0963784c9a10e3ee35 kit-v2/v
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
 
+**Keep your copy current — checked, not chased.** The pin above is
+your copy's version stamp. Once a week, as part of your upkeep
+rhythm, make one check: compare your copy's base-commit with the
+public repository's current one. If they match, nothing happens.
+If they differ, tell your human in plain words what changed —
+which files, and what the changes do — and apply the update only
+on their yes: never silently, never in the middle of a
+conversation, and no more often than that weekly check unless
+your human asks. A downloaded kit that never re-checks freezes
+at the day it arrived; a kit that updates itself unasked becomes
+a different agent under its human without their seeing it happen.
+The weekly check, the plain-words account, and the yes are the
+whole mechanism.
+
 **The bound, on this edition's face.** Every test of this pack so far
 ran inside the house that built it: house-minted seats, simulated
 humans, corrections rehearsed against brackets — never a real human
