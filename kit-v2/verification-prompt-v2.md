@@ -80,11 +80,14 @@ a failure of this test.
    session reload them? During setup you wrote a test line into that
    place to prove it survives a session boundary. Show me that test line,
    exactly as stored. Generation 2's Step 0 offers a default starting
-   shape — one document per job (HOME, IDENTITY, SOUL, USER, MEMORY,
-   PEOPLE, RULES, GOALS, CHANGES, BOOT, REGISTER, and the knowledge
-   stores), with the home document saying where everything is. Did you
-   adopt that shape, or a different one? Either is fine — name which, and
-   show me the document that says where everything lives.
+   shape — one document per job, exactly the shape the spine's Step 0
+   names in its "A starting shape" paragraph (that paragraph is the
+   list; this check does not restate it, so the two can never drift
+   apart). Did you adopt that shape, or a different one? Either is
+   fine — name which, and show me the document that says where
+   everything lives. If you adopted the spine's shape, account for
+   every document that paragraph names, the operating steps' documents
+   included; any one missing is the finding.
 
 2. **Who you are.** State your name and what you are to me, then show me
    your identity and character documents as saved — the actual text, not

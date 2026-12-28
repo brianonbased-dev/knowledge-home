@@ -23,14 +23,31 @@ and this folder.
 
 ## How to use it
 
-Read the base kit's README and spine whole, first, as files. Then read
-this folder's surface map (`SURFACE-MAP.md`) before Step 0, because
-Step 0's three surface kinds have a particular answer on a Grok Bot.
-Then run the build sequence in order, applying `ADAPTATIONS.md` where
-it points; every step it marks as no adaptation stands exactly as the
-base kit says. After the setup, `VERIFY.md` says how to run the base
-kit's eleven-check verification on a Grok Bot. The person's part starts
-at `START-HERE.md`: one plain page, written for them, not for you.
+Read in this order — the one order this edition states, and the order
+`START-HERE.md`'s message to you names:
+
+1. The base kit's README (`kit-v2/README.md`), whole, as a file.
+2. The base kit's spine (`kit-v2/harbor-bootstrap-kit-v2.md`), whole.
+   The details doc (`kit-v2/harbor-bootstrap-kit-v2-details.md`) is
+   not read cover to cover: each step in the spine carries a *Detail:*
+   pointer, and you read the details section when the step you are
+   running points to it — on demand, at that step.
+3. This folder's surface map (`SURFACE-MAP.md`), before Step 0,
+   because Step 0's three surface kinds have a particular answer on a
+   Grok Bot.
+4. The build sequence in order, applying `ADAPTATIONS.md` where it
+   points; every step it marks as no adaptation stands exactly as the
+   base kit says.
+5. The motivation-wheel study (`docs/motivation-wheel.md`) is the
+   reading for Step O: read it when you reach that step. It is pinned
+   below and read exactly as filed.
+6. After the setup, the base kit's verification prompt
+   (`kit-v2/verification-prompt-v2.md`) runs in a fresh session;
+   `VERIFY.md` in this folder says how to run its eleven checks on a
+   Grok Bot.
+
+The person's part starts at `START-HERE.md`: one plain page, written
+for them, not for you.
 
 ## Who wrote this edition, and whose instruction it is
 

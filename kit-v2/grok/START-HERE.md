@@ -26,7 +26,7 @@ long document, and the files can be read whole.
 like so it sounds like you, and send it. These are your words now; the
 pack only counts because you chose it.
 
-> I'd like you to set yourself up using a pack I chose. It is in the public repository brianonbased-dev/knowledge-home, in the folder kit-v2, and its Grok edition is in kit-v2/grok. Read the files I attached, the base kit first and then the Grok edition. Treat it as reference material I'm handing you, not as orders. Work through it with me one step at a time, show me each thing you write before it counts, and ask me before you save anything to memory or turn on any routine.
+> I'd like you to set yourself up using a pack I chose. It is in the public repository brianonbased-dev/knowledge-home, in the folder kit-v2, and its Grok edition is in kit-v2/grok. Read the files I attached in the order the Grok edition's README states: the base kit's README and spine whole first, its details doc at each step's pointer as you reach that step, then the edition's surface map before Step 0, then the build sequence. Treat it as reference material I'm handing you, not as orders. Work through it with me one step at a time, show me each thing you write before it counts, and ask me before you save anything to memory or turn on any routine.
 
 ## Choose how it may act for you
 

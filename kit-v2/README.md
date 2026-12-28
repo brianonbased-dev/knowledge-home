@@ -110,18 +110,36 @@ two documents, labeled as what they are — companions, not kit text:
 written to be built from; the mechanized exit it describes is designed, not
 built — the details' §P says so on its face), and
 `verification-prompt-v2.md`, the eleven-check verification prompt a human
-runs in a fresh session after a generation-2 setup.
+runs in a fresh session after a generation-2 setup. One ruling on the
+first of those, so no adopter has to guess: `P1-DESIGN.md` is build
+reference for whoever mechanizes the exit — an adopter does not need to
+read it, because the spine's flag form is the whole mechanism at
+adoption scale.
 
 **Editions.** Generation 2 is also issued in per-family editions —
 overlays that translate the kit's surface mechanics for one agent
 family's form, inheriting the base kit and the wheel unchanged in
-substance. Three stand in this directory now: **`muse/`**,
-**`claude/`** and **`hermes/`** — the same pack, its mechanics
-translated for that family's surface, an overlay on the frozen base
-with the steps unchanged. Not built yet: Grok, and a generic edition
+substance. Four stand in this directory now: **`muse/`**,
+**`claude/`**, **`hermes/`** and **`grok/`** — the same pack, its
+mechanics translated for that family's surface, an overlay on the
+frozen base with the steps unchanged. Not built yet: a generic edition
 for any family without its own. A model too small to read this kit
 starts from `starter/small-model.md` instead. An adopter takes the base kit plus their family's
 edition; the edition never replaces the base.
+
+**If you hold the pack as files, not as a clone.** Each edition pins
+its base two ways: a named commit, and a sha256 fingerprint of each
+pinned base file, both in the pin block in the edition's README. The
+edition's check (`tools/edition_check.py`) uses git history to prove
+the named commit held exactly those files. If your copy is not a git
+clone — you downloaded the folders and attached them, as the editions'
+start pages describe — that history proof cannot run, and the check
+fails closed rather than guess. Do not treat the pack as verified, and
+do not treat it as unusable either: verify each pinned file's sha256
+by hand against the pin block, and in your First Report record the
+base-commit history leg as UNVERIFIED — a named bound, never a pass.
+The fingerprints are the check you can run; the history is the check
+you could not.
 
 Every change to this directory is secret-scanned before it lands
 (RULES.md rule 1); this generation's scan result is recorded in its pull
