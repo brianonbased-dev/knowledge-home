@@ -656,10 +656,12 @@ def selftest():
             ("clean pointer", "stores/new-name", False, True),
             ("pointer holding a file", "stores/new-name", True, False),
             ("pointer to a missing store", "stores/gone", False, False),
-            ("pointer to itself", "stores/old-name", False, False)]:
+            ("pointer to itself", "stores/old-name", False, False),
+            ("pointer to another pointer", "stores/mid-name", False, False)]:
         with tempfile.TemporaryDirectory() as root:
             for n, first in (("new-name", "tier: project\nvisibility: public"),
-                             ("old-name", f"moved-to: {target}")):
+                             ("old-name", f"moved-to: {target}"),
+                             ("mid-name", "moved-to: stores/new-name")):
                 os.makedirs(os.path.join(root, "stores", n))
                 with open(os.path.join(root, "stores", n, "README.md"),
                           "w", encoding="utf-8") as fh:

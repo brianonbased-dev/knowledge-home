@@ -69,11 +69,15 @@ def scan_history(repo, sha, tmp):
     commit removes it: a pushed key stays public in history."""
     out = []
     for commit in outgoing(repo, sha):
-        patch = git(repo, "show", "--format=%B", "-m", "-p", "-U0", "--text",
+        # The message is read apart from the diff: only in a diff does a
+        # leading "-" mean the line was taken away.
+        lines = git(repo, "show", "-s", "--format=%B", "--no-color",
+                    commit).splitlines()
+        patch = git(repo, "show", "--format=", "-m", "-p", "-U0", "--text",
                     "--no-ext-diff", "--no-textconv", "--no-color", commit)
-        lines = [ln[1:] if ln.startswith("+") else ln
-                 for ln in patch.splitlines()
-                 if not ln.startswith(("-", "@@"))]
+        lines += [ln[1:] if ln.startswith("+") else ln
+                  for ln in patch.splitlines()
+                  if not ln.startswith(("-", "@@"))]
         path = os.path.join(tmp, "outgoing.txt")
         with open(path, "w", encoding="utf-8") as fh:
             # A NUL would make the scanner skip the file as binary.
