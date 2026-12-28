@@ -99,11 +99,11 @@ re-checked rather than silently drifting. It also checks that the
 named commit is in this branch's history and held exactly these files.
 
 ```edition-pin
-base-commit: f379e8a5227ae9ed282dd0baeeace29286e2ba33
-sha256 94a7730f5c5d6ee2f51d97d7d769e6bbb6ad435a2b2c57e5d42312b40e3ad7df kit-v2/README.md
+base-commit: 7bbcc01e4c39075d6b2a855c4c7966c1b8bca109
+sha256 92a400b47f122bce3cf11f39a89a0a103215ea7b74e785b7c78f72672aa069f1 kit-v2/README.md
 sha256 afe45ad2dc08f6a35d91477a46aa20a58e6ab6d253a4c97948ecd900cb7dafab kit-v2/harbor-bootstrap-kit-v2.md
 sha256 907a1bbb7f5ae4613f33b155634874033184ea1d279da884131e73e1bdd2a389 kit-v2/harbor-bootstrap-kit-v2-details.md
-sha256 fc0c93a2ae0f1800cd8880067d4d4645a850ae05a4fc4c0963784c9a10e3ee35 kit-v2/verification-prompt-v2.md
+sha256 ef917c10627dc5e32a62b61746fc7efa29c0d8c9ffb6079e73eccfe528f1b0a0 kit-v2/verification-prompt-v2.md
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
 
