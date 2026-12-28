@@ -5,8 +5,11 @@ Usage:
   python3 tools/edition_check.py [edition-dir] [--root REPO_ROOT]
   python3 tools/edition_check.py --all [--root REPO_ROOT]
   python3 tools/edition_check.py --selftest
+  python3 tools/edition_check.py --help
 
-With no edition dir it checks kit-v2/claude. --all checks every edition
+--help prints this usage. With no edition dir and no flag it checks
+--all (every edition): it never silently checks one default edition.
+--all checks every edition
 folder in kit-v2/ (all but the rewalk-* records), so a new family's
 edition is checked from its first landing without being listed anywhere;
 finding none is a failure. Stdlib only; no
@@ -18,8 +21,8 @@ network. It goes red on any of these, each named in its own line:
    recorded sha256. A changed base forces a re-read and re-pin. The
    base-commit must also be in this branch's history and must have held
    exactly the pinned files. If git cannot show that (no repository, or
-   a shallow copy without the commit), the check fails and says how to
-   fetch it: an unchecked label is not a pass. A squash merge drops the
+   a shallow copy without the commit), the check fails and says what to
+   do instead: an unchecked label is not a pass. A squash merge drops the
    named commit, so land by merge commit or re-pin.
 3. Coverage: ADAPTATIONS.md must name every base step (0, A-R) exactly
    once across its entry leads ("**Step X — ...**" or
@@ -66,7 +69,6 @@ MIN_ENTRY_WORDS = 20
 MIN_SECTION_WORDS = 30
 MIN_PAGE_WORDS = 30
 MIN_MESSAGE_WORDS = 30
-DEFAULT_EDITION = os.path.join("kit-v2", "claude")
 
 ENTRY_LEAD = re.compile(r"^\*\*Steps? ([0-9A-R](?:, [0-9A-R])*) — [^*]*\*\*")
 PIN_BLOCK = re.compile(r"```edition-pin\n(.*?)```", re.S)
@@ -126,7 +128,12 @@ def check_base_commit(commit, pinned, root):
         inside = False
     if not inside:
         return [f"pin: base-commit {short} could not be checked: git finds "
-                f"no repository here; run this from a clone"]
+                f"no repository here. The history leg cannot run without "
+                f"a clone, so follow the non-git path stated in "
+                f"kit-v2/README.md: verify each pinned file's sha256 by "
+                f"hand against the pin block, and record the base-commit "
+                f"history leg as UNVERIFIED in the First Report — a "
+                f"bound, not a pass"]
     if _git(root, "merge-base", "--is-ancestor", commit, "HEAD").returncode:
         if shallow.stdout.strip() == b"true":
             return [f"pin: base-commit {short} is not in this shallow copy; "
@@ -532,22 +539,27 @@ def selftest():
 
 
 def main(argv):
+    if "--help" in argv or "-h" in argv:
+        print(__doc__)
+        return 0
     if "--selftest" in argv:
         return selftest()
     root = "."
     if "--root" in argv:
         root = argv[argv.index("--root") + 1]
-    if "--all" in argv:
+    targets = [a for i, a in enumerate(argv)
+               if not a.startswith("--") and
+               (i == 0 or argv[i - 1] != "--root")]
+    if "--all" in argv or not targets:
+        # No edition named means every edition: a bare run never
+        # silently checks one default edition.
         targets = find_editions(root)
         if not targets:
             print("FAIL edition_check: no edition found in kit-v2/")
             return 1
         # Every edition is reported, not only the first to fail.
         return max(run_one(t, root) for t in targets)
-    targets = [a for i, a in enumerate(argv)
-               if not a.startswith("--") and
-               (i == 0 or argv[i - 1] != "--root")]
-    return run_one(targets[0] if targets else DEFAULT_EDITION, root)
+    return run_one(targets[0], root)
 
 
 def run_one(edition_dir, root):
