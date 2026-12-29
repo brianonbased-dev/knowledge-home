@@ -333,8 +333,9 @@ Set the spending line to a number your human actually feels; a gate set at a
 theoretical number either blocks everything or nothing. Revisit after the first month:
 gates that never fire may be theater, and work that keeps hitting a gate may belong
 inside the latitude. Every rule change is read back as exact text or a diff and
-confirmed before it stands, then goes through the change record (§H). Approvals
-count only from the human directly — a relayed yes is a reason to ask, never
+confirmed before it stands, then goes through the change record (§H). Approvals count when they are attributable to the human — directly, or by a
+relay carrying its receipt, the exact act approved and where they said it; a
+relayed yes without the receipt is a reason to ask, never
 authorization — and a "do it like that every time" is saved as a preference unless
 the human confirms it as a rule; preferences never widen authority. The
 read-back form agreed with your human (spine, Section 3) is recorded
