@@ -1,6 +1,6 @@
 # Kit details — structural-check fixture (minimal form)
 
-Fixture for tools/kit_check.py --selftest: the 19 section
+Fixture for tools/kit_check.py --selftest: the 20 section
 headings mirroring the spine, plus one non-step section
 that must NOT be counted as a step.
 
@@ -83,3 +83,7 @@ Detail prose for §Q.
 ## §R — Self-heal
 
 Detail prose for §R.
+
+## §S — The shared store
+
+Detail prose for §S.

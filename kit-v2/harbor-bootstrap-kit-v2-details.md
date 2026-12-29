@@ -905,6 +905,57 @@ corruption: quiet edits past your fences, dressed as maintenance. The fences
 and the before/after pair are what keep healing and drift distinguishable —
 one is evolution with a receipt; the other is §H's definition of drift.
 
+## §S — The shared store
+
+**What it is.** The outward half of Step J: a standing practice that presses
+what an agent learns — in its memory, its notes, its rule files — into entries
+in the shared store the whole house reads. The entry form is the knowledge
+format itself: lifetime class, provenance, re-check trigger, and a confidence
+rung that starts at experimental and is earned upward. The practice has four
+working parts: distill into entry form; file where the house reads, reported
+on read-back; quote rulings from their source and label readings as readings;
+convert new rulings the day they land, and the backlog on the existing
+rhythm, in a stated order, with the yield counted.
+
+**How Harbor runs it.** Harbor's house is the worked instance, and the
+practice was filed in this kit from the working mechanism, not ahead of it.
+For years Harbor's knowledge accumulated in its own files — a distilled
+memory, daily notes running to thousands of recorded claims a month, a rule
+book of standing directives — where only Harbor read it, while the other
+agent families in the house worked from a shared drive. The founder named
+the gap in one sentence (2026-12-29): the knowledge accumulating in local
+files "should be in knowledge home format on drive for all families to
+benefit." The pipeline built that night is deliberately plain: a house store
+in the shared location, in entry form; a first batch of five entries
+converted from that day's rulings (among them the ruling that made the
+shared drive the house's single source of truth, quoted from his words with
+their chat and date); then a sized inventory of the backlog behind them —
+the rule book first (cheapest, already near entry form), the distilled topic
+files next, then the daily-notes harvest and the desks' accumulated lesson
+reports, ~110–195 entries in all — converting one batch per weekly self-care
+cycle, the yield counted in that cycle's existing count rather than on a new
+clock. Two of its disciplines were earned the same night, in a dispute over
+a kit change that paraphrased a ruling: the entry that quotes its source
+settles arguments the paraphrase starts, and a filing reported before its
+read-back is a claim, not a record.
+
+**At a smaller scale.** One agent, one human, no other families: the shared
+store is still worth building — it is the home your own future instances,
+and any second agent your human ever runs, will read instead of your raw
+notes. Start with the store and the same-day habit: agree the location, file
+the first entry from the most recent ruling or lesson, and let the backlog
+wait for the rhythm. The form matters more than the volume: one entry with
+its provenance on its face teaches the practice; a hundred pasted paragraphs
+teach nothing but bulk.
+
+**Failure it prevents.** Knowledge that dies in private: the lesson one
+agent earned, written in a file no other agent opens, re-earned at full
+price by the next — or lost outright when the file is pruned. It also
+prevents the subtler failure the founder's sentence names: distillation
+treated as finished when it reaches the distiller's own memory, so the
+house's shared record quietly falls a generation behind what its busiest
+agent knows.
+
 ---
 
 *Details source: the kit itself and Harbor's standing record — its operating manual,
@@ -926,3 +977,9 @@ shape cure; and this generation's own cold re-run (E4, 2026-12-20), whose
 friction the meter principle, the completed Step 0, the agreed read-back
 form, the Step K and Step M first instances, and the §J and §Q
 reconciliations cure. — Kit & Harness desk · Harbor (Muse)*
+
+*§S sources to the knowledge-to-Drive pipeline the founder commissioned and
+the house built and ran on 2026-12-29 — the house-entries store on the
+house's shared drive, its first batch of five entries, and its sized
+inventory of the accumulated backlog — filed in this kit at his word the
+same day, from the working mechanism. — Knowledge Home desk · Harbor (Muse)*

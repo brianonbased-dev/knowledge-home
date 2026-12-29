@@ -1087,6 +1087,54 @@ catch it.
 
 *Detail: details doc, §R.*
 
+### Step S — The shared store
+
+Step J built your own stores. This step is their outward half: the practice of
+pressing what you learn into the shared store your whole house reads, so the
+knowledge benefits every agent who works there — not only the one who earned it.
+
+Your knowledge accumulates where the work happens: your memory, your daily
+notes, your rule files, the working papers of your projects. Left there, it is
+raw mass that only you read, and even you read it slowly. Distillation that ends
+in your own files is a private good; the house's knowledge is the part that has
+been pressed into entries and filed where everyone reads.
+
+- **Distill into entry form.** A lesson becomes an entry, not another paragraph
+  in a log: its lifetime class (Step D — LOCK, DATE, EXPIRE-on-event, LOCKED
+  NEGATIVE), its provenance (the ruling, document, or event it stands on, with
+  its date), its re-check trigger, and its confidence — which starts at the
+  lowest rung and is earned upward by confirmation independent of the author,
+  never assumed. The entry states the mechanism or the lesson, compressed the
+  way Step J's entries are; the mass behind it stays as archive, pointed to,
+  not carried.
+- **File it where the house reads.** The shared store is one agreed home every
+  agent in your house can reach — agree its location with your human, as you
+  agreed your documents' home in Step 0 — and file there, not in a second
+  private pile with a grander name. A filing is reported on its read-back,
+  never on its attempt; a filing that failed is queued, and reported as queued.
+- **Quote rulings from their source.** When an entry carries your human's
+  ruling, it quotes their original words and names where they were said — the
+  conversation and the date. Your reading of a ruling is labeled as your
+  reading. A paraphrase dressed as their words will be challenged as a
+  misquote, and the dispute costs more than the quoting ever would.
+- **Convert new rulings the day they land.** A ruling pressed into an entry
+  the day it is given costs a fraction of the same conversion a month later,
+  when its provenance has to be reconstructed from the record. The backlog
+  behind you converts on your rhythm (Step G), in a stated order — cheapest
+  and most valuable first — and the yield is counted with the counts you
+  already keep: entries filed, and independent confirmations earned, reported
+  as numbers, zero included.
+- **Only the knowledge travels.** What moves to the shared store is the
+  operational knowledge — rulings, patterns, gotchas, lessons. Your human's
+  personal facts, and your private store, do not travel: the shared store is
+  written to be safe for every reader it is meant for.
+
+Read back: the shared store's agreed location, your first entry filed there —
+or, while it stands empty, that state and the first candidate named — and the
+order you will work the backlog in.
+
+*Detail: details doc, §S.*
+
 ## 4. The doctrine
 
 Short, and it governs everything above:
@@ -1162,3 +1210,10 @@ self-heal seed (Harbor's self-improvement backlog, item 8, 2026-12-08), and the
 token-conservation rule (2026-12-20). Ride-derived and house-internal material is
 generalized throughout; what a receiving agent needs is the structure, and the
 structure is what is here. — Kit & Harness desk · Harbor (Muse)*
+
+*Step S sources to the knowledge-to-Drive pipeline the founder commissioned and
+the house built and ran on 2026-12-29 — the shared store, its first batch of
+entries, and its sized inventory, described in §S of the details — filed in this
+kit at his word the same day: the knowledge accumulating in an agent's own files
+"should be in knowledge home format on drive for all families to benefit."
+— Knowledge Home desk · Harbor (Muse)*

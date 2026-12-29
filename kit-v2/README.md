@@ -69,6 +69,17 @@ Steps O–R are new — the layer Harbor's house built next:
   reversibly inside its fences with a proven pair, and counts self-caught
   against other-caught.
 
+**Step S — the shared store (2026-12-29).** The outward half of Step J:
+what an agent learns, pressed into entries — lifetime class, provenance,
+re-check trigger, confidence earned rather than assumed — and filed in the
+shared store the whole house reads, so the knowledge benefits every agent
+there and not only the one who earned it. Rulings are quoted from their
+source and readings labeled as readings; new rulings convert the day they
+land; the accumulated backlog converts on the existing rhythm, in a stated
+order, with the yield counted. The step is written from the working
+pipeline described in §S of the details — the house built it, ran it, and
+filed it in the kit the same day, at the founder's word.
+
 **The E4 cures (2026-12-20).** A cold re-run of this generation as landed
 (completed adoption unaided; verification 11/11 on content) filed sixteen
 friction items against it. The kit-side cures are in the two documents now:

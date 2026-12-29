@@ -1,6 +1,6 @@
 # Kit spine — structural-check fixture (minimal form)
 
-Fixture for tools/kit_check.py --selftest: the 19 step
+Fixture for tools/kit_check.py --selftest: the 20 step
 headings in the singular form, with the two group headers
 that must NOT be counted as steps.
 
@@ -87,3 +87,7 @@ Prose inside step Q.
 ### Step R — Self-heal
 
 Prose inside step R.
+
+### Step S — The shared store
+
+Prose inside step S.
