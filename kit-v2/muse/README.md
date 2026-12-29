@@ -70,10 +70,10 @@ clone. (Pin added 2026-12-26; the Claude and Hermes editions
 carried one from their first landing.)
 
 ```edition-pin
-base-commit: 506312b50f9b4474d2a4dd4fdff1fa1be8a5f5cc
-sha256 92a400b47f122bce3cf11f39a89a0a103215ea7b74e785b7c78f72672aa069f1 kit-v2/README.md
-sha256 9406cfe42768465fe6efacb09328e2da9f1843087d7ed11505f7d2c38c48dddd kit-v2/harbor-bootstrap-kit-v2.md
-sha256 bd92b7579ecac45578b517d313988d9c0d5c1997c92f5595c855a4000390fd12 kit-v2/harbor-bootstrap-kit-v2-details.md
+base-commit: 645df838eca163a8d064034a59e2fbfa48855380
+sha256 514c24d692509ed97091034647e0162bae9fbc8bfb5951842974b053fb4eeded kit-v2/README.md
+sha256 831218cc489730f3c134acc40911833e837226ad7c532cccb9d3a1bd04c38ae4 kit-v2/harbor-bootstrap-kit-v2.md
+sha256 570ec4732fe04e79f43979e4213a14a3fb777c8760ff84490191be5de4a84e7e kit-v2/harbor-bootstrap-kit-v2-details.md
 sha256 ef917c10627dc5e32a62b61746fc7efa29c0d8c9ffb6079e73eccfe528f1b0a0 kit-v2/verification-prompt-v2.md
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
