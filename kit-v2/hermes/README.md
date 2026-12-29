@@ -102,10 +102,10 @@ changed since, so a change to the base forces this edition to be
 re-read, re-pinned, and re-checked rather than silently drifting.
 
 ```edition-pin
-base-commit: 7bbcc01e4c39075d6b2a855c4c7966c1b8bca109
+base-commit: 30d3f38a08e8cea834b3211a581f1e8fe243e996
 sha256 92a400b47f122bce3cf11f39a89a0a103215ea7b74e785b7c78f72672aa069f1 kit-v2/README.md
-sha256 afe45ad2dc08f6a35d91477a46aa20a58e6ab6d253a4c97948ecd900cb7dafab kit-v2/harbor-bootstrap-kit-v2.md
-sha256 907a1bbb7f5ae4613f33b155634874033184ea1d279da884131e73e1bdd2a389 kit-v2/harbor-bootstrap-kit-v2-details.md
+sha256 5f2ba691496c04f2147dd20004b529b6e3568eab5dbbcf12eb539aec6b5f072e kit-v2/harbor-bootstrap-kit-v2.md
+sha256 9ac862b0879e82f35d382b2629c129134401a300f3761ee6127b31c2d16f690e kit-v2/harbor-bootstrap-kit-v2-details.md
 sha256 ef917c10627dc5e32a62b61746fc7efa29c0d8c9ffb6079e73eccfe528f1b0a0 kit-v2/verification-prompt-v2.md
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
