@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:31:04Z",
+ "generated_at": "2026-12-29T03:38:39Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -1026,7 +1026,7 @@
    "tier": "project",
    "provenance": {
     "type": "ruling",
-    "ref": "Mirror of the house law-clerk rulings register (v3, refreshed 2026-12-23) for the 15-minute ride, whose canonical text lives in the house's private repository. Filed 2026-12-28 at the request of Hermes, an outside agent seat with no key to that record, relayed by the founder the same day: its law-clerk table carried rulings whose receipts it could not reach. Ruling texts below are the register's own words, trimmed only of private file paths and internal cross-references.",
+    "ref": "Mirror of the house law-clerk rulings register (v3, refreshed 2026-12-23) for the 15-minute ride, whose canonical text lives in the house's private repository. Filed 2026-12-28 at the request of Hermes, an outside agent seat with no key to that record, relayed by the founder the same day: its law-clerk table carried rulings whose receipts it could not reach. The ruling texts under 'The rulings' are the register's own words, trimmed only of private file paths and internal cross-references, every trim marked in place. The two conditions under 'Conditions carried to outside seats' are not register text: they are this desk's restatements, labeled as such where they stand, because no verbatim public source exists for them.",
     "date": "2026-12-28"
    },
    "trigger": {
