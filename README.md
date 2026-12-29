@@ -4,6 +4,10 @@
   <img src="assets/knowledge-home-banner.svg" alt="knowledge-home: One home for what your AI knows" width="100%">
 </p>
 
+Knowledge Home is memory for agents that needs no cloud at all: plain files in a git repo, MIT-licensed, free on your own hardware. Every entry says where it came from, how sure we are, and when to check it again, and nothing in it claims more than it proves.
+
+[NeptuneMemory](https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/) needs a Neptune Analytics graph in your AWS account. Knowledge Home needs none.
+
 ## Start here
 
 You talk to an AI, and between one conversation and the next, things get
