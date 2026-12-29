@@ -127,3 +127,9 @@ Group header, not a step.
 - **Count it.** Fixture body.
 
 *Detail: details doc, §R.*
+
+### Step S — The shared store
+
+- **Distill into entry form.** Fixture body.
+
+*Detail: details doc, §S.*

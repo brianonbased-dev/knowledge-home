@@ -140,3 +140,10 @@ A non-step section.
 **How Harbor runs it.** Fixture body.
 **At a smaller scale.** Fixture body.
 **Failure it prevents.** Fixture body.
+
+## §S — The shared store
+
+**What it is.** Fixture body.
+**How Harbor runs it.** Fixture body.
+**At a smaller scale.** Fixture body.
+**Failure it prevents.** Fixture body.

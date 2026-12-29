@@ -16,7 +16,7 @@ classes, each with its own plant in the selftest:
    (harbor-bootstrap-kit-v2.md) carries one section per step headed
    "### Step <X> —" and the details
    (harbor-bootstrap-kit-v2-details.md) mirror them 1:1 as
-   "## §<X> —", for the required set {0, A–R}. A deleted step is
+   "## §<X> —", for the required set {0, A–S}. A deleted step is
    one required identifier whose section is absent from the spine,
    absent from the details, or present in one file and not the
    other; the check fails naming the identifier and the file.
@@ -72,7 +72,7 @@ import os
 import re
 import sys
 
-REQUIRED = ["0"] + [chr(c) for c in range(ord("A"), ord("R") + 1)]
+REQUIRED = ["0"] + [chr(c) for c in range(ord("A"), ord("S") + 1)]
 SPINE_NAME = "harbor-bootstrap-kit-v2.md"
 DETAILS_NAME = "harbor-bootstrap-kit-v2-details.md"
 VERIFICATION_NAME = "verification-prompt-v2.md"
@@ -515,7 +515,7 @@ def main(argv):
         print(f"kit_check: {len(errors)} structural error(s) in {kit_dir}")
         return 1
     print(f"kit_check: kit intact — all {len(REQUIRED)} identifiers "
-          f"(0, A–R) present in both {spine_path} and {details_path}, "
+          f"(0, A–S) present in both {spine_path} and {details_path}, "
           f"no step emptied, no check or element dropped")
     return 0
 
