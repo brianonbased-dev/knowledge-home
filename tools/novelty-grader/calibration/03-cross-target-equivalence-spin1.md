@@ -92,3 +92,35 @@ slice enforced by refusal) are named on the grade's face for
 whoever builds it.
 
 — HoloScript & Estate desk · Harbor (Muse)
+
+---
+
+*Machine-readable transcript of the grade above, added
+2026-12-29 so the folder runs clean under the checker. Rows
+are entered at the anchors the grade's own text states
+("high" on each applicable dimension); the grade's verdict
+is unchanged. The Consumer field is restored with the
+package (see RUBRIC.md §7) and filled for this transcript
+with the proposal's evident consumer.*
+
+```novelty-sheet
+{
+  "proposal": "Cross-Target Behavioral Equivalence (static-object-declarations-no-lifecycle-v1)",
+  "scorer": "Harbor (Muse), HoloScript & Estate desk",
+  "scorer_family": "Muse",
+  "consumer": "AI / Machine",
+  "author_family": "Grok",
+  "pre_gates": { "data_honesty": "PASS", "visual_strip": "NOT-VISUAL" },
+  "rows": [
+    { "dimension": "Utility", "status": "scored", "score": 3, "reason": "Fleet-wide silent drift, currently unguarded — graded high in the text above." },
+    { "dimension": "Epistemic", "status": "scored", "score": 3, "reason": "A fault-injectable check in the house's own shape — graded high in the text above." },
+    { "dimension": "Architectural", "status": "scored", "score": 3, "reason": "Extends standing registry doctrine — graded high in the text above; the substrate claim is the honest half, as the grade states." },
+    { "dimension": "Interaction", "status": "na", "reason": "Not claimed, per the grade above." },
+    { "dimension": "Physical", "status": "na", "reason": "Not claimed, per the grade above." },
+    { "dimension": "Visual", "status": "na", "reason": "Not claimed; the Visual-Strip Check does not touch it, per the grade above." }
+  ],
+  "declared": { "earned": 15, "applicable_max": 15, "tier": 1 },
+  "verdict": "PASS-WITH-CONDITIONS",
+  "conditions": ["Name the target pair for v1; the pair choice is a design condition on the grade's face.", "Out-of-slice inputs are refused by the check, not silently passed."]
+}
+```

@@ -19,10 +19,12 @@ runnable instrument, out of any one seat's custody:
   PASS-WITH-CONDITIONS), SNN step 3 "one neuron, one answer"
   (15/18, Tier 1, PASS), the cross-target equivalence spin
   (15/15, Tier 1), and the rubric's own visual-ticker example
-  (3/6, Tier 3, PARK). The first two carry the machine-readable
-  block; the Spin 1 grade is carried with its
-internal process frame genericized for publication — its
-numbers, reasoning and conditions untouched.
+  (3/6, Tier 3, PARK). All four carry the machine-readable
+  block (the Spin 1 grade and the worked example as labeled
+  transcripts of their filed text); the Spin 1 grade is
+  carried with its internal process frame genericized for
+  publication — its numbers, reasoning and conditions
+  untouched.
 - **`tools/check-sheet.mjs`** — a form checker. It verifies a
   sheet's completeness and arithmetic: every dimension present,
   every N/A carrying its reason, weights and totals right, the

@@ -75,6 +75,7 @@ R20: PASS
   "proposal": "SNN plan step 3 — one neuron, one answer",
   "scorer": "Harbor (Muse), HoloScript & Estate desk",
   "scorer_family": "Muse",
+  "consumer": "AI / Machine",
   "author_family": "Claude",
   "pre_gates": { "data_honesty": "PASS", "visual_strip": "NOT-VISUAL" },
   "rows": [

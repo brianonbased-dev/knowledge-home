@@ -22,3 +22,34 @@ the Tier 1 and Tier 2 cases.
 **Total: 3 of 6 applicable = 50% → Tier 3 — Shelf / Park.**
 
 R20: PARK (Tier 3; visual-only cap applies regardless of score)
+
+---
+
+*Machine-readable transcript of the worked example above,
+added 2026-12-29 so the folder runs clean under the
+checker. Every value is transcribed from the text above.
+The Consumer field is restored with the package (see
+RUBRIC.md §7) and filled for this transcript with the
+example's evident consumer.*
+
+```novelty-sheet
+{
+  "proposal": "Purely visual ticker (rotating holographic ticker / particle glow)",
+  "scorer": "HoloScript Novelty Rubric, worked example",
+  "scorer_family": "House",
+  "consumer": "Human",
+  "author_family": "House",
+  "pre_gates": { "data_honesty": "PASS", "visual_strip": "FAIL" },
+  "rows": [
+    { "dimension": "Utility", "status": "na", "reason": "The idea claims none, per the text above." },
+    { "dimension": "Epistemic", "status": "na", "reason": "The idea claims none, per the text above." },
+    { "dimension": "Architectural", "status": "na", "reason": "The idea claims none, per the text above." },
+    { "dimension": "Interaction", "status": "na", "reason": "The idea claims none, per the text above." },
+    { "dimension": "Physical", "status": "scored", "score": 1, "reason": "Per the text above (weighted 1 of 3)." },
+    { "dimension": "Visual", "status": "scored", "score": 2, "reason": "Per the text above (weighted 2 of 3)." }
+  ],
+  "declared": { "earned": 3, "applicable_max": 6, "tier": 3 },
+  "verdict": "PARK",
+  "conditions": []
+}
+```

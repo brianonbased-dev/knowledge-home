@@ -18,6 +18,13 @@ this file, this file governs.
   *claims* are not — anything that presents as data (a chart,
   a readout, a number) follows this gate even inside a world.
   Failing this gate ends the scoring: the verdict is FAIL.
+- **Consumer Declaration.** Explicitly designate the
+  primary audience: Human, AI / Machine, or Bridge (Both).
+  (Restored 2026-12-29: this is the Gate Tool's second hard
+  pre-gate, dropped in this file's first packaging; the
+  Stage-0 form of the same declaration is at §7. A sheet
+  carries it as its `consumer` field, and the checker
+  requires it.)
 - **Visual-Strip Check.** Mentally remove all 3D shaders,
   animations and styling. Does concrete workflow utility or
   epistemic validation remain? If no, the idea is marked
@@ -100,3 +107,79 @@ proposes; receipts dispose: the tier says where an idea
 stands in the queue, and the build still proves itself the
 house way — green only where the same check has gone red
 with a fault injected.
+
+## 7. Stage-0 intake (restored from the v1.1 companion standard)
+
+*Restored 2026-12-29. The first packaging of this file
+condensed the rubric and dropped the Stage-0 Intake
+Specification; the Consumer Declaration below is the
+companion document's own text ("Novelty Rubric v1.1 —
+Fine-Tuned Descriptions & Agent-Ready Idea Standard,"
+§3 and §5), restored verbatim. A sheet's `consumer` field
+carries this declaration, and the checker requires it.*
+
+Every new idea seed, technical specification, or commission
+must complete this structured template prior to entering
+rubric scoring or receiving agent build time.
+
+STAGE-0 INTAKE SPECIFICATION (v1.1 Standard)
+
+1. COMPONENT / IDEA NAME:
+   [General, reusable name — strictly no single-use-case
+   filenames or brands]
+
+2. AUTHOR & NON-AUTHOR SCORER:
+   Author: [Human / Agent Name] | Scorer: [Independent
+   Human / Agent (Required)]
+
+3. CONSUMER DECLARATION:
+   [ ] Human | [ ] AI / Machine | [ ] Bridge (Both)
+
+4. DATA HONESTY STATUS:
+   [ ] PASS (Observed / Measured facts only)
+   [ ] World Exemption (Looks exempt; data claims strictly
+   gated)
+   [ ] FAIL (Unmeasured leans, ungrounded metrics, or
+   speculative mocks)
+
+5. VISUAL-STRIP CHECK:
+   [ ] PASS (Concrete utility, verification, or substrate
+   invariant remains)
+   [ ] World Exemption (Cosmetic world layer; non-world
+   claims gated)
+   [ ] Visual-Only (Capped at Tier 3 Shelf / Park; do not
+   build)
+
+6. PRE-LOCKED CLAIMED ROWS (Lock before scoring; mark
+   unclaimed as N/A):
+   - Utility Novelty (2x):           [ ] CLAIMED  [ ] N/A
+   - Epistemic / Verification (2x):  [ ] CLAIMED  [ ] N/A
+   - Architectural / Substrate (1x): [ ] CLAIMED  [ ] N/A
+   - Interaction / Ergonomic (1x):   [ ] CLAIMED  [ ] N/A
+   - Physical / Sensory (1x):        [ ] CLAIMED  [ ] N/A
+   - Visual Clarity (1x):            [ ] CLAIMED  [ ] N/A
+
+7. TREE GROUNDING & BASELINE:
+   - Git Commit / Main Hash
+   - Verified Source File & Count
+   - Existing Prototypes / Research Checked
+
+8. v1 SLICE (IN-SCOPE) VS. EXPLICIT EXCLUSIONS
+   (OUT-OF-SLICE):
+   - In-Slice: [Tight, minimal set of behaviors guaranteed
+     in v1]
+   - Out-of-Slice: [Explicitly unhandled cases; MUST refuse
+     with clear error]
+
+9. FAULT-FIRST / BINARY v1 PASS/FAIL TEST:
+   - Command / Input Clean / Expected Green
+   - Input Injected Fault / Expected Red
+
+10. LEGACY VS. LIVE TERM BOUNDARY:
+    - Retired / Legacy Concepts
+    - Live House Equivalents
+
+The light seed header (Amendment 1 — Proportion) carries
+five fields: 1. Name; **2. Consumer: Human | AI / Machine |
+Bridge (Both)**; 3. Slice Bounds; 4. The One Test;
+5. Baseline.

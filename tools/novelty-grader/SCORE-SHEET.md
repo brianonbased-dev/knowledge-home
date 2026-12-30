@@ -21,11 +21,17 @@ to a commit and a source file. Prior art named.>
 
 ## Pre-gates
 
-- **Data Honesty: PASS / FAIL.** <One line: what the proposal
-  claims as measured fact, and its source — or why it claims
-  none.>
-- **Visual-Strip: PASS / FAIL / not visual.** <One line. If
-  FAIL, the idea is Visual Only and capped at Tier 3.>
+- **Consumer: Human / AI / Machine / Bridge (Both).**
+  <The Stage-0 Consumer Declaration (RUBRIC.md §7).>
+- **Data Honesty: PASS / FAIL / WORLD-EXEMPT.** <One line:
+  what the proposal claims as measured fact, and its
+  source — or why it claims none. WORLD-EXEMPT is the
+  rubric's World Exemption: looks exempt, data claims
+  strictly gated.>
+- **Visual-Strip: PASS / FAIL / NOT-VISUAL / WORLD-EXEMPT.**
+  <One line. If FAIL, the idea is Visual Only and capped at
+  Tier 3. NOT-VISUAL: nothing visual is claimed.
+  WORLD-EXEMPT: a world's cosmetic layer, per the rubric.>
 
 ## Rows, chosen before scoring
 
@@ -60,7 +66,8 @@ R20: PASS / PASS-WITH-CONDITIONS / FAIL / PARK
   "proposal": "<proposal name>",
   "scorer": "<name>",
   "scorer_family": "<family>",
-  "author_family": "<family>",
+  "consumer": "AI / Machine",
+    "author_family": "<family>",
   "pre_gates": { "data_honesty": "PASS", "visual_strip": "PASS" },
   "rows": [
     { "dimension": "Utility", "status": "scored", "score": 2, "reason": "<one line>" },

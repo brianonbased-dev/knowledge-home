@@ -46,13 +46,18 @@ function checkSheet(name, sheet) {
   if (!sheet || typeof sheet !== 'object') return ['no novelty-sheet block found'];
   if (!sheet.proposal) faults.push('proposal name missing');
   if (!sheet.scorer) faults.push('scorer missing');
+  if (!sheet.scorer_family) faults.push('scorer_family missing');
   if (!sheet.author_family) faults.push('author_family missing');
+  if (!['Human', 'AI / Machine', 'Bridge (Both)'].includes(sheet.consumer)) {
+    faults.push('consumer must be declared: Human, AI / Machine, or Bridge (Both)');
+  }
 
   const gates = sheet.pre_gates ?? {};
-  for (const g of ['data_honesty', 'visual_strip']) {
-    if (!['PASS', 'FAIL', 'NOT-VISUAL'].includes(gates[g])) {
-      faults.push(`pre_gates.${g} must be PASS, FAIL or NOT-VISUAL`);
-    }
+  if (!['PASS', 'FAIL', 'WORLD-EXEMPT'].includes(gates.data_honesty)) {
+    faults.push('pre_gates.data_honesty must be PASS, FAIL or WORLD-EXEMPT');
+  }
+  if (!['PASS', 'FAIL', 'NOT-VISUAL', 'WORLD-EXEMPT'].includes(gates.visual_strip)) {
+    faults.push('pre_gates.visual_strip must be PASS, FAIL, NOT-VISUAL or WORLD-EXEMPT');
   }
 
   const rows = Array.isArray(sheet.rows) ? sheet.rows : [];
@@ -139,7 +144,8 @@ for (const path of process.argv.slice(2)) {
   const r = checkSheet(path, sheet);
   const faults = Array.isArray(r) ? r : r.faults;
   if (faults.length === 0) {
-    console.log(`${path}: FORM OK — ${r.earned}/${r.max} = ${r.pct}%, Tier ${r.tier} (form only; the scores are the scorer's judgment)`);
+    const selfNote = sheet.scorer_family && sheet.author_family && sheet.scorer_family === sheet.author_family ? ' — SELF-SCORE, gates nothing' : '';
+    console.log(`${path}: FORM OK — ${r.earned}/${r.max} = ${r.pct}%, Tier ${r.tier} (form only; the scores are the scorer's judgment)${selfNote}`);
   } else {
     exit = 1;
     console.log(`${path}: FORM FAULTS`);

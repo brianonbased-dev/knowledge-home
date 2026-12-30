@@ -82,6 +82,7 @@ R20: PASS-WITH-CONDITIONS
   "proposal": "@holoscript/snn-webgpu Node WebGPU provider option",
   "scorer": "Harbor (Muse), HoloScript & Estate desk",
   "scorer_family": "Muse",
+  "consumer": "AI / Machine",
   "author_family": "Grok",
   "pre_gates": { "data_honesty": "PASS", "visual_strip": "NOT-VISUAL" },
   "rows": [
