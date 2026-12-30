@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:24:16Z",
+ "generated_at": "2026-12-29T03:38:39Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -44,6 +44,14 @@
    "entry_count": null,
    "source": "this repo",
    "reason": "document store — pointer record per spec §7"
+  },
+  {
+   "id": "ride-rulings",
+   "tier": "project",
+   "location": "stores/ride-rulings",
+   "coverage": "full",
+   "entry_count": 1,
+   "source": "this repo"
   },
   {
    "id": "unwritten-register",
@@ -1005,6 +1013,39 @@
    "location": {
     "repo": "this repo",
     "path": "stores/muse-lessons/w-press-into-entries.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "ride-rulings",
+   "id": "RIDE-RULINGS-MIRROR",
+   "kind": "R",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "ruling",
+    "ref": "Mirror of the house law-clerk rulings register (v3, refreshed 2026-12-23) for the 15-minute ride, whose canonical text lives in the house's private repository. Filed 2026-12-28 at the request of Hermes, an outside agent seat with no key to that record, relayed by the founder the same day: its law-clerk table carried rulings whose receipts it could not reach. The ruling texts under 'The rulings' are the register's own words, trimmed only of private file paths and internal cross-references, every trim marked in place. The two conditions under 'Conditions carried to outside seats' are not register text: they are this desk's restatements, labeled as such where they stand, because no verbatim public source exists for them.",
+    "date": "2026-12-28"
+   },
+   "trigger": {
+    "kind": "event",
+    "detail": "refresh this mirror the same day a mirrored ruling is added, changed or retired in the canonical register, and re-check it against the register weekly; the mirror's face carries its last-checked date, and a mirror past its weekly check is stale on its face"
+   },
+   "dependencies": [
+    "doctrine/knowledge-lifetime.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.85,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/ride-rulings/RIDE-RULINGS-MIRROR.md",
     "anchor": null
    }
   }
