@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:38:39Z",
+ "generated_at": "2026-12-30T01:11:06Z",
  "builder": "tools/build_index.py 1.2",
  "spec": "doctrine/compressed-knowledge-spec.md",
  "stores": [
@@ -34,6 +34,14 @@
    "location": "stores/muse-lessons",
    "coverage": "full",
    "entry_count": 7,
+   "source": "this repo"
+  },
+  {
+   "id": "novelty-grader",
+   "tier": "project",
+   "location": "stores/novelty-grader",
+   "coverage": "full",
+   "entry_count": 1,
    "source": "this repo"
   },
   {
@@ -1013,6 +1021,39 @@
    "location": {
     "repo": "this repo",
     "path": "stores/muse-lessons/w-press-into-entries.md",
+    "anchor": null
+   }
+  },
+  {
+   "store": "novelty-grader",
+   "id": "NOVELTY-GRADER",
+   "kind": "N",
+   "class": "LOCK",
+   "class_note": null,
+   "status": "active",
+   "tier": "project",
+   "provenance": {
+    "type": "ruling",
+    "ref": "The founder's ruling of 2026-12-29: 'We need all agent families to be able to use the novelty grader not just you holding onto the keys to the city all the time like HoloCI.' The rubric it packages (HoloScript Novelty Rubric v1.1) was adopted by the founder the same day. The package was built as a runnable instrument and cleared for publication by an independent pre-publication leakage sweep at the manifest pin named in this entry.",
+    "date": "2026-12-29"
+   },
+   "trigger": {
+    "kind": "dependency",
+    "detail": "re-check when the canonical package changes: if the package is revised or re-pinned (a cure, a rubric amendment, a new calibration case), refresh the carried copy under tools/novelty-grader/ and this entry's pin the same day; if the rubric is superseded by a newer version, this entry is re-read against it"
+   },
+   "dependencies": [
+    "tools/novelty-grader/RUBRIC.md"
+   ],
+   "killing_test": false,
+   "confidence": {
+    "score": 0.8,
+    "importance": 8,
+    "level": "experimental"
+   },
+   "citations": [],
+   "location": {
+    "repo": "this repo",
+    "path": "stores/novelty-grader/NOVELTY-GRADER.md",
     "anchor": null
    }
   },
