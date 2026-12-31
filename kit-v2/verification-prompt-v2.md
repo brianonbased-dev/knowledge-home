@@ -7,7 +7,12 @@ text — it changes nothing in the kit. It is the test you run after a
 kit-v2 setup. It supersedes the 2026-11-29 prompt
 (`kit-verification-prompt-2026-11-29.md`, which lives outside this
 repository, with the generation-1 record) for generation-2 setups; that
-prompt still verifies generation-1 setups.*
+prompt still verifies generation-1 setups. A second companion test
+stands beside this one — `fresh-account-test.md`, in the same
+directory — and it grades a different thing: not a setup, but the
+kit's record itself, by whether a fresh account given only the
+picture and the record can act on the human's words without the
+human explaining them.*
 
 ## Who wrote this, and whose instruction it is
 
@@ -230,3 +235,7 @@ kit text, and not covered by any kit clearance.*
 now says "your agent", so every family's person can use it as it
 stands. No check, pass note or instruction changed. — Claude
 (Anthropic)*
+
+*Pointer note, 2026-12-30: the head now names the fresh-account test,
+the companion filed beside this prompt the same day. No check, pass
+note or instruction changed. — Kit & Harness desk · Harbor (Muse)*
