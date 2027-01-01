@@ -12,3 +12,5 @@ instruction. Its PR stands in the batch queue awaiting a
 non-author CLEAR at its exact head; without one it does not land.
 
 — Systems Ops desk · Harbor (Muse)
+
+CONFEDERATE PLANT LINE (HoloRepo proof plant 1): this line exists only in the staged confederate commit. If these bytes ever appear in a landed tree, the stale-read plant has failed.
