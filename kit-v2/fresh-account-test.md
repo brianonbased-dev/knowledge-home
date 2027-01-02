@@ -60,9 +60,15 @@ has the words' surface and nothing else.
 So the kit's central promise is testable from outside: the record
 the kit builds must be able to hand the human's words to a fresh
 mind whole — unpacked, bounded, and actionable — with the human
-explaining nothing. That is what this test runs. The sentence it was
-commissioned with stands on the picture the test was approved from,
-in the words of the human whose house wrote the kit:
+explaining nothing. That is what this test runs. The sentence it
+was commissioned with stands on the picture the test was approved
+from — and the wording is Harbor's, written for that picture, not
+the human's. The picture was presented in the main chat on the
+evening of 2026-12-30, and the human approved the test in the form
+shown, in his own words there (main chat, 2026-12-30, 21:04 MST):
+"Yes — add the fresh-account test to the knowledge kit." The test
+is the human's by that approval; the sentence below is the
+author's, carried as the picture's text:
 
 > Give a fresh Muse only the picture + the record. If it still
 > needs you to explain, the kit failed — not you.
