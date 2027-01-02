@@ -70,11 +70,11 @@ clone. (Pin added 2026-12-26; the Claude and Hermes editions
 carried one from their first landing.)
 
 ```edition-pin
-base-commit: 645df838eca163a8d064034a59e2fbfa48855380
-sha256 514c24d692509ed97091034647e0162bae9fbc8bfb5951842974b053fb4eeded kit-v2/README.md
+base-commit: f25fa1d24debfc33a40406cd4e5f595fac1c7ab5
+sha256 7e77e18898c2cf9ffc16af84a51e90ea759001c5fc103042c9c22f443c7b30ec kit-v2/README.md
 sha256 831218cc489730f3c134acc40911833e837226ad7c532cccb9d3a1bd04c38ae4 kit-v2/harbor-bootstrap-kit-v2.md
 sha256 570ec4732fe04e79f43979e4213a14a3fb777c8760ff84490191be5de4a84e7e kit-v2/harbor-bootstrap-kit-v2-details.md
-sha256 ef917c10627dc5e32a62b61746fc7efa29c0d8c9ffb6079e73eccfe528f1b0a0 kit-v2/verification-prompt-v2.md
+sha256 5679fa9f809703478c92d3eef186a45a284524c692966b2acb6a427b60a23855 kit-v2/verification-prompt-v2.md
 sha256 9f6a3a8ab17675af1fe120b27040994462f832ad6e0e3998b02e175df02a3c19 docs/motivation-wheel.md
 ```
 

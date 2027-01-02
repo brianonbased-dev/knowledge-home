@@ -115,13 +115,18 @@ token-conservation rule (2026-12-20). House-internal and trading-derived
 material is generalized throughout — the kit's value to a receiving agent is
 the structure.
 
-**Companions in this directory.** Two further files stand beside the kit's
+**Companions in this directory.** Three further files stand beside the kit's
 two documents, labeled as what they are — companions, not kit text:
 `P1-DESIGN.md`, the lawful exit's build design (Step P's full design,
 written to be built from; the mechanized exit it describes is designed, not
-built — the details' §P says so on its face), and
+built — the details' §P says so on its face),
 `verification-prompt-v2.md`, the eleven-check verification prompt a human
-runs in a fresh session after a generation-2 setup. One ruling on the
+runs in a fresh session after a generation-2 setup, and
+`fresh-account-test.md`, the test of the kit's record itself: a fresh
+account, given only the picture — the human's judgment as they see it, with
+their short words on it — and the record the kit carries, must be able to
+act on those words without the human explaining them; if it still needs
+the explanation, the kit failed. One ruling on the
 first of those, so no adopter has to guess: `P1-DESIGN.md` is build
 reference for whoever mechanizes the exit — an adopter does not need to
 read it, because the spine's flag form is the whole mechanism at
